@@ -127,9 +127,10 @@ test('écran quitté en pleine séquence : réarmé, rejoue au retour jusqu’à
   await p.goto(BASE + hrefFor('espace-client', 'fr'), { waitUntil: 'load' });
   const a = p.locator('#documents .anim');
   await p.evaluate(() => scrollTo(0, document.documentElement.scrollHeight));
-  await p.waitForTimeout(300);
+  /* Runner lent : attendre l'armement, puis le départ réel de la séquence, plutôt que des durées fixes. */
+  await p.waitForSelector('#documents .anim.arme:not(.e1)', { state: 'attached' });
   await a.evaluate((e) => e.scrollIntoView({ block: 'center' }));
-  await p.waitForTimeout(700);
+  await p.waitForSelector('#documents .anim.e1', { state: 'attached', timeout: 5000 });
   assert.ok(await a.evaluate((e) => e.classList.contains('e1') && !e.classList.contains('e3')), 'séquence non commencée');
   await p.evaluate(() => scrollTo(0, 0));
   await p.waitForTimeout(2500);
