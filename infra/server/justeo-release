@@ -1,0 +1,226 @@
+#!/bin/bash
+# /usr/local/sbin/justeo-release : seul programme qui écrit les releases publiées de justeo.ch et l'état de bascule.
+# Copie versionnée : infra/server/justeo-release. Voir docs/deploy.md.
+# Lancé uniquement par /usr/local/sbin/justeo-deploy-entry (commande forcée de la clé de déploiement) via
+#   sudo -n -u justeo-publish /usr/local/sbin/justeo-release <commande> …   (/etc/sudoers.d/justeo-deploy)
+# La clé de transfert (utilisateur justeo-deploy) n'écrit que dans incoming/ ; releases/, manifests/, current, previous,
+# confirmed et txn appartiennent à justeo-publish : une release validée est immuable pour la clé.
+#
+#   activate <id> <manifest>              copie incoming/<id> dans releases/ (copie possédée par justeo-publish), vérifie
+#                                         SUR LA COPIE (empreinte = <manifest>, identité, pas de noindex ni de page
+#                                         d'attente, fichiers essentiels), journalise puis bascule current, sous verrou
+#   rollback <id> <courante> [--noindex-ok]  rebascule sur une release gardée, seulement si la release en ligne est
+#                                         toujours <courante> ; empreinte revérifiée ; release noindex refusée sauf option
+#   commit <id>                           confirme la release en ligne après le contrôle HTTP (fichier confirmed)
+#   discard <id>                          supprime une release ratée (jamais la courante, la confirmée ni une release
+#                                         déjà confirmée un jour : fichier committed)
+#   prune                                 garde les KEEP dernières + courante + précédente + confirmée
+#   status                                état, sous verrou et après reprise du journal
+#
+# Journal de bascule (txn, une ligne « état depuis vers epoch ») écrit et synchronisé AVANT le changement du lien :
+# une interruption entre la bascule et l'écriture de previous est réparée au prochain appel (reconcile).
+set -euo pipefail
+umask 022
+export LC_ALL=C PATH=/usr/local/sbin:/usr/sbin:/usr/bin:/sbin:/bin
+
+die() { echo "justeo-release: $*" >&2; exit 1; }
+
+BASE=/etc/episto/proxy-extra/www/justeo
+MANIFEST_BIN=/usr/local/sbin/justeo-manifest
+if [[ "$(id -un)" != justeo-publish ]]; then
+  # Hors du compte de production : seulement pour les tests locaux (scripts/test-deploy-server.sh).
+  [[ -n "${JUSTEO_RELEASE_TEST_BASE:-}" ]] || die "doit tourner sous justeo-publish"
+  BASE="$JUSTEO_RELEASE_TEST_BASE"; MANIFEST_BIN="${JUSTEO_MANIFEST_BIN:?}"
+fi
+REL="$BASE/releases"; IN="$BASE/incoming"; MAN="$BASE/manifests"; TXN="$BASE/txn"; HIST="$BASE/history"
+KEEP=5
+
+valid_id() { [[ "${1:-}" =~ ^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$ ]] || die "identifiant de release invalide : '${1:-}'"; }
+valid_manifest() { [[ "${1:-}" =~ ^[0-9a-f]{64}$ ]] || die "empreinte invalide"; }
+
+# Fichier d'état : absent = vide ; présent mais illisible = erreur (jamais assimilé à un état vide).
+readf() { if [[ -e "$1" ]]; then cat -- "$1" || die "état illisible : $1"; fi; }
+writef() {
+  local t="$1.tmp.$$"
+  printf '%s\n' "$2" > "$t" && sync -- "$t" && mv -f -- "$t" "$1" && sync -- "$BASE" || die "écriture impossible : $1"
+}
+current_id() {
+  local t
+  if [[ -L "$BASE/current" ]]; then
+    t=$(readlink -- "$BASE/current") || die "lien current illisible"
+    [[ "$t" == releases/* ]] || die "lien current inattendu : $t"
+    echo "${t#releases/}"
+  elif [[ -e "$BASE/current" ]]; then die "current n'est pas un lien symbolique"
+  fi
+}
+previous_id() { readf "$BASE/previous"; }
+confirmed_id() { readf "$BASE/confirmed"; }
+
+lock() { exec 9>>"$BASE/.lock"; flock -w 120 9 || die "verrou occupé (autre déploiement en cours ?)"; }
+
+# Répare l'état après une interruption : la transaction en attente est close selon la release réellement en ligne.
+reconcile() {
+  [[ -e "$TXN" ]] || return 0
+  local line st from to ts cur
+  line=$(readf "$TXN"); read -r st from to ts <<<"$line" || true
+  [[ -n "${ts:-}" ]] || die "journal de bascule illisible : '$line'"
+  cur=$(current_id)
+  case "$st" in
+    pending)
+      if [[ "$cur" == "$to" ]]; then
+        [[ "$from" == - ]] || writef "$BASE/previous" "$from"
+        writef "$TXN" "switched $from $to $ts"; echo "reprise : bascule $from -> $to constatée, previous=$from" >&2
+      elif [[ "$cur" == "$from" || ( "$from" == - && -z "$cur" ) ]]; then
+        writef "$TXN" "aborted $from $to $ts"; echo "reprise : bascule $from -> $to non faite" >&2
+      else die "journal incohérent : en ligne '$cur', transaction $from -> $to"
+      fi ;;
+    switched|committed|aborted) ;;
+    *) die "journal de bascule inconnu : '$line'" ;;
+  esac
+}
+
+# Contrôles de contenu d'une release (sur la copie possédée par justeo-publish, jamais sur incoming/).
+check_tree() {
+  local dir="$1" id="$2" noindex_ok="$3" f
+  python3 - "$dir/health.json" "$id" "$noindex_ok" <<'PY' || die "health.json refusé pour $id"
+import json, sys
+p, want, ok = sys.argv[1], sys.argv[2], sys.argv[3] == "1"
+h = json.load(open(p))
+if h.get("site") != "justeo.ch": sys.exit("site != justeo.ch")
+if h.get("buildId") != want: sys.exit(f"buildId {h.get('buildId')!r} != {want!r}")
+if h.get("placeholder") not in (None, False) and not ok: sys.exit("page d'attente (placeholder) refusée")
+PY
+  if [[ "$noindex_ok" == 1 ]] && grep -q '"placeholder": *true' "$dir/health.json"; then
+    for f in 404.html fr/index.html; do [[ -f "$dir/$f" ]] || die "$f manquant dans $id"; done
+    return 0
+  fi
+  for f in 404.html fr/index.html en/index.html de/index.html robots.txt sitemap.xml; do
+    [[ -f "$dir/$f" ]] || die "$f manquant dans $id"
+  done
+  if [[ "$noindex_ok" != 1 ]]; then
+    [[ ! -e "$dir/.noindex" ]] || die "$id contient .noindex : refusée en production"
+    # Disallow: / (commentaire, espaces, casse indifférents) ; balise meta robots/googlebot noindex dans tout ordre
+    # d'attributs, guillemets simples, doubles ou absents ; sur les trois accueils.
+    python3 - "$dir" <<'PY' || die "release $id non indexable (robots.txt ou balise noindex)"
+import re, sys, pathlib
+d = pathlib.Path(sys.argv[1])
+# Même règle que scripts/indexable.py (contrôle en ligne et surveillance).
+lignes = (d / "robots.txt").read_text(errors="replace").splitlines()
+if not any(re.match(r"\s*user-agent\s*:", l, re.I) for l in lignes): sys.exit("robots.txt sans User-agent")
+for l in lignes:
+    if re.fullmatch(r"\s*disallow\s*:\s*/\**\$?\s*(#.*)?", l, re.I): sys.exit("robots.txt : Disallow: / (ou /*)")
+for f in ("fr", "en", "de"):
+    h = (d / f / "index.html").read_text(errors="replace")
+    if len(h.strip()) < 200 or "</html>" not in h.lower(): sys.exit(f"{f}/index.html vide ou tronqué")
+    for m in re.finditer(r"<meta\b[^>]*>", h, re.I):
+        t = m.group(0)
+        if re.search(r"\bname\s*=\s*[\"']?(robots|googlebot)\b", t, re.I) and re.search(r"noindex|\bnone\b", t, re.I):
+            sys.exit(f"{f}/index.html : meta noindex")
+PY
+  fi
+}
+
+manifest_of() { "$MANIFEST_BIN" "$1" | sed -n 's/^manifest=\([0-9a-f]\{64\}\) .*/\1/p'; }
+
+verify_sealed() {
+  local id="$1" stored got
+  stored=$(readf "$MAN/$id"); [[ -n "$stored" ]] || die "aucune empreinte enregistrée pour $id"
+  got=$(manifest_of "$REL/$id") || die "empreinte impossible pour $id"
+  [[ "$got" == "$stored" ]] || die "empreinte de $id modifiée depuis sa validation"
+}
+
+switch_to() {
+  local id="$1" cur ts
+  cur=$(current_id)
+  if [[ "$cur" == "$id" ]]; then echo "current=$id (inchangé)"; return 0; fi
+  ts=$(date +%s)
+  writef "$TXN" "pending ${cur:--} $id $ts"
+  ln -sfn "releases/$id" "$BASE/.current.tmp.$$"
+  mv -Tf "$BASE/.current.tmp.$$" "$BASE/current"     # rename(2) : bascule atomique
+  sync -- "$BASE"
+  [[ -z "$cur" ]] || writef "$BASE/previous" "$cur"
+  writef "$TXN" "switched ${cur:--} $id $ts"
+  echo "current=$id previous=${cur:-aucune}"
+}
+
+ordered() {
+  local d id
+  for d in "$REL"/*/; do
+    [[ -d "$d" ]] || continue
+    id=$(basename "$d"); [[ "$id" != .* ]] || continue
+    printf '%s %s\n' "$(awk -v i="$id" '$2==i{t=$1} END{print t+0}' "$HIST" 2>/dev/null || echo 0)" "$id"
+  done | sort -rn | awk '{print $2}'
+}
+
+cmd="${1:-}"
+case "$cmd" in
+  activate)
+    id="${2:-}"; want="${3:-}"; valid_id "$id"; valid_manifest "$want"; lock; reconcile
+    if [[ -d "$REL/$id" ]]; then
+      stored=$(readf "$MAN/$id"); [[ "$stored" == "$want" ]] || die "release $id déjà validée avec un autre contenu"
+      verify_sealed "$id"; check_tree "$REL/$id" "$id" 0
+    else
+      [[ -d "$IN/$id" && ! -L "$IN/$id" ]] || die "aucun envoi pour $id dans incoming/"
+      tmp="$REL/.tmp-$id"; rm -rf -- "$tmp"
+      cp -R --no-dereference --preserve=mode,timestamps -- "$IN/$id" "$tmp"
+      chmod -R u+rwX,go+rX,go-w -- "$tmp"
+      got=$(manifest_of "$tmp") || { rm -rf -- "$tmp"; die "contenu refusé (fichier non régulier ?)"; }
+      [[ "$got" == "$want" ]] || { rm -rf -- "$tmp"; die "empreinte reçue $got ≠ attendue $want"; }
+      ( check_tree "$tmp" "$id" 0 ) || { rm -rf -- "$tmp"; exit 1; }
+      writef "$MAN/$id" "$want"
+      mv -T -- "$tmp" "$REL/$id"; sync -- "$REL"
+      printf '%s %s\n' "$(date +%s)" "$id" >> "$HIST"
+    fi
+    switch_to "$id" ;;
+  rollback)
+    id="${2:-}"; expect="${3:-}"; opt="${4:-}"; valid_id "$id"; valid_id "$expect"
+    [[ -z "$opt" || "$opt" == --noindex-ok ]] || die "option inconnue : $opt"
+    lock; reconcile
+    cur=$(current_id)
+    [[ "$cur" == "$expect" ]] || die "en ligne : '$cur', attendu '$expect' : retour arrière refusé (état changé entre-temps)"
+    [[ -d "$REL/$id" ]] || die "release absente : $id"
+    verify_sealed "$id"
+    check_tree "$REL/$id" "$id" "$([[ "$opt" == --noindex-ok ]] && echo 1 || echo 0)"
+    switch_to "$id" ;;
+  commit)
+    id="${2:-}"; valid_id "$id"; lock; reconcile
+    [[ "$(current_id)" == "$id" ]] || die "$id n'est pas en ligne : confirmation refusée"
+    # Historique d'abord (illisible = erreur, rien n'est confirmé), puis confirmed (contre-revue Codex M1).
+    hist=$(readf "$BASE/committed")
+    grep -qxF -- "$id" <<<"$hist" || { printf '%s\n' "$id" >> "$BASE/committed" && sync -- "$BASE/committed" || die "écriture impossible : committed"; }
+    writef "$BASE/confirmed" "$id"
+    line=$(readf "$TXN"); read -r st from to ts <<<"$line" || true
+    [[ "${to:-}" != "$id" ]] || writef "$TXN" "committed $from $to $ts"
+    echo "confirmed=$id" ;;
+  discard)
+    id="${2:-}"; valid_id "$id"; lock; reconcile
+    cur=$(current_id)
+    [[ "$id" != "$cur" ]] || die "$id est en ligne : refusé"
+    conf=$(confirmed_id); prev=$(previous_id)
+    [[ "$id" != "$conf" ]] || die "$id est la dernière release confirmée : refusé"
+    hist=$(readf "$BASE/committed")   # illisible = erreur : suppression refusée (contre-revue Codex M1)
+    ! grep -qxF -- "$id" <<<"$hist" || die "$id a été confirmée en ligne : seule prune peut la retirer"
+    rm -rf -- "${REL:?}/$id" "$REL/.tmp-$id" "$MAN/$id"; echo "supprimée=$id"
+    if [[ "$id" == "$prev" ]]; then
+      np=$(ordered | grep -vxF -e "$cur" | head -1 || true)
+      writef "$BASE/previous" "$np"; echo "previous=${np:-aucune}"
+    fi ;;
+  prune)
+    lock; reconcile; cur=$(current_id); prev=$(previous_id); conf=$(confirmed_id); n=0
+    rm -rf -- "$REL"/.tmp-*
+    while read -r id; do
+      [[ -n "$id" ]] || continue
+      n=$((n+1))
+      if [[ $n -le $KEEP || "$id" == "$cur" || "$id" == "$prev" || "$id" == "$conf" ]]; then continue; fi
+      rm -rf -- "${REL:?}/$id" "$MAN/$id"; echo "supprimée=$id"
+    done < <(ordered)
+    echo "gardées=$(ordered | wc -l)" ;;
+  status)
+    # Sous verrou et après reprise : jamais un état intermédiaire (activation en cours, journal non réparé).
+    lock; reconcile
+    cur=$(current_id); prev=$(previous_id); conf=$(confirmed_id); line=$(readf "$TXN")
+    hist=$(readf "$BASE/committed"); nconf=$(grep -c . <<<"$hist" || true)
+    printf 'current=%s\nprevious=%s\nconfirmed=%s\ntxn=%s\nconfirmations=%s\n' "$cur" "$prev" "$conf" "$line" "$nconf"
+    ordered | sed 's/^/release=/' ;;
+  *) die "commande refusée" ;;
+esac

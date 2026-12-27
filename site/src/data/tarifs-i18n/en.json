@@ -1,0 +1,160 @@
+{
+ "comptabilite.suivi_simple": {
+  "delai": {
+   "fr": "Comptes annuels sous 6 semaines après réception de toutes les pièces de l’exercice.",
+   "texte": "Annual accounts within 6 weeks of receiving all year-end records."
+  },
+  "depassement": {
+   "fr": "Au-delà de 300 écritures par an ou d'un compte bancaire, l'offre écrite fixe le prix mensuel selon le volume. Si l'exercice dépasse ensuite le volume convenu, chaque tranche de 1’000 écritures en plus coûte CHF 500, même entamée, et chaque compte bancaire ou carte en plus CHF 300 par an. Ces suppléments s’entendent hors TVA. Nous vous prévenons avant d'appliquer ces suppléments aux exercices suivants. Les corrections au-delà des écritures de bouclement sont facturées au tarif horaire.",
+   "texte": "Above 300 entries a year or one bank account, the written quote sets the monthly price according to volume. If a financial year then exceeds the agreed volume, each additional block of 1,000 entries costs CHF 500, even if only started, and each additional bank account or card CHF 300 per year. We tell you before applying these surcharges to the following financial years. Corrections beyond the year-end entries are charged at the hourly rate. These surcharges exclude VAT."
+  },
+  "volume": {
+   "fr": "Jusqu'à 300 écritures par an et un compte bancaire",
+   "texte": "Up to 300 entries a year and one bank account"
+  }
+ },
+ "tva.decomptes": {
+  "delai": {
+   "fr": "Nous déposons le décompte dans le délai légal si vous nous remettez les pièces dans les 30 jours suivant la fin de la période.",
+   "texte": "We file the return within the statutory deadline if you provide the records within 30 days after the end of the period."
+  },
+  "depassement": {
+   "fr": "Décomptes supplémentaires ou travaux exclus : tarif horaire après préavis.",
+   "texte": "Additional returns or excluded work: hourly rate after prior notice."
+  }
+ },
+ "fiscalite.declaration_societe": {
+  "delai": {
+   "fr": "Déclaration prête dans les 4 semaines dès réception des comptes approuvés et des données complètes, dans le délai légal ou prolongé.",
+   "texte": "Return ready within 4 weeks of receiving the approved accounts and complete data, within the statutory or extended deadline."
+  },
+  "depassement": {
+   "fr": "Imposition dans plusieurs cantons : prix fixé dans l'offre écrite. Travail hors forfait, après préavis : tarif horaire de la catégorie qui l'exécute.",
+   "texte": "Taxation in several cantons: price set in the written offer. Work outside the flat fee, after prior notice: hourly rate of the category that performs it."
+  }
+ },
+ "salaires.par_collaborateur": {
+  "delai": {
+   "fr": "Fiches de salaire et fichier de paiement sous 3 jours ouvrables après réception de toutes les données.",
+   "texte": "Payslips and payment file within 3 working days of receiving all payroll data."
+  },
+  "depassement": {
+   "fr": "Paie hors cycle, éléments au-delà de 5 par fiche ou travaux exclus : tarif horaire du support administratif après préavis.",
+   "texte": "Off-cycle payroll, more than 5 items per payslip or excluded work: administrative support hourly rate after prior notice."
+  }
+ },
+ "salaires.impot_source": {
+  "delai": {
+   "fr": "Avec la paie du mois.",
+   "texte": "With the month's payroll."
+  },
+  "depassement": {
+   "fr": "Canton supplémentaire : prix fixé dans l'offre écrite. Travail hors forfait, après préavis : tarif horaire de la catégorie qui l'exécute.",
+   "texte": "Additional canton: price set in the written offer. Work outside the flat fee, after prior notice: hourly rate of the category that performs it."
+  }
+ },
+ "salaires.entree": {
+  "delai": {
+   "fr": "Avec la première paie du salarié.",
+   "texte": "With the employee's first payroll."
+  },
+  "depassement": {
+   "fr": "Travail hors forfait, après préavis : tarif horaire de la catégorie qui l'exécute.",
+   "texte": "Work outside the flat fee, after prior notice: hourly rate of the category that performs it."
+  }
+ },
+ "salaires.sortie": {
+  "delai": {
+   "fr": "Avec la dernière paie du salarié.",
+   "texte": "With the employee's last payroll."
+  },
+  "depassement": {
+   "fr": "Travail hors forfait, après préavis : tarif horaire de la catégorie qui l'exécute.",
+   "texte": "Work outside the flat fee, after prior notice: hourly rate of the category that performs it."
+  }
+ },
+ "creation.sarl": {
+  "delai": {
+   "fr": "Projet de statuts et documents de fondation dans les 5 jours ouvrables dès réception des informations complètes ; le délai d'inscription dépend du registre du commerce.",
+   "texte": "Draft articles of association and incorporation documents within 5 working days of receiving complete information; the registration time depends on the commercial register."
+  },
+  "depassement": {
+   "fr": "Plus de 3 fondateurs, fondateur personne morale ou siège hors du canton de Genève : prix confirmé dans l'offre écrite.",
+   "texte": "More than 3 founders, a founder that is a legal entity or a registered office outside the canton of Geneva: price confirmed in the written offer."
+  },
+  "fondateurs": {
+   "fr": "Jusqu'à 3 fondateurs, personnes physiques",
+   "texte": "Up to 3 founders who are natural persons"
+  }
+ },
+ "creation.sa": {
+  "delai": {
+   "fr": "Projet de statuts et documents de fondation dans les 5 jours ouvrables dès réception des informations complètes ; le délai d'inscription dépend du registre du commerce.",
+   "texte": "Draft articles of association and incorporation documents within 5 working days of receiving complete information; the registration time depends on the commercial register."
+  },
+  "depassement": {
+   "fr": "Plus de 3 fondateurs, fondateur personne morale ou siège hors du canton de Genève : prix confirmé dans l'offre écrite.",
+   "texte": "More than 3 founders, a founder that is a legal entity or a registered office outside the canton of Geneva: price confirmed in the written offer."
+  }
+ },
+ "domiciliation.siege": {
+  "delai": {
+   "fr": "Attestation de domiciliation remise dans les 5 jours ouvrables une fois votre identité et celle des ayants droit vérifiées.",
+   "texte": "Domiciliation certificate delivered within 5 working days once the identity checks are complete."
+  },
+  "depassement": {
+   "fr": "Au-delà de 20 envois par mois : tarif horaire du support administratif après préavis.",
+   "texte": "Above 20 mailings per month: administrative support hourly rate after prior notice."
+  }
+ },
+ "ouverture.dossier": {
+  "delai": {
+   "fr": "Dossier ouvert dans les 5 jours ouvrables dès réception des documents complets.",
+   "texte": "File opened within 5 working days of receiving the complete documents."
+  },
+  "depassement": {
+   "fr": "Dû une fois par entreprise (société ou raison individuelle), à l'ouverture du premier mandat récurrent (comptabilité, salaires, TVA, déclaration fiscale ou domiciliation), y compris un mandat chiffré sur devis. Pas dû pour une création de société seule ni pour une entreprise déjà cliente.",
+   "texte": "Due once per business (company or sole proprietorship), when the first recurring engagement is opened (accounting, payroll, VAT, tax return or domiciliation), including an engagement priced on quotation. Not due for a company formation alone or for a business that is already a client."
+  }
+ },
+ "taux.associe": {
+  "delai": {
+   "fr": "Indiqué dans le préavis.",
+   "texte": "Stated in the prior notice."
+  },
+  "depassement": {
+   "fr": "Sans objet : facturation au temps passé.",
+   "texte": "Not applicable: billed on time spent."
+  }
+ },
+ "taux.comptable_senior": {
+  "delai": {
+   "fr": "Indiqué dans le préavis.",
+   "texte": "Stated in the prior notice."
+  },
+  "depassement": {
+   "fr": "Sans objet : facturation au temps passé.",
+   "texte": "Not applicable: billed on time spent."
+  }
+ },
+ "taux.comptable": {
+  "delai": {
+   "fr": "Indiqué dans le préavis.",
+   "texte": "Stated in the prior notice."
+  },
+  "depassement": {
+   "fr": "Sans objet : facturation au temps passé.",
+   "texte": "Not applicable: billed on time spent."
+  }
+ },
+ "taux.support_admin": {
+  "delai": {
+   "fr": "Indiqué dans le préavis.",
+   "texte": "Stated in the prior notice."
+  },
+  "depassement": {
+   "fr": "Sans objet : facturation au temps passé.",
+   "texte": "Not applicable: billed on time spent."
+  }
+ }
+}

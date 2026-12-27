@@ -1,0 +1,36 @@
+/* Études chiffrées : graphiques en barres (tableau HTML) et encadré final (graphiques.tsx). Une teinte de marque pour
+   la série unique, textes en encres du site, filets discrets ; aucune largeur fixe. */
+.etude-corps > .prose + .etude-graph, .etude-corps > .etude-graph + .prose { margin-top: 8px; }
+.etude-graph { margin: 8px 0 32px; max-width: 66ch; }
+.etude-graph figcaption { display: flex; flex-direction: column; gap: 2px; margin-bottom: 12px; }
+.etude-graph-t { font: 600 16px/1.4 var(--f-text); color: var(--ink); }
+.etude-graph-s { font-size: 14px; color: var(--ink-2); }
+.etude-barres { width: 100%; border-collapse: collapse; font-size: 15px; font-variant-numeric: tabular-nums; }
+.etude-barres thead th { font-size: 14px; font-weight: 500; color: var(--ink-2); text-align: left; padding: 0 0 6px; border-bottom: 1px solid var(--ink); }
+.etude-barres thead th:last-child { text-align: right; }
+.etude-barres tbody th { width: 3.5em; text-align: left; font-weight: 400; color: var(--ink-2); padding: 3px 12px 3px 0; white-space: nowrap; }
+.etude-barres td { padding: 3px 0; }
+.etude-ligne { display: flex; align-items: center; gap: 10px; }
+.etude-piste { flex: 1 1 auto; min-width: 0; }
+.etude-barre { display: block; height: 14px; min-width: 2px; background: var(--petrol); border-radius: var(--radius); }
+.etude-val { flex: 0 0 4.5em; text-align: right; color: var(--ink); }
+.etude-barres tbody tr + tr > * { border-top: 1px solid var(--rule-soft); }
+.etude-encadre { margin: 40px 0 8px; padding: 20px 24px; background: var(--sheet); border: 1px solid var(--rule); border-radius: var(--radius); }
+.etude-encadre > :first-child { margin-top: 0; }
+.etude-encadre > :last-child { margin-bottom: 0; }
+@media print { .etude-barre { print-color-adjust: exact; -webkit-print-color-adjust: exact; } }
+.etude-graph .nw { white-space: nowrap; }
+/* Indice des formes juridiques (formes.tsx) : barres empilées à 100 %, légende, tableau défilant sur mobile. */
+.formes-graph { min-width: 0; }
+.formes-defile { overflow-x: auto; max-width: 100%; }
+.formes-table { min-width: 640px; }
+.formes-table td { text-align: right; white-space: nowrap; padding-left: 10px; }
+.formes-table td:first-of-type { text-align: left; }
+.formes-total { display: inline-block; min-width: 4em; }
+.formes-pile { display: inline-flex; width: 140px; height: 12px; vertical-align: middle; margin-left: 8px; border-radius: var(--radius); overflow: hidden; }
+.formes-pile > span { display: block; height: 100%; }
+.formes-legende { display: flex; flex-wrap: wrap; gap: 6px 16px; list-style: none; padding: 0; margin: 0 0 10px; font-size: 14px; color: var(--ink-2); }
+.formes-legende span { display: inline-block; width: 12px; height: 12px; margin-right: 6px; vertical-align: -1px; border: 1px solid var(--rule); }
+.formes-phrase { font-size: 18px; }
+.formes-code { width: 100%; font: 13px/1.4 ui-monospace, monospace; }
+@media print { .formes-pile > span, .formes-legende span { print-color-adjust: exact; -webkit-print-color-adjust: exact; } }

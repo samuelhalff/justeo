@@ -1,0 +1,13 @@
+name: Préparer le site
+description: Node (version de .nvmrc) et dépendances du site (npm ci).
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+      with:
+        node-version-file: .nvmrc
+        cache: npm
+        cache-dependency-path: site/package-lock.json
+    - shell: bash
+      working-directory: site
+      run: npm ci --no-audit --no-fund

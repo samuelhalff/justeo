@@ -1,0 +1,106 @@
+name: Disponibilité
+
+# Contrôle de https://justeo.ch toutes les 3 heures (cron ci-dessous) : build servi = dernière release confirmée
+# (état lu par la clé de déploiement, commande status), pas de page d'attente ni de noindex après le lancement,
+# cinq accueils, sitemap, robots.txt. Échec confirmé (3 essais espacés) → ouvre une issue « Site indisponible » (une seule
+# à la fois) ; retour à la normale → commentaire + fermeture. Toutes les 3 h et non toutes les 5 min : dépôt privé,
+# minutes Actions comptées (8 exécutions par jour, ~240 min/mois). Voir docs/mesure.md.
+
+on:
+  schedule:
+    - cron: '17 */3 * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: uptime
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+
+      - name: "Accès SSH (lecture de l'état par la commande status de la clé restreinte)"
+        uses: ./.github/actions/ssh-deploy
+        with:
+          key: ${{ secrets.DEPLOY_SSH_KEY }}
+          known_hosts: ${{ secrets.DEPLOY_SSH_KNOWN_HOSTS }}
+
+      # Avant le lancement (aucune release confirmée sur le serveur) : la page d'attente est l'état normal.
+      # Après : le build servi doit être la dernière release confirmée par un déploiement (deploy-site.sh, commit),
+      # jamais une page d'attente ni un noindex, et les cinq accueils doivent répondre 200.
+      - name: Contrôle
+        id: check
+        env:
+          DEPLOY_SSH_HOST: ${{ secrets.DEPLOY_SSH_HOST }}
+        run: |
+          set -u
+          source scripts/deploy-common.sh
+          SITE=https://justeo.ch
+          probe() {
+            local body code conf cur h l
+            conf=$(remote_state confirmed) || { echo "état du serveur illisible"; return 1; }
+            cur=$(remote_state current) || { echo "état du serveur illisible"; return 1; }
+            body=$(curl -fsS --max-time 20 "$SITE/health.json?t=$(date +%s)") || { echo "health.json injoignable"; return 1; }
+            echo "$body" | jq -e '.site == "justeo.ch" and (.buildId | strings | test("^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$"))' >/dev/null || { echo "identité ou buildId de health.json invalide"; return 1; }
+            code=$(curl -s -o /dev/null -L --max-time 20 -w '%{http_code}' "$SITE/")
+            [ "$code" = 200 ] || { echo "accueil HTTP $code"; return 1; }
+            if [ -z "$conf" ]; then
+              # Mode prélancement seulement si aucune release n'a jamais été confirmée (fichier confirmed disparu ≠ prélancement).
+              n=$(remote_state confirmations) || { echo "état du serveur illisible"; return 1; }
+              [ "${n:-0}" = 0 ] || { echo "fichier confirmed absent alors que $n release(s) ont été confirmées"; return 1; }
+              echo "$body" | jq -e '.placeholder == true' >/dev/null || { echo "aucune release confirmée mais pas de page d'attente en ligne (déploiement non confirmé ?)"; return 1; }
+              return 0
+            fi
+            [ "$cur" = "$conf" ] || { echo "release en ligne $cur ≠ dernière release confirmée $conf"; return 1; }
+            echo "$body" | jq -e --arg c "$conf" '.buildId == $c and (.placeholder // false) == false' >/dev/null || { echo "build servi ≠ release confirmée $conf, ou page d'attente"; return 1; }
+            for l in fr en de es pt; do
+              hf=$(mktemp); page=$(curl -s -D "$hf" --max-time 20 "$SITE/$l/") || page=""; h=$(cat "$hf"); rm -f "$hf"
+              code=$(sed -n '1s/^HTTP[^ ]* \([0-9]*\).*/\1/p' <<<"$h")
+              [ "$code" = 200 ] || { echo "/$l/ HTTP $code"; return 1; }
+              if grep -qi '^x-robots-tag:.*noindex' <<<"$h"; then echo "/$l/ : X-Robots-Tag noindex"; return 1; fi
+              python3 scripts/indexable.py page <<<"$page" 2>&1 || { echo "/$l/ : page vide ou balise noindex"; return 1; }
+            done
+            code=$(curl -s -o /dev/null --max-time 20 -w '%{http_code}' "$SITE/sitemap.xml")
+            [ "$code" = 200 ] || { echo "sitemap.xml HTTP $code"; return 1; }
+            rb=$(curl -fsS --max-time 20 "$SITE/robots.txt") || { echo "robots.txt injoignable"; return 1; }
+            python3 scripts/indexable.py robots <<<"$rb" 2>&1 || { echo "robots.txt refusé"; return 1; }
+            return 0
+          }
+          for i in 1 2 3; do
+            if msg=$(probe); then echo "ok=true" >> "$GITHUB_OUTPUT"; echo "OK (essai $i)"; exit 0; fi
+            echo "Essai $i : $msg"; [ "$i" -lt 3 ] && sleep 60
+          done
+          echo "ok=false" >> "$GITHUB_OUTPUT"
+          { echo 'msg<<EOF'; echo "$msg"; echo 'EOF'; } >> "$GITHUB_OUTPUT"
+
+      - name: Issue
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+          OK: ${{ steps.check.outputs.ok }}
+          MSG: ${{ steps.check.outputs.msg }}
+          RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          TITLE="Site indisponible : justeo.ch"
+          open=$(gh issue list --state open --search "in:title \"$TITLE\"" --json number --jq '.[0].number // empty')
+          if [ "$OK" = "true" ]; then
+            [ -n "$open" ] && gh issue comment "$open" --body "Rétabli ($(date -u +%FT%TZ)) — $RUN" && gh issue close "$open"
+            exit 0
+          fi
+          if [ -n "$open" ]; then
+            gh issue comment "$open" --body "Toujours en échec ($(date -u +%FT%TZ)) : $MSG — $RUN"
+          else
+            gh issue create --title "$TITLE" --body "Contrôle horaire en échec après 3 essais ($(date -u +%FT%TZ)).
+
+          Cause : $MSG
+
+          Run : $RUN"
+          fi
+          exit 1

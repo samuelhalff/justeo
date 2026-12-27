@@ -1,0 +1,160 @@
+{
+ "comptabilite.suivi_simple": {
+  "delai": {
+   "fr": "Comptes annuels sous 6 semaines après réception de toutes les pièces de l’exercice.",
+   "texte": "Jahresrechnung innert 6 Wochen nach Eingang aller Belege des Geschäftsjahres."
+  },
+  "depassement": {
+   "fr": "Au-delà de 300 écritures par an ou d'un compte bancaire, l'offre écrite fixe le prix mensuel selon le volume. Si l'exercice dépasse ensuite le volume convenu, chaque tranche de 1’000 écritures en plus coûte CHF 500, même entamée, et chaque compte bancaire ou carte en plus CHF 300 par an. Ces suppléments s’entendent hors TVA. Nous vous prévenons avant d'appliquer ces suppléments aux exercices suivants. Les corrections au-delà des écritures de bouclement sont facturées au tarif horaire.",
+   "texte": "Über 300 Buchungen pro Jahr oder ein Bankkonto hinaus legt die schriftliche Offerte den Monatspreis nach Volumen fest. Übersteigt ein Geschäftsjahr danach das vereinbarte Volumen, kostet jede weitere angefangene Tranche von 1’000 Buchungen CHF 500 und jedes weitere Bankkonto oder jede weitere Karte CHF 300 pro Jahr. Wir informieren Sie, bevor wir diese Zuschläge auf die folgenden Geschäftsjahre anwenden. Korrekturen über die Abschlussbuchungen hinaus werden zum Stundensatz verrechnet. Die Zuschläge verstehen sich exkl. MWST."
+  },
+  "volume": {
+   "fr": "Jusqu'à 300 écritures par an et un compte bancaire",
+   "texte": "Bis zu 300 Buchungen pro Jahr und ein Bankkonto"
+  }
+ },
+ "tva.decomptes": {
+  "delai": {
+   "fr": "Nous déposons le décompte dans le délai légal si vous nous remettez les pièces dans les 30 jours suivant la fin de la période.",
+   "texte": "Wir reichen die Abrechnung fristgerecht ein, wenn Sie uns die Belege innert 30 Tagen nach Ende der Periode übergeben."
+  },
+  "depassement": {
+   "fr": "Décomptes supplémentaires ou travaux exclus : tarif horaire après préavis.",
+   "texte": "Zusätzliche Abrechnungen oder ausgeschlossene Arbeiten: Stundenansatz nach Vorankündigung."
+  }
+ },
+ "fiscalite.declaration_societe": {
+  "delai": {
+   "fr": "Déclaration prête dans les 4 semaines dès réception des comptes approuvés et des données complètes, dans le délai légal ou prolongé.",
+   "texte": "Steuererklärung innert 4 Wochen nach Erhalt der genehmigten Jahresrechnung und der vollständigen Angaben bereit, innert der gesetzlichen oder verlängerten Frist."
+  },
+  "depassement": {
+   "fr": "Imposition dans plusieurs cantons : prix fixé dans l'offre écrite. Travail hors forfait, après préavis : tarif horaire de la catégorie qui l'exécute.",
+   "texte": "Besteuerung in mehreren Kantonen: Preis in der schriftlichen Offerte. Arbeiten ausserhalb der Pauschale, nach Vorankündigung: Stundenansatz der ausführenden Kategorie."
+  }
+ },
+ "salaires.par_collaborateur": {
+  "delai": {
+   "fr": "Fiches de salaire et fichier de paiement sous 3 jours ouvrables après réception de toutes les données.",
+   "texte": "Lohnabrechnungen und Zahlungsdatei innert 3 Arbeitstagen nach Eingang aller Lohndaten."
+  },
+  "depassement": {
+   "fr": "Paie hors cycle, éléments au-delà de 5 par fiche ou travaux exclus : tarif horaire du support administratif après préavis.",
+   "texte": "Lohnlauf ausserhalb des Zyklus, mehr als 5 Positionen pro Abrechnung oder ausgeschlossene Arbeiten: Stundenansatz der administrativen Unterstützung nach Vorankündigung."
+  }
+ },
+ "salaires.impot_source": {
+  "delai": {
+   "fr": "Avec la paie du mois.",
+   "texte": "Mit dem Lohnlauf des Monats."
+  },
+  "depassement": {
+   "fr": "Canton supplémentaire : prix fixé dans l'offre écrite. Travail hors forfait, après préavis : tarif horaire de la catégorie qui l'exécute.",
+   "texte": "Zusätzlicher Kanton: Preis in der schriftlichen Offerte. Arbeiten ausserhalb der Pauschale, nach Vorankündigung: Stundenansatz der ausführenden Kategorie."
+  }
+ },
+ "salaires.entree": {
+  "delai": {
+   "fr": "Avec la première paie du salarié.",
+   "texte": "Mit dem ersten Lohnlauf der Mitarbeiterin oder des Mitarbeiters."
+  },
+  "depassement": {
+   "fr": "Travail hors forfait, après préavis : tarif horaire de la catégorie qui l'exécute.",
+   "texte": "Arbeiten ausserhalb der Pauschale, nach Vorankündigung: Stundenansatz der ausführenden Kategorie."
+  }
+ },
+ "salaires.sortie": {
+  "delai": {
+   "fr": "Avec la dernière paie du salarié.",
+   "texte": "Mit dem letzten Lohnlauf der Mitarbeiterin oder des Mitarbeiters."
+  },
+  "depassement": {
+   "fr": "Travail hors forfait, après préavis : tarif horaire de la catégorie qui l'exécute.",
+   "texte": "Arbeiten ausserhalb der Pauschale, nach Vorankündigung: Stundenansatz der ausführenden Kategorie."
+  }
+ },
+ "creation.sarl": {
+  "delai": {
+   "fr": "Projet de statuts et documents de fondation dans les 5 jours ouvrables dès réception des informations complètes ; le délai d'inscription dépend du registre du commerce.",
+   "texte": "Statutenentwurf und Gründungsunterlagen innert 5 Arbeitstagen nach Erhalt der vollständigen Angaben; die Dauer der Eintragung hängt vom Handelsregister ab."
+  },
+  "depassement": {
+   "fr": "Plus de 3 fondateurs, fondateur personne morale ou siège hors du canton de Genève : prix confirmé dans l'offre écrite.",
+   "texte": "Mehr als 3 Gründer, eine juristische Person als Gründerin oder Sitz ausserhalb des Kantons Genf: Preis in der schriftlichen Offerte bestätigt."
+  },
+  "fondateurs": {
+   "fr": "Jusqu'à 3 fondateurs, personnes physiques",
+   "texte": "Bis zu 3 Gründer, natürliche Personen"
+  }
+ },
+ "creation.sa": {
+  "delai": {
+   "fr": "Projet de statuts et documents de fondation dans les 5 jours ouvrables dès réception des informations complètes ; le délai d'inscription dépend du registre du commerce.",
+   "texte": "Statutenentwurf und Gründungsunterlagen innert 5 Arbeitstagen nach Erhalt der vollständigen Angaben; die Dauer der Eintragung hängt vom Handelsregister ab."
+  },
+  "depassement": {
+   "fr": "Plus de 3 fondateurs, fondateur personne morale ou siège hors du canton de Genève : prix confirmé dans l'offre écrite.",
+   "texte": "Mehr als 3 Gründer, eine juristische Person als Gründerin oder Sitz ausserhalb des Kantons Genf: Preis in der schriftlichen Offerte bestätigt."
+  }
+ },
+ "domiciliation.siege": {
+  "delai": {
+   "fr": "Attestation de domiciliation remise dans les 5 jours ouvrables une fois votre identité et celle des ayants droit vérifiées.",
+   "texte": "Domizilbestätigung innert 5 Arbeitstagen nach abgeschlossener Identitätsprüfung."
+  },
+  "depassement": {
+   "fr": "Au-delà de 20 envois par mois : tarif horaire du support administratif après préavis.",
+   "texte": "Über 20 Sendungen pro Monat: Stundenansatz der administrativen Unterstützung nach Vorankündigung."
+  }
+ },
+ "ouverture.dossier": {
+  "delai": {
+   "fr": "Dossier ouvert dans les 5 jours ouvrables dès réception des documents complets.",
+   "texte": "Dossier innert 5 Arbeitstagen nach Erhalt der vollständigen Unterlagen eröffnet."
+  },
+  "depassement": {
+   "fr": "Dû une fois par entreprise (société ou raison individuelle), à l'ouverture du premier mandat récurrent (comptabilité, salaires, TVA, déclaration fiscale ou domiciliation), y compris un mandat chiffré sur devis. Pas dû pour une création de société seule ni pour une entreprise déjà cliente.",
+   "texte": "Einmal pro Unternehmen (Gesellschaft oder Einzelunternehmen) geschuldet, bei Eröffnung des ersten wiederkehrenden Mandats (Buchhaltung, Löhne, MWST, Steuererklärung oder Domizil), auch bei einem Mandat auf Offerte. Nicht geschuldet für eine reine Gründung oder für ein Unternehmen, das bereits Kunde ist."
+  }
+ },
+ "taux.associe": {
+  "delai": {
+   "fr": "Indiqué dans le préavis.",
+   "texte": "In der Vorankündigung angegeben."
+  },
+  "depassement": {
+   "fr": "Sans objet : facturation au temps passé.",
+   "texte": "Entfällt: Abrechnung nach Zeitaufwand."
+  }
+ },
+ "taux.comptable_senior": {
+  "delai": {
+   "fr": "Indiqué dans le préavis.",
+   "texte": "In der Vorankündigung angegeben."
+  },
+  "depassement": {
+   "fr": "Sans objet : facturation au temps passé.",
+   "texte": "Entfällt: Abrechnung nach Zeitaufwand."
+  }
+ },
+ "taux.comptable": {
+  "delai": {
+   "fr": "Indiqué dans le préavis.",
+   "texte": "In der Vorankündigung angegeben."
+  },
+  "depassement": {
+   "fr": "Sans objet : facturation au temps passé.",
+   "texte": "Entfällt: Abrechnung nach Zeitaufwand."
+  }
+ },
+ "taux.support_admin": {
+  "delai": {
+   "fr": "Indiqué dans le préavis.",
+   "texte": "In der Vorankündigung angegeben."
+  },
+  "depassement": {
+   "fr": "Sans objet : facturation au temps passé.",
+   "texte": "Entfällt: Abrechnung nach Zeitaufwand."
+  }
+ }
+}

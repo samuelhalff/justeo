@@ -1,0 +1,67 @@
+{
+  "ci": {
+    "collect": {
+      "startServerCommand": "node scripts/serve-out.mjs 4173",
+      "startServerReadyPattern": "listening on",
+      "startServerReadyTimeout": 15000,
+      "url": [
+        "http://127.0.0.1:4173/fr/",
+        "http://127.0.0.1:4173/en/",
+        "http://127.0.0.1:4173/de/",
+        "http://127.0.0.1:4173/es/",
+        "http://127.0.0.1:4173/pt/",
+        "http://127.0.0.1:4173/fr/services/comptabilite/",
+        "http://127.0.0.1:4173/fr/services/salaires/",
+        "http://127.0.0.1:4173/fr/services/tva/",
+        "http://127.0.0.1:4173/fr/services/odoo/",
+        "http://127.0.0.1:4173/fr/tarifs/",
+        "http://127.0.0.1:4173/fr/contact/",
+        "http://127.0.0.1:4173/fr/espace-client/",
+        "http://127.0.0.1:4173/fr/services/",
+        "http://127.0.0.1:4173/fr/outils/estimation-honoraires/",
+        "http://127.0.0.1:4173/fr/guides/",
+        "http://127.0.0.1:4173/fr/guides/creer-sarl-geneve/"
+      ],
+      "numberOfRuns": 3,
+      "settings": {
+        "chromeFlags": "--headless=new --no-sandbox --disable-dev-shm-usage"
+      }
+    },
+    "assert": {
+      "assertions": {
+        "categories:performance": [
+          "error",
+          {
+            "minScore": 0.95,
+            "aggregationMethod": "median-run"
+          }
+        ],
+        "categories:seo": [
+          "error",
+          {
+            "minScore": 1,
+            "aggregationMethod": "median-run"
+          }
+        ],
+        "categories:accessibility": [
+          "error",
+          {
+            "minScore": 0.95,
+            "aggregationMethod": "median-run"
+          }
+        ],
+        "cumulative-layout-shift": [
+          "error",
+          {
+            "maxNumericValue": 0.049,
+            "aggregationMethod": "median"
+          }
+        ]
+      }
+    },
+    "upload": {
+      "target": "filesystem",
+      "outputDir": ".lighthouseci/mobile"
+    }
+  }
+}

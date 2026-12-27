@@ -1,0 +1,39 @@
+{
+  "pays": "Switzerland",
+  "credit": "Justeo (justeo.ch), based on data from the Swiss Federal Statistical Office (FSO)",
+  "source": "Source: FSO, table",
+  "etat": "database as of",
+  "colonnes": {
+    "annee": "Year",
+    "emplois": "Jobs",
+    "faillites": "Company bankruptcies"
+  },
+  "graphiques": {
+    "emplois_ch": "Jobs in accounting and fiduciary activities (NOGA 692000), Switzerland",
+    "faillites_ch": "Company bankruptcy proceedings opened in Switzerland, all sectors"
+  },
+  "formes": {
+    "titreSerie": "New businesses entered in the Swiss commercial register, by legal form",
+    "titreCantons": "Legal form of new businesses by canton, {trimestre}",
+    "source": "Source: SOGC, new entries (HR01), amtsblattportal.ch; calculation by Justeo",
+    "colTrimestre": "Quarter",
+    "colTotal": "New businesses",
+    "colCanton": "Canton",
+    "colInscriptions": "HR01 entries",
+    "colHors": "Branches, associations and foundations",
+    "groupes": {
+      "ei": "Sole proprietorship",
+      "sarl": "GmbH/Sàrl",
+      "sa": "AG/SA",
+      "personnes": "Partnerships",
+      "autres": "Other forms"
+    },
+    "citation": "In {trimestre}, {ei} of the {total} new businesses entered in the Swiss commercial register were sole proprietorships, {sarl} limited liability companies (GmbH/Sàrl) and {sa} companies limited by shares (AG/SA).",
+    "comparaison": "A year earlier, in {trimestre}, the shares were {ei}, {sarl} and {sa}.",
+    "csv": "Download the data (CSV)",
+    "integrer": "Embed this chart on your site",
+    "integrerAide": "HTML code to paste into your page: the chart image, with the source and a link to this page.",
+    "alt": "Share of sole proprietorships, GmbH/Sàrl and AG/SA among new Swiss businesses, by quarter",
+    "credit": "Justeo, based on the SOGC (amtsblattportal.ch)"
+  }
+}

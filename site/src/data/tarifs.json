@@ -1,0 +1,593 @@
+{
+  "version": "2026-12-21",
+  "devise": "CHF",
+  "statut": "publie",
+  "regle": "Seuls ces montants peuvent apparaître sur le site. Toute prestation absente de « tarifs » est sur devis.",
+  "tva": {
+    "regime": "HT",
+    "arrondi_centimes": 5,
+    "taux_normal": 8.1,
+    "fait": "tva.taux_normal",
+    "regle_affichage": "Tous les montants s'entendent hors TVA (HT). Les lignes dont la clientèle est « particuliers » ou « tous » affichent aussi le prix TVA comprise (TTC), arrondi à 5 centimes, car la publicité adressée aux consommateurs doit indiquer le prix à payer effectivement (art. 2 al. 1 let. d et art. 13 al. 1 OIP, fait oip.publicite_prix_effectif)."
+  },
+  "conditions_generales": [
+    "Les prix supposent des données complètes, remises aux dates indiquées pour chaque prestation.",
+    "Un travail hors du périmètre décrit est facturé au tarif horaire, après un préavis écrit indiquant sa nature et une estimation du temps, et votre accord. Un travail important fait l'objet d'une offre séparée.",
+    "Les forfaits mensuels sont facturés chaque mois, les forfaits annuels une fois par an (la domiciliation au début du mandat puis en janvier), les prestations uniques à leur exécution et le travail au tarif horaire chaque mois.",
+    "Factures payables à 30 jours.",
+    "Les prix sont revus après 12 mois, pour les périodes futures uniquement ; un dépassement de volume s'applique aussi aux seules périodes futures, après préavis.",
+    "Montants en CHF hors TVA ; la TVA au taux normal s'y ajoute.",
+    "Les frais de tiers (émoluments, frais de port, traductions) sont refacturés au coût réel, avec l'accord préalable du client, sauf ceux compris dans un forfait (notaire et registre du commerce de la création).",
+    "Le montant qui engage est celui de l'offre écrite acceptée.",
+    "Droit suisse ; for à Genève, sous réserve des fors impératifs applicables aux consommateurs."
+  ],
+  "tarifs": [
+    {
+      "id": "comptabilite.suivi_simple",
+      "ecritures_an": 300,
+      "service": "comptabilite",
+      "libelle": "Tenue de la comptabilité et comptes annuels, dossier simple",
+      "type": "prix_plancher",
+      "montant": 149,
+      "affichage": "dès CHF 149 HT par mois",
+      "unite": "mois",
+      "periodicite": "mensuelle",
+      "clientele": "entreprises",
+      "inclus": [
+        "1 société ou 1 raison individuelle, comptabilité tenue en CHF",
+        "Jusqu'à 300 écritures par exercice, toutes natures confondues ; une écriture est une pièce comptabilisée : une facture fournisseur, une facture client, une ligne de relevé bancaire ou le journal mensuel des salaires. Les écritures de bouclement ne sont pas comptées",
+        "1 compte bancaire",
+        "Saisie, rapprochement bancaire et contrôle des comptes de tiers",
+        "1 jeu de comptes annuels par exercice (bilan, compte de résultat et, lorsqu'elle est exigée, annexe), écritures de bouclement comprises",
+        "Réponses aux questions de l'organe de révision, s'il y en a un : jusqu'à 2 heures par an"
+      ],
+      "exclus": [
+        "Décomptes TVA (forfait TVA)",
+        "Déclaration d'impôt de la société (forfait fiscal)",
+        "Salaires (forfait salaires)",
+        "Cartes de crédit d'entreprise et comptes bancaires supplémentaires",
+        "Comptes en monnaie étrangère",
+        "Comptes intermédiaires et situations en cours d'exercice",
+        "Comptabilité analytique, centres de coûts ou projets",
+        "Reprise, reconstitution ou correction d'exercices antérieurs au mandat",
+        "Saisie de pièces remises sur papier",
+        "Budget, plan financier, reporting aux investisseurs",
+        "Procès-verbaux et assemblée générale (secrétariat de société)",
+        "Révision des comptes : elle est faite par un réviseur indépendant"
+      ],
+      "conditions": [],
+      "prealables": [
+        "Pièces transmises sous forme numérique au fil de l'année",
+        "Relevés bancaires complets de l'exercice",
+        "Dernières pièces de l'exercice remises au plus tard 3 mois après la clôture"
+      ],
+      "delai": "Comptes annuels sous 6 semaines après réception de toutes les pièces de l’exercice.",
+      "depassement": "Au-delà de 300 écritures par an ou d'un compte bancaire, l'offre écrite fixe le prix mensuel selon le volume. Si l'exercice dépasse ensuite le volume convenu, chaque tranche de 1’000 écritures en plus coûte CHF 500, même entamée, et chaque compte bancaire ou carte en plus CHF 300 par an. Ces suppléments s’entendent hors TVA. Nous vous prévenons avant d'appliquer ces suppléments aux exercices suivants. Les corrections au-delà des écritures de bouclement sont facturées au tarif horaire.",
+      "appel": true,
+      "publiable": true,
+      "volume": "Jusqu'à 300 écritures par an et un compte bancaire"
+    },
+    {
+      "id": "tva.decomptes",
+      "service": "tva",
+      "libelle": "Décomptes TVA de l'année",
+      "type": "forfait",
+      "montant": 1000,
+      "affichage": "CHF 1’000 HT par an",
+      "unite": "an",
+      "periodicite": "annuelle",
+      "clientele": "entreprises",
+      "inclus": [
+        "1 entreprise assujettie",
+        "Tous les décomptes ordinaires de l'année : jusqu'à 4 décomptes trimestriels (méthode effective) ou 2 décomptes semestriels (taux de la dette fiscale nette), ou le décompte annuel si l'entreprise l'a choisi",
+        "Impôt sur les acquisitions pour les prestations achetées à l'étranger et comptabilisées",
+        "Concordance annuelle du chiffre d'affaires et de l'impôt préalable, et décompte de correction s'il y a lieu",
+        "Dépôt électronique des décomptes"
+      ],
+      "exclus": [
+        "Analyse de l'assujettissement, immatriculation, choix ou changement de méthode et radiation",
+        "Décomptes mensuels",
+        "Correction de l'impôt préalable pour usage mixte (double affectation)",
+        "Formalités douanières d'importation et d'exportation",
+        "Contrôle de l'AFC, demandes de renseignements et contentieux",
+        "Corrections de périodes antérieures au mandat",
+        "Groupe TVA"
+      ],
+      "conditions": [],
+      "prealables": [
+        "Comptabilité tenue par nos soins ; à défaut, le prix est fixé dans l'offre écrite",
+        "Pièces de la période remises au plus tard 30 jours après la fin de la période"
+      ],
+      "delai": "Nous déposons le décompte dans le délai légal si vous nous remettez les pièces dans les 30 jours suivant la fin de la période.",
+      "depassement": "Décomptes supplémentaires ou travaux exclus : tarif horaire après préavis.",
+      "appel": true,
+      "publiable": true
+    },
+    {
+      "id": "fiscalite.declaration_societe",
+      "service": "fiscalite-entreprises",
+      "libelle": "Déclaration d'impôt d'une Sàrl ou d'une SA",
+      "type": "forfait",
+      "montant": 1000,
+      "affichage": "CHF 1’000 HT par an",
+      "unite": "an",
+      "periodicite": "annuelle",
+      "clientele": "entreprises",
+      "inclus": [
+        "1 déclaration d'impôt par an pour 1 Sàrl ou 1 SA",
+        "Imposition dans 1 seul canton (Genève ou Vaud)",
+        "Formulaires et annexes ordinaires de la déclaration",
+        "Dépôt de la déclaration",
+        "1 demande de prolongation du délai de dépôt ; un émolument éventuel de l'administration est refacturé au coût",
+        "Contrôle de l'avis de taxation reçu"
+      ],
+      "exclus": [
+        "Répartition intercantonale ou internationale",
+        "Réclamation et recours contre la taxation",
+        "Rescrits fiscaux (rulings), restructurations, prix de transfert",
+        "Déclaration d'impôt anticipé sur les dividendes",
+        "Déclarations d'impôt des associés ou des actionnaires (impôts des particuliers)"
+      ],
+      "conditions": [],
+      "prealables": [
+        "Comptes annuels approuvés",
+        "Données complètes remises au plus tard 2 mois avant le délai de dépôt"
+      ],
+      "delai": "Déclaration prête dans les 4 semaines dès réception des comptes approuvés et des données complètes, dans le délai légal ou prolongé.",
+      "depassement": "Imposition dans plusieurs cantons : prix fixé dans l'offre écrite. Travail hors forfait, après préavis : tarif horaire de la catégorie qui l'exécute.",
+      "appel": true,
+      "publiable": true
+    },
+    {
+      "id": "salaires.par_collaborateur",
+      "service": "salaires",
+      "libelle": "Gestion des salaires, par collaborateur",
+      "type": "forfait",
+      "montant": 40,
+      "affichage": "CHF 40 HT par salarié et par mois",
+      "unite": "collaborateur et mois",
+      "periodicite": "mensuelle",
+      "clientele": "entreprises",
+      "inclus": [
+        "1 paie par mois",
+        "1 fiche de salaire par collaborateur et par mois",
+        "Jusqu'à 5 éléments variables par fiche (heures, primes, indemnités)",
+        "Décomptes et récapitulations annuelles AVS/AI/APG/AC, allocations familiales, LPP, LAA/LAAC et indemnités journalières maladie : 1 assureur par branche",
+        "Certificats de salaire annuels",
+        "Fichier de paiement des salaires ; le versement reste validé par l'employeur",
+        "Journal comptable de la paie"
+      ],
+      "exclus": [
+        "Entrées et sorties de collaborateurs (forfaits par événement)",
+        "Impôt à la source (supplément par collaborateur)",
+        "Paies supplémentaires hors du cycle mensuel",
+        "Corrections de mois déjà clôturés",
+        "Suivi des cas d'accident et de maladie",
+        "Permis de travail, détachements, certificats A1",
+        "Contrats de travail et certificats de travail",
+        "Plans d'intéressement et actions de collaborateurs"
+      ],
+      "conditions": [],
+      "prealables": [
+        "Éléments variables transmis au plus tard le 20 du mois",
+        "Affiliations aux assurances sociales existantes ou demandées par l'employeur ; sur demande, nous préparons les demandes manquantes, signées par l'employeur, au tarif horaire du support administratif après préavis",
+        "Employeur professionnel (entreprise ou indépendant) ; un particulier employeur de personnel de maison reçoit une offre avec prix TVA comprise"
+      ],
+      "delai": "Fiches de salaire et fichier de paiement sous 3 jours ouvrables après réception de toutes les données.",
+      "depassement": "Paie hors cycle, éléments au-delà de 5 par fiche ou travaux exclus : tarif horaire du support administratif après préavis.",
+      "appel": true,
+      "publiable": true
+    },
+    {
+      "id": "salaires.impot_source",
+      "service": "salaires",
+      "libelle": "Supplément impôt à la source, par collaborateur imposé à la source",
+      "type": "forfait",
+      "montant": 20,
+      "affichage": "CHF 20 HT par salarié et par mois",
+      "unite": "collaborateur et mois",
+      "periodicite": "mensuelle",
+      "clientele": "entreprises",
+      "inclus": [
+        "Retenue selon le barème applicable",
+        "Décomptes à l'administration fiscale d'1 canton par employeur",
+        "Annonces de changement de barème en cours d'emploi",
+        "Récapitulation annuelle"
+      ],
+      "exclus": [
+        "Annonces d'entrée et de sortie (comprises dans les forfaits d'entrée et de sortie)",
+        "Deuxième canton d'impôt à la source et suivants (prix fixé dans l'offre écrite)",
+        "Demandes de rectification et taxation ordinaire ultérieure du collaborateur (impôts des particuliers)",
+        "Corrections de périodes antérieures au mandat"
+      ],
+      "conditions": [],
+      "prealables": [
+        "Permis, état civil et barème du collaborateur communiqués à l'entrée et à chaque changement"
+      ],
+      "delai": "Avec la paie du mois.",
+      "depassement": "Canton supplémentaire : prix fixé dans l'offre écrite. Travail hors forfait, après préavis : tarif horaire de la catégorie qui l'exécute.",
+      "appel": false,
+      "publiable": true
+    },
+    {
+      "id": "salaires.entree",
+      "service": "salaires",
+      "libelle": "Entrée d'un collaborateur",
+      "type": "forfait",
+      "montant": 350,
+      "affichage": "CHF 350 HT par salarié",
+      "unite": "collaborateur",
+      "periodicite": "unique",
+      "clientele": "entreprises",
+      "inclus": [
+        "Ouverture du dossier du collaborateur dans la paie",
+        "Annonces aux assurances sociales et, le cas échéant, à l'impôt à la source",
+        "Contrôle des données d'entrée (numéro AVS, permis, coordonnées bancaires)"
+      ],
+      "exclus": [
+        "Fiche de salaire du mois d'entrée : forfait mensuel en plus",
+        "Contrat de travail",
+        "Demande de permis de travail"
+      ],
+      "conditions": [
+        "Collaborateurs déjà en place à l'ouverture du mandat : aucun forfait d'entrée"
+      ],
+      "prealables": [
+        "Données d'entrée transmises au plus tard le 20 du premier mois de salaire"
+      ],
+      "delai": "Avec la première paie du salarié.",
+      "depassement": "Travail hors forfait, après préavis : tarif horaire de la catégorie qui l'exécute.",
+      "appel": false,
+      "publiable": true
+    },
+    {
+      "id": "salaires.sortie",
+      "service": "salaires",
+      "libelle": "Sortie d'un collaborateur",
+      "type": "forfait",
+      "montant": 150,
+      "affichage": "CHF 150 HT par salarié",
+      "unite": "collaborateur",
+      "periodicite": "unique",
+      "clientele": "entreprises",
+      "inclus": [
+        "Décompte final de salaire, sur la base des soldes de vacances et d'heures transmis par l'employeur",
+        "Annonces de sortie aux assurances sociales et à l'impôt à la source",
+        "Certificat de salaire de sortie"
+      ],
+      "exclus": [
+        "Fiche de salaire du mois de sortie : forfait mensuel en plus",
+        "Certificat de travail",
+        "Calcul ou négociation d'une indemnité de départ, convention de résiliation"
+      ],
+      "conditions": [],
+      "prealables": [
+        "Date de sortie et soldes transmis au plus tard le 20 du dernier mois de salaire"
+      ],
+      "delai": "Avec la dernière paie du salarié.",
+      "depassement": "Travail hors forfait, après préavis : tarif horaire de la catégorie qui l'exécute.",
+      "appel": false,
+      "publiable": true
+    },
+    {
+      "id": "creation.sarl",
+      "fondateurs_max": 3,
+      "service": "creation-entreprise",
+      "libelle": "Création d'une Sàrl, notaire et registre du commerce compris",
+      "type": "forfait",
+      "montant": 2750,
+      "affichage": "CHF 2’750 HT par société",
+      "unite": "société",
+      "periodicite": "unique",
+      "clientele": "entreprises",
+      "inclus": [
+        "Entretien de cadrage : forme, capital, organes, raison de commerce",
+        "Statuts standard et documents de fondation, avec 1 série de modifications",
+        "Jusqu'à 3 fondateurs, personnes physiques",
+        "Capital minimum légal (CHF 20’000) libéré en espèces",
+        "Honoraires du notaire pour l'acte de fondation (1 séance de signature)",
+        "Émolument du registre du commerce pour l'inscription",
+        "Siège dans le canton de Genève",
+        "Transmission à la banque des documents pour le compte de consignation du capital",
+        "Suivi jusqu'à l'inscription au registre du commerce"
+      ],
+      "exclus": [
+        "Capital : il n'est pas un coût et reste à la société",
+        "Frais bancaires du compte de consignation et du compte courant",
+        "Accompagnement à l'ouverture du compte courant de la société : tarif horaire",
+        "Séance de signature supplémentaire ou nouvelle série de modifications : tarif horaire, notaire au coût",
+        "Supplément du notaire et du registre pour un capital supérieur au minimum légal, refacturé au coût",
+        "Apports en nature, reprises de biens et libération par compensation (rapport de fondation, attestation d'un réviseur agréé, notaire)",
+        "Traductions, légalisations, apostilles et documents étrangers",
+        "Statuts non standard et conventions entre associés (à faire rédiger par un avocat)",
+        "Ouverture de dossier : forfait séparé, dû seulement si la société confie ensuite un mandat récurrent",
+        "Domiciliation",
+        "Autorisations et permis"
+      ],
+      "conditions": [],
+      "prealables": [
+        "Pièces d'identité des fondateurs et des gérants",
+        "Attestation de consignation du capital émise par la banque"
+      ],
+      "delai": "Projet de statuts et documents de fondation dans les 5 jours ouvrables dès réception des informations complètes ; le délai d'inscription dépend du registre du commerce.",
+      "depassement": "Plus de 3 fondateurs, fondateur personne morale ou siège hors du canton de Genève : prix confirmé dans l'offre écrite.",
+      "appel": true,
+      "publiable": true,
+      "fondateurs": "Jusqu'à 3 fondateurs, personnes physiques"
+    },
+    {
+      "id": "creation.sa",
+      "service": "creation-entreprise",
+      "libelle": "Création d'une SA, notaire et registre du commerce compris",
+      "type": "forfait",
+      "montant": 3500,
+      "affichage": "CHF 3’500 HT par société",
+      "unite": "société",
+      "periodicite": "unique",
+      "clientele": "entreprises",
+      "inclus": [
+        "Entretien de cadrage : forme, capital, organes, raison de commerce",
+        "Statuts standard et documents de fondation, avec 1 série de modifications",
+        "Jusqu'à 3 fondateurs, personnes physiques",
+        "Capital minimum légal (CHF 100’000), libéré en espèces à hauteur de CHF 50’000 au moins",
+        "Honoraires du notaire pour l'acte de fondation (1 séance de signature)",
+        "Émolument du registre du commerce pour l'inscription",
+        "Siège dans le canton de Genève",
+        "Transmission à la banque des documents pour le compte de consignation du capital",
+        "Suivi jusqu'à l'inscription au registre du commerce"
+      ],
+      "exclus": [
+        "Capital : il n'est pas un coût et reste à la société",
+        "Frais bancaires du compte de consignation et du compte courant",
+        "Accompagnement à l'ouverture du compte courant de la société : tarif horaire",
+        "Séance de signature supplémentaire ou nouvelle série de modifications : tarif horaire, notaire au coût",
+        "Supplément du notaire et du registre pour un capital supérieur au minimum légal, refacturé au coût",
+        "Droit de timbre d'émission sur les apports supérieurs à CHF 1 million",
+        "Apports en nature, reprises de biens et libération par compensation (rapport de fondation, attestation d'un réviseur agréé, notaire)",
+        "Traductions, légalisations, apostilles et documents étrangers",
+        "Statuts non standard, catégories d'actions et conventions d'actionnaires (à faire rédiger par un avocat)",
+        "Ouverture de dossier : forfait séparé, dû seulement si la société confie ensuite un mandat récurrent",
+        "Domiciliation",
+        "Autorisations et permis"
+      ],
+      "conditions": [],
+      "prealables": [
+        "Pièces d'identité des fondateurs et des administrateurs",
+        "Attestation de consignation du capital émise par la banque"
+      ],
+      "delai": "Projet de statuts et documents de fondation dans les 5 jours ouvrables dès réception des informations complètes ; le délai d'inscription dépend du registre du commerce.",
+      "depassement": "Plus de 3 fondateurs, fondateur personne morale ou siège hors du canton de Genève : prix confirmé dans l'offre écrite.",
+      "appel": true,
+      "publiable": true
+    },
+    {
+      "id": "domiciliation.siege",
+      "envois_mois": 20,
+      "service": "domiciliation",
+      "libelle": "Domiciliation du siège à Genève",
+      "type": "forfait",
+      "montant": 2500,
+      "affichage": "CHF 2’500 HT par an",
+      "unite": "an",
+      "periodicite": "annuelle",
+      "clientele": "entreprises",
+      "inclus": [
+        "Adresse de siège c/o à Genève pour 1 société",
+        "Déclaration du domiciliataire pour le registre du commerce",
+        "Réception du courrier postal : jusqu'à 20 envois par mois ; un envoi est une lettre ou un pli reçu, recommandé compris",
+        "Numérisation de chaque envoi et transmission par e-mail dans les 2 jours ouvrables",
+        "Réexpédition des originaux 1 fois par mois, frais de port en sus au coût",
+        "Mise à jour de la déclaration du domiciliataire en cas de changement"
+      ],
+      "exclus": [
+        "Bureau, poste de travail, salle de réunion, téléphone",
+        "Réception de colis",
+        "Mandat d'administrateur ou de gérant",
+        "Traitement du courrier reçu (réponses, paiements, démarches) : tarif horaire",
+        "Ouverture de dossier (forfait séparé)"
+      ],
+      "conditions": [
+        "Facturé par année civile, sans prorata : une année commencée est due en entier ; la première année est facturée au début du mandat, les suivantes en janvier"
+      ],
+      "prealables": [
+        "Domiciliation accordée seulement avec un autre mandat récurrent (comptabilité ou salaires) ; elle n'est pas proposée seule",
+        "Vérification d'identité concluante : ayants droit économiques identifiés",
+        "Activité sans risque élevé : pas d'intermédiation financière, de crypto-actifs ni de structure opaque"
+      ],
+      "delai": "Attestation de domiciliation remise dans les 5 jours ouvrables une fois votre identité et celle des ayants droit vérifiées.",
+      "depassement": "Au-delà de 20 envois par mois : tarif horaire du support administratif après préavis.",
+      "appel": true,
+      "publiable": true
+    },
+    {
+      "id": "ouverture.dossier",
+      "service": "ouverture-dossier",
+      "libelle": "Ouverture de dossier et vérification d'identité",
+      "type": "forfait",
+      "montant": 500,
+      "affichage": "CHF 500 HT par société",
+      "unite": "société",
+      "periodicite": "unique",
+      "clientele": "entreprises",
+      "inclus": [
+        "Identification de l'entreprise (société ou raison individuelle) et de ses ayants droit économiques",
+        "Vérification des documents et ouverture du dossier",
+        "Reprise des soldes d'ouverture et des documents du mandataire précédent"
+      ],
+      "exclus": [
+        "Reprise ou correction d'écritures d'exercices antérieurs",
+        "Contrôles approfondis exigés par un profil de risque élevé : tarif horaire",
+        "Paramétrage d'un logiciel du client"
+      ],
+      "conditions": [],
+      "prealables": [
+        "Extrait du registre du commerce, pièces d'identité et déclaration des ayants droit économiques"
+      ],
+      "delai": "Dossier ouvert dans les 5 jours ouvrables dès réception des documents complets.",
+      "depassement": "Dû une fois par entreprise (société ou raison individuelle), à l'ouverture du premier mandat récurrent (comptabilité, salaires, TVA, déclaration fiscale ou domiciliation), y compris un mandat chiffré sur devis. Pas dû pour une création de société seule ni pour une entreprise déjà cliente.",
+      "appel": false,
+      "publiable": true
+    },
+    {
+      "id": "taux.associe",
+      "service": "taux-horaires",
+      "libelle": "Associé",
+      "type": "forfait",
+      "montant": 350,
+      "affichage": "CHF 350 HT par heure (CHF 378.35 TTC)",
+      "unite": "heure",
+      "periodicite": "horaire",
+      "clientele": "tous",
+      "montant_ttc": 378.35,
+      "affichage_ttc": "CHF 378.35 TTC par heure",
+      "inclus": [
+        "Conseil, dossiers complexes, décisions de principe",
+        "Temps effectif, après un préavis écrit indiquant la nature du travail et une estimation du temps, et votre accord"
+      ],
+      "exclus": [
+        "Frais de tiers (émoluments, port, traductions), refacturés au coût après accord"
+      ],
+      "conditions": [],
+      "prealables": [
+        "Travail demandé par écrit"
+      ],
+      "delai": "Indiqué dans le préavis.",
+      "depassement": "Sans objet : facturation au temps passé.",
+      "appel": false,
+      "publiable": true
+    },
+    {
+      "id": "taux.comptable_senior",
+      "service": "taux-horaires",
+      "libelle": "Comptable senior",
+      "type": "forfait",
+      "montant": 250,
+      "affichage": "CHF 250 HT par heure (CHF 270.25 TTC)",
+      "unite": "heure",
+      "periodicite": "horaire",
+      "clientele": "tous",
+      "montant_ttc": 270.25,
+      "affichage_ttc": "CHF 270.25 TTC par heure",
+      "inclus": [
+        "Bouclements et fiscalité hors forfait",
+        "Temps effectif, après un préavis écrit indiquant la nature du travail et une estimation du temps, et votre accord"
+      ],
+      "exclus": [
+        "Frais de tiers (émoluments, port, traductions), refacturés au coût après accord"
+      ],
+      "conditions": [],
+      "prealables": [
+        "Travail demandé par écrit"
+      ],
+      "delai": "Indiqué dans le préavis.",
+      "depassement": "Sans objet : facturation au temps passé.",
+      "appel": false,
+      "publiable": true
+    },
+    {
+      "id": "taux.comptable",
+      "service": "taux-horaires",
+      "libelle": "Comptable",
+      "type": "forfait",
+      "montant": 200,
+      "affichage": "CHF 200 HT par heure (CHF 216.20 TTC)",
+      "unite": "heure",
+      "periodicite": "horaire",
+      "clientele": "tous",
+      "montant_ttc": 216.2,
+      "affichage_ttc": "CHF 216.20 TTC par heure",
+      "inclus": [
+        "Saisie, corrections et rattrapages hors forfait",
+        "Temps effectif, après un préavis écrit indiquant la nature du travail et une estimation du temps, et votre accord"
+      ],
+      "exclus": [
+        "Frais de tiers (émoluments, port, traductions), refacturés au coût après accord"
+      ],
+      "conditions": [],
+      "prealables": [
+        "Travail demandé par écrit"
+      ],
+      "delai": "Indiqué dans le préavis.",
+      "depassement": "Sans objet : facturation au temps passé.",
+      "appel": false,
+      "publiable": true
+    },
+    {
+      "id": "taux.support_admin",
+      "service": "taux-horaires",
+      "libelle": "Support administratif",
+      "type": "forfait",
+      "montant": 175,
+      "affichage": "CHF 175 HT par heure (CHF 189.20 TTC)",
+      "unite": "heure",
+      "periodicite": "horaire",
+      "clientele": "tous",
+      "montant_ttc": 189.2,
+      "affichage_ttc": "CHF 189.20 TTC par heure",
+      "inclus": [
+        "Salaires et ressources humaines hors forfait, courrier, assistance administrative, ouverture de compte bancaire",
+        "Temps effectif, après un préavis écrit indiquant la nature du travail et une estimation du temps, et votre accord"
+      ],
+      "exclus": [
+        "Frais de tiers (émoluments, port, traductions), refacturés au coût après accord"
+      ],
+      "conditions": [],
+      "prealables": [
+        "Travail demandé par écrit"
+      ],
+      "delai": "Indiqué dans le préavis.",
+      "depassement": "Sans objet : facturation au temps passé.",
+      "appel": false,
+      "publiable": true
+    }
+  ],
+  "sur_devis": [
+    {
+      "service": "impots-particuliers",
+      "prestation": "Déclaration d'impôt des particuliers, frontaliers, demandes liées à l'impôt à la source",
+      "facteurs": [
+        "sources de revenus",
+        "titres, fortune et immeubles",
+        "situation transfrontalière",
+        "nombre d'années à traiter"
+      ]
+    },
+    {
+      "service": "gestion-societe",
+      "prestation": "Secrétariat de société, assemblées, réquisitions au registre du commerce, transformation, dissolution et liquidation",
+      "facteurs": [
+        "actes de l'année",
+        "opérations ponctuelles (organe, siège, capital)",
+        "intervention d'un notaire ou d'un réviseur"
+      ]
+    },
+    {
+      "service": "domiciliation",
+      "prestation": "Mandat d'administrateur ou de gérant résidant en Suisse",
+      "facteurs": [
+        "sur demande, en complément de la domiciliation",
+        "après vérification d'identité",
+        "activité et structure de la société"
+      ]
+    },
+    {
+      "service": "creation-entreprise",
+      "prestation": "Raison individuelle, succursale, siège hors du canton de Genève",
+      "facteurs": [
+        "forme",
+        "siège à l'étranger (succursale)",
+        "permis et domiciliation"
+      ]
+    },
+    {
+      "service": "comptabilite",
+      "prestation": "Comptabilité au-delà du volume de référence, comptes intermédiaires, reprise d'un historique",
+      "facteurs": [
+        "écritures par an",
+        "comptes bancaires et cartes",
+        "monnaies",
+        "état de l'historique"
+      ]
+    }
+  ]
+}

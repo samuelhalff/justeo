@@ -1,0 +1,39 @@
+name: Rappel de purge des demandes
+
+# Conservation des demandes sans suite : douze mois après le dernier échange (fait politique.conservation_demandes,
+# revue Codex M6). Le 1er de chaque mois, ouvre une issue avec la liste à cocher (une seule ouverte à la fois). La purge
+# elle-même se fait depuis un poste qui détient le jeton de la boîte (scripts/purge-demandes.py) et dans le tableau de
+# bord Formspark : aucun secret de messagerie n'est confié à GitHub.
+
+on:
+  schedule:
+    - cron: '7 6 1 * *'
+  workflow_dispatch:
+
+permissions:
+  issues: write
+
+jobs:
+  rappel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Ouvrir l'issue du mois (si aucune n'est ouverte)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          titre="Purge mensuelle des demandes ($(date -u +%Y-%m))"
+          if gh issue list --state open --search "Purge mensuelle des demandes in:title" --json number --jq 'length' | grep -qv '^0$'; then
+            echo "Une issue de purge est déjà ouverte."; exit 0
+          fi
+          gh issue create --title "$titre" --body "$(cat <<'MD'
+          Conservation : demandes sans suite supprimées **au plus douze mois après le dernier échange** (boîte info@justeo.ch et Formspark ; purge mensuelle à onze mois).
+
+          - [ ] Demande devenue mandat : marquer d'une étoile sa conversation dans info@justeo.ch **avant** la purge (elle est alors conservée)
+          - [ ] Boîte info@justeo.ch : `python3 scripts/purge-demandes.py` (simulation), puis `python3 scripts/purge-demandes.py --apply`
+          - [ ] Formspark : supprimer dans le tableau de bord les soumissions de plus de **onze** mois (purge mensuelle : aucune ne dépasse douze mois)
+          - [ ] Fermer cette issue en notant les nombres affichés (aucun nom ni adresse)
+          MD
+          )"

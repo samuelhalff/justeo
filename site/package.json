@@ -1,0 +1,44 @@
+{
+  "name": "justeo",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "prebuild": "node scripts/check-env.mjs && npm run check:i18n && npm run lint:metadata",
+    "build": "next build",
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit",
+    "test": "node --no-warnings --test tests/unit/*.test.mts",
+    "test:html": "node --no-warnings tests/html.test.mts",
+    "test:browser": "node --no-warnings --test --test-concurrency=1 tests/browser.test.mts tests/browser-anim.test.mts",
+    "check:i18n": "node --no-warnings scripts/check-i18n.mts",
+    "lint:metadata": "node --no-warnings scripts/lint-metadata.mts",
+    "lighthouse": "npx -y @lhci/cli@0.16.1 autorun --config=lighthouserc.mobile.json",
+    "postbuild": "node scripts/differer-js.mjs && node scripts/write-health.mjs"
+  },
+  "dependencies": {
+    "gray-matter": "^4.0.3",
+    "js-yaml": "^4.3.3",
+    "marked": "^15.0.12",
+    "next": "15.5.12",
+    "react": "19.1.0",
+    "react-dom": "19.1.0"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3",
+    "@types/js-yaml": "^4.0.9",
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "axe-core": "4.14.1",
+    "eslint": "^9",
+    "eslint-config-next": "15.5.12",
+    "playwright": "1.61.1",
+    "posthog-js": "1.467.3",
+    "typescript": "^5"
+  },
+  "engines": {
+    "node": ">=22.18"
+  }
+}

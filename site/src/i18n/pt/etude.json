@@ -1,0 +1,39 @@
+{
+  "pays": "Suíça",
+  "credit": "Justeo (justeo.ch), com base nos dados do Instituto Federal de Estatística (OFS)",
+  "source": "Fonte: OFS, tabela",
+  "etat": "estado da base de dados de",
+  "colonnes": {
+    "annee": "Ano",
+    "emplois": "Empregos",
+    "faillites": "Falências de empresas"
+  },
+  "graphiques": {
+    "emplois_ch": "Empregos em atividades contabilísticas e fiduciárias (NOGA 692000), Suíça",
+    "faillites_ch": "Falências de empresas abertas na Suíça, todos os setores"
+  },
+  "formes": {
+    "titreSerie": "Novas empresas inscritas no registo comercial suíço, por forma jurídica",
+    "titreCantons": "Forma jurídica das novas empresas por cantão, {trimestre}",
+    "source": "Fonte: FOSC, novas inscrições (HR01), amtsblattportal.ch; cálculo Justeo",
+    "colTrimestre": "Trimestre",
+    "colTotal": "Novas empresas",
+    "colCanton": "Cantão",
+    "colInscriptions": "Inscrições HR01",
+    "colHors": "Sucursais, associações e fundações",
+    "groupes": {
+      "ei": "Empresa individual",
+      "sarl": "Sàrl",
+      "sa": "SA",
+      "personnes": "Sociedades de pessoas",
+      "autres": "Outras formas"
+    },
+    "citation": "No {trimestre}, {ei} das {total} novas empresas inscritas no registo comercial suíço eram empresas individuais, {sarl} Sàrl e {sa} SA.",
+    "comparaison": "Um ano antes, no {trimestre}, as partes eram de {ei}, {sarl} e {sa}.",
+    "csv": "Descarregar os dados (CSV)",
+    "integrer": "Integrar este gráfico no seu site",
+    "integrerAide": "Código HTML para colar na sua página: a imagem do gráfico, com a fonte e uma ligação para esta página.",
+    "alt": "Parte da empresa individual, da Sàrl e da SA entre as novas empresas suíças, por trimestre",
+    "credit": "Justeo, segundo a FOSC (amtsblattportal.ch)"
+  }
+}

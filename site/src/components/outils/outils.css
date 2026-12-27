@@ -1,0 +1,254 @@
+/* Outils interactifs (design/DESIGN.md) : un seul rayon var(--radius), filets du site, chiffres tabulaires sans
+   espacement de lettres. Pas de dimension qui dépende du résultat : le bloc de résultat garde sa place (min-height).
+   Revues itération 1 (22.12) : cases et boutons radio alignés en haut du libellé, sélecteurs comme ceux du formulaire
+   de contact, tableaux empilés sous 640 px (aucune colonne coupée), estimateur sur deux colonnes dès 1024 px avec
+   le récapitulatif collant. */
+.outil {
+  --outil-gap: 1.25rem;
+  --outil-border: var(--rule);
+  --outil-accent: var(--petrol);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--outil-gap);
+  margin: 0;
+}
+.outil h2 { font-size: 1.375rem; margin: 0 0 0.75rem; }
+.outil h3 { font-size: 1.0625rem; margin: 1.25rem 0 0.5rem; }
+.outil-form, .outil-resultat {
+  border: 1px solid var(--outil-border);
+  border-radius: var(--radius);
+  background: var(--sheet);
+  padding: 1.25rem;
+}
+@media (min-width: 768px) { .outil-form, .outil-resultat { padding: 1.5rem; } }
+.outil > * { min-width: 0; }
+.outil-resultat { min-height: 24rem; }
+.outil-erreur { font-weight: 600; font-size: 0.9375rem; color: var(--error); margin: 0.25rem 0 0; }
+.outil [aria-invalid="true"] { border-color: var(--error); border-width: 2px; }
+
+/* Champs : même rendu que .field du formulaire de contact (globals.css). */
+.outil-champ { margin: 0 0 1.125rem; }
+.outil-champ label { display: block; font-weight: 600; font-size: 15px; margin-bottom: 6px; }
+.outil-champ input[type="text"], .outil-champ select {
+  width: 100%;
+  min-height: 48px;
+  padding: 10px 12px;
+  font: 400 17px/1.4 var(--f-text);
+  color: var(--ink);
+  background: var(--sheet);
+  border: 1px solid var(--ink-2);
+  border-radius: var(--radius);
+}
+/* Flèche du sélecteur : copie exacte de .field select (globals.css, formulaire de contact). */
+.outil-champ select { appearance: none; -webkit-appearance: none; padding-right: 40px;
+  background-image: linear-gradient(45deg, transparent 50%, var(--ink) 50%), linear-gradient(135deg, var(--ink) 50%, transparent 50%);
+  background-position: calc(100% - 21px) 55%, calc(100% - 15px) 55%; background-size: 6px 6px, 6px 6px; background-repeat: no-repeat; }
+.outil-champ input[type="text"]:focus, .outil-champ select:focus { outline: 2px solid var(--petrol); outline-offset: 0; border-color: var(--petrol); }
+@media (min-width: 768px) { .outil-champ input[type="text"], .outil-champ select { max-width: 26rem; } }
+
+/* Cases et boutons radio : 18 px, jamais rétrécis, alignés sur la première ligne du libellé ; cible de 44 px. */
+.outil-choix { border: 0; padding: 0; margin: 0 0 1.125rem; min-width: 0; }
+.outil-choix legend { font-weight: 600; font-size: 15px; padding: 0; margin-bottom: 2px; }
+.outil-case label, .outil-choix label {
+  display: flex; align-items: flex-start; gap: 10px; min-height: 44px; padding: 10px 0; font-weight: 400; font-size: 16px; line-height: 1.5; cursor: pointer;
+}
+.outil-choix input, .outil-case input {
+  flex-shrink: 0; width: 18px; height: 18px; margin: 3px 0 0; accent-color: var(--outil-accent);
+}
+.outil-case label > span, .outil-choix label > span { min-width: 0; }
+.outil :focus-visible { outline: 2px solid var(--outil-accent); outline-offset: 2px; }
+.outil-aide { color: var(--ink-2); font-size: 15px; line-height: 1.5; margin: 0.25rem 0 0; }
+/* Repliables : chevron de la FAQ (globals.css .faq summary::after), ouvert / fermé. */
+.outil-details { margin-top: 1.25rem; border-top: 1px solid var(--rule-soft); }
+.outil-details summary, .outil-sources summary { cursor: pointer; list-style: none; position: relative; font-weight: 600; color: var(--ink);
+  min-height: 48px; display: flex; align-items: center; padding: 8px 32px 8px 0; }
+.outil-details summary::-webkit-details-marker, .outil-sources summary::-webkit-details-marker { display: none; }
+.outil-details summary::after, .outil-sources summary::after { content: ""; position: absolute; right: 6px; top: calc(50% - 7px); width: 9px; height: 9px;
+  border-right: 2px solid var(--ink); border-bottom: 2px solid var(--ink); transform: rotate(45deg); }
+.outil-details[open] > summary::after, .outil-sources[open] > summary::after { transform: rotate(-135deg); top: calc(50% - 2px); }
+.outil-details > :last-child { margin-bottom: 0; }
+
+/* Synthèse : libellé au-dessus du montant sur mobile, sur une ligne au-delà. Chiffres tabulaires, sans letter-spacing. */
+.outil-cout-note { margin: -0.5rem 0 1rem; }
+.outil-synthese { display: grid; gap: 0; margin: 0 0 1rem; border-top: 1px solid var(--ink); }
+.outil-synthese div { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 2px 1rem; padding: 10px 0; border-bottom: 1px solid var(--rule-soft); }
+.outil-synthese dt { font-weight: 600; }
+.outil-synthese dd { margin: 0; letter-spacing: normal; font-weight: 700; }
+@media (max-width: 639px) { .outil-synthese div { flex-direction: column; align-items: flex-start; } }
+
+/* Total de l'estimateur : grand chiffre à double filet (motif de la marque). */
+.outil-total { margin: 0 0 1rem; }
+.outil-total-lib { font-weight: 600; margin: 0; }
+.outil-total-val { font: 500 clamp(30px, 3.4vw, 40px)/1.1 var(--f-display); letter-spacing: normal; font-variant-numeric: lining-nums proportional-nums; margin: 6px 0 8px; color: var(--ink); }
+
+.outil-unite { font-size: 14px; color: var(--ink-2); margin: 0 0 0.75rem; }
+.outil-cta { margin-top: 1.25rem; display: grid; gap: 0.5rem; }
+.outil-cta .btn { width: 100%; justify-content: center; }
+.outil-tarifs { margin-top: 0.75rem; }
+
+/* Tableaux : filet noir sous l'en-tête, filets gris clair ensuite (comme .tbl et .prose). */
+.outil-table { overflow-x: auto; }
+.outil table { border-collapse: collapse; width: 100%; font-size: 15px; }
+.outil caption { text-align: left; font-weight: 600; padding-bottom: 0.5rem; }
+.outil th, .outil td { text-align: left; padding: 10px 12px 10px 0; border-bottom: 1px solid var(--rule-soft); vertical-align: baseline; }
+.outil thead th { font-size: 14px; font-weight: 600; color: var(--ink-2); border-bottom: 1px solid var(--ink); }
+.outil td { text-align: right; font-variant-numeric: proportional-nums lining-nums; letter-spacing: normal; }
+.outil th:last-child, .outil td:last-child { padding-right: 0; }
+.outil thead th:not(:first-child) { text-align: right; }
+.outil tfoot th, .outil tfoot td { font-weight: 700; border-bottom: 4px double var(--ink); }
+.outil td .num { white-space: nowrap; }
+@media (min-width: 640px) { .outil td { white-space: nowrap; } }
+/* Sous 640 px : chaque ligne devient un bloc (intitulé sur toute la largeur, puis valeurs libellées). */
+@media (max-width: 639px) {
+  .outil-tbl-pile thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .outil-tbl-pile, .outil-tbl-pile tbody, .outil-tbl-pile tfoot { display: block; }
+  .outil-tbl-pile tr { display: grid; grid-template-columns: 1fr 1fr; gap: 2px 16px; padding: 10px 0; border-bottom: 1px solid var(--rule-soft); }
+  .outil-tbl-pile tbody tr:first-child { border-top: 1px solid var(--ink); }
+  .outil-tbl-pile tfoot tr { border-bottom: 4px double var(--ink); }
+  .outil-tbl-pile th, .outil-tbl-pile td { display: block; border: 0; padding: 0; text-align: left; }
+  .outil-tbl-pile th[scope="row"] { grid-column: 1 / -1; font-weight: 600; }
+  .outil-tbl-pile td:empty { display: none; }
+  .outil-tbl-pile td, .outil-tbl-pile .num { font-variant-numeric: normal; }
+  .outil-tbl-pile caption { display: block; width: auto; }
+  .outil-tbl-pile tfoot :is(th, td) { border: 0; }
+  .outil-tbl-pile td[data-label]::before { content: attr(data-label); display: block; font-size: 14px; font-weight: 400; color: var(--ink-2); }
+}
+.outil ul { padding-left: 1.25rem; margin: 0.5rem 0 0; }
+.outil li { margin-bottom: 0.375rem; }
+.outil-table { margin-top: 1rem; }
+.outil-erreurs { font-weight: 600; }
+
+/* Sources repliées, comme celles des guides. */
+.outil-sources { font-size: 15px; color: var(--ink-2); border-top: 1px solid var(--ink); margin: 24px 0 0; }
+.outil-sources ul { list-style: none; margin: 4px 0 0; padding: 0; }
+.outil-sources li { margin: 0; }
+.outil-sources a { color: var(--ink-2); display: inline-block; padding: 11px 0; }
+.outil-source-host { color: var(--ink-2); }
+
+/* Lien isolé (tarifs) : cible tactile de 44 px. */
+.outil-lien { display: flex; align-items: center; min-height: 44px; }
+@media (max-width: 767px) { .outil-lien { margin: 0; padding: 12px 0; } }
+
+/* Estimateur : deux colonnes dès 1024 px, saisies à gauche, résultat à droite (revue Codex it. 1 n° 14). La colonne
+   (.outil-col, sans cadre) s'étire à la hauteur du formulaire ; la carte encadrée garde sa hauteur naturelle et reste
+   collante (revue it. 2 n° 3), avec défilement interne si le résultat dépasse la fenêtre. */
+.outil-col { display: grid; align-content: start; gap: 0.75rem; min-width: 0; }
+.outil-col .outil-resultat { min-height: 0; }
+@media (min-width: 1024px) {
+  .outil--deux { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px; align-items: start; }
+  .outil--collant:has(.outil-col) { align-items: stretch; }
+  .outil--collant .outil-col { display: block; }
+  /* Les trois calculateurs : carte dans le flux, à la hauteur de la colonne, sans défilement interne ; seul le bloc
+     montant et action (.outil-cle) colle sous l'en-tête (revue du 23.12, constats 8 et 10). */
+  .outil--collant .outil-col .outil-resultat { min-height: 100%; }
+  /* Cadre visible séparé du conteneur collant (revue du 24.12 : cadre vide sous le dernier lien à 1440 px). La carte
+     étirée porte le bloc collant, sans cadre ni fond, et reste en position statique ; le cadre est dessiné par la
+     colonne, derrière le contenu, à la hauteur utile mesurée (--carte-h, useCarte). Sans mesure, toute la hauteur. */
+  .outil--collant .outil-col { position: relative; isolation: isolate; }
+  .outil--collant .outil-col .outil-resultat { border-color: transparent; background: none; }
+  .outil--collant .outil-col::before { content: ""; position: absolute; z-index: -1; inset: 0 0 auto; height: var(--carte-h, 100%);
+    border: 1px solid var(--outil-border); border-radius: var(--radius); background: var(--sheet); pointer-events: none; }
+  /* Carte entière collante (elle tient dans la fenêtre) : elle reprend son propre cadre, la colonne n'en dessine pas. */
+  .outil--collant .outil-col:has(> .outil-resultat--tient)::before { display: none; }
+  .outil--collant .outil-col .outil-resultat--tient { border-color: var(--outil-border); background: var(--sheet); }
+  /* Bloc collant sur fond propre : même rayon que les cadres. */
+  .outil-col .outil-cle { border-radius: var(--radius); }
+  .outil-col .outil-resume { display: contents; }
+  /* Focus clavier ailleurs dans la carte : le bloc collant redevient statique et ne masque jamais l'élément focalisé. */
+  .outil-col .outil-resultat:has(:focus-visible):not(:has(.outil-cle :focus-visible)) .outil-cle { position: static; }
+  .outil-col .outil-cle { position: sticky; top: calc(var(--head-h) + 1px); z-index: 1; margin-top: -8px; padding: 8px 0 12px; background: var(--sheet); }
+  /* Estimateur, carte qui tient dans la fenêtre : cadre et fond à la hauteur utile, carte entière collante (passe 10,
+     défaut H). Classe posée par le composant après mesure ; sans elle, la carte reste étirée. */
+  .outil--collant .outil-col .outil-resultat--tient { min-height: 0; position: sticky; top: calc(var(--head-h) + 1px); }
+  .outil-col .outil-resultat--tient .outil-cle { position: static; }
+
+}
+
+/* Mobile et tablette : total compact collé sous l'en-tête tant que le formulaire est à l'écran (revue Codex it. 2 n° 14).
+   Deux lignes (revue du 23.12, constat 7) : libellé et période en petit, puis montant dominant et action sur une ligne. */
+.outil-mini { display: none; }
+@media (max-width: 1023px) {
+  .outil-mini { position: sticky; top: calc(var(--head-h) + 1px); z-index: 5; display: flex; flex-direction: column; justify-content: center; gap: 1px;
+    margin: -1.25rem -1.25rem 1rem; padding: 6px 1.25rem; min-height: 52px; background: var(--sheet); border-bottom: 1px solid var(--ink);
+    color: var(--ink); text-decoration: none; }
+  .outil--collant .outil-form { overflow: clip; } /* coins du total compact découpés par l'arrondi du formulaire */
+  .outil-mini-lib { display: block; font-size: 13px; line-height: 1.3; color: var(--ink-2); }
+  .outil-mini-ligne { display: flex; align-items: center; gap: 12px; min-width: 0; }
+  .outil-mini-fl { flex-shrink: 0; width: 9px; height: 9px; margin: 0 6px 3px 0; border-right: 2px solid var(--ink); border-bottom: 2px solid var(--ink); transform: rotate(45deg); }
+}
+@media (min-width: 768px) and (max-width: 1023px) { .outil-mini { margin: -1.5rem -1.5rem 1rem; padding: 8px 1.5rem; } }
+.outil-table + .outil-aide { margin-top: 0.75rem; }
+
+.outil-copie { display: inline-block; min-height: 44px; font: 600 15px var(--f-text); color: var(--petrol); background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline; text-underline-offset: .2em; }
+.outil-prestation { border-top: 1px solid var(--rule-soft); }
+.outil-prestation > .outil-aide { margin: -4px 0 12px 28px; }
+/* Précisions d'une prestation cochée, après la liste des prestations (passe 10, défaut G). */
+.outil-precisions { margin: 20px 0 0; padding: 16px 0 0; border: 0; border-top: 1px solid var(--rule); min-width: 0; }
+.outil-precisions > legend { float: left; width: 100%; padding: 0; margin: 0 0 8px; font: 600 17px/1.35 var(--f-text); color: var(--ink); }
+.outil-precisions > legend + * { clear: left; }
+.outil-precisions .outil-champ label { display: block; font-size: 15px; font-weight: 500; min-height: auto; line-height: 1.45; padding: 0; cursor: text; }
+.outil-precisions .outil-choix { margin: 8px 0 12px; }
+.outil-echec { margin-top: 12px; padding: 12px 14px; border: 1px solid var(--rule); border-radius: var(--radius); background: var(--paper); }
+.outil-echec p { margin: 0 0 8px; }
+.outil form > :last-child { margin-bottom: 0; }
+.outil .outil-synthese { font-size: 16px; }
+.outil .outil-synthese dd { font-variant-numeric: proportional-nums lining-nums; }
+.outil-cta { margin-top: 8px; }
+.outil-details { margin-top: 12px; }
+.outil .cotisations :is(th,td) { padding-inline: 3px; vertical-align: top; overflow-wrap: normal; white-space: normal; }
+.cotisations .taux { display: block; color: var(--ink-2); font-size: 14px; }
+.outil-sources { margin-bottom: 0; }
+.outil-texte { background: var(--sheet); }
+.outil--collant .outil-form :is(input,select,summary) { scroll-margin-top: 72px; }
+.outil-total-val { font-size: clamp(32px, 9vw, 40px); overflow-wrap: normal; }
+.outil-total-lib { color: var(--petrol); }
+.outil .outil-resultat h2 { font: 500 28px/1.1 var(--f-display); }
+@media (max-width: 639px) {
+  .outil-form, .outil-resultat { padding: 16px; }
+  .outil-mini { margin: -16px -16px 16px; padding-inline: 16px; }
+  .outil .cotisations { font-size: 14px; }
+}
+
+.outil-resultat .outil-synthese:first-child > div:first-child dd { color: var(--petrol); font: 500 clamp(28px, 3vw, 40px)/1.12 var(--f-display); }
+.outil .outil-mini b { font: 500 22px/1.15 var(--f-display); letter-spacing: normal; color: var(--petrol); white-space: nowrap; }
+.outil-resultat .outil-total, .outil-resultat .outil-synthese:first-child > div:first-child {
+  border-bottom: 4px double var(--petrol); padding-bottom: 12px;
+}
+.outil .outil-total-val, .outil tfoot td { color: var(--petrol); }
+.outil-total + .outil-synthese { border-top: 0; }
+.outil .outil-synthese dd { margin-left: auto; text-align: right; }
+.outil td small { display: block; color: var(--ink-2); font-size: 14px; }
+.outil .cotisations th { hyphens: auto; }
+.outil .cotisations thead th { hyphens: none; }
+.outil .cotisations td { min-width: 0; }
+.outil .cotisations tfoot :is(th,td) { border-bottom-color: var(--petrol); }
+/* Forme juridique : une option par ligne à toute largeur, comme les autres choix (revue du 24.12 : « SA » rejetée à
+   droite de « Sàrl » à 390 px). */
+@media (max-width: 639px) {
+  .outil--collant .outil-form :is(input,select,summary) { scroll-margin-top: 120px; }
+}
+
+/* Estimation partielle : avant le montant, en clair (revue du 23.12). */
+.outil-partiel { margin: 0 0 8px; padding: 8px 10px; border-left: 3px solid var(--petrol); background: var(--sheet); font-size: 14px; line-height: 1.45; }
+.outil-case { display: flex; gap: 8px; align-items: flex-start; font-size: 14px; line-height: 1.45; min-height: 44px; padding-top: 6px; }
+.outil-case input { margin-top: 3px; }
+.outil-copie-txt { display: block; width: 100%; margin-top: 8px; font: inherit; font-size: 14px; }
+.outil-resultat .outil-cta { margin-top: 16px; }
+.outil-mini:not(:has(b)) .outil-mini-lib { font-size: 15px; font-weight: 600; color: var(--ink); }
+/* Action courte (« Résultat ») ; sous 375 px, montant à 19 px et sans flèche pour garder montant et action sur une ligne. */
+@media (max-width: 374px) { .outil-mini-fl { display: none; } .outil .outil-mini b { font-size: 19px; } .outil-mini-ligne { gap: 8px; } }
+.outil-mini-ligne { flex-wrap: wrap; }
+.outil-mini-voir { margin-left: auto; font-size: 13px; font-weight: 600; white-space: nowrap; text-decoration: underline; text-underline-offset: .2em; }
+.outil-partiel .btn { margin-top: 8px; }
+.outil-exemple { margin: 0 0 4px; font-size: 13px; font-weight: 600; letter-spacing: .01em; color: var(--ink-2); }
+/* Cible tactile de 44 px (revue du 23.12, constat 11). */
+.outil-lien-bouton { display: inline-flex; align-items: center; padding: 0; border: 0; background: none; font: inherit; color: var(--petrol); text-decoration: underline; text-underline-offset: .2em; cursor: pointer; min-height: 44px; vertical-align: middle; }
+/* Mention « valeur par défaut » (règle 10 ter) : statique, à côté du champ, tant que la valeur actuelle est celle par défaut. */
+.outil-defaut { display: inline-block; margin-left: 2px; padding: 0 6px; font-size: 13px; font-weight: 500; line-height: 1.5; color: var(--ink-2);
+  border: 1px solid var(--rule); border-radius: var(--radius); white-space: nowrap; vertical-align: 1px; }
+.outil-recap strong { font-weight: 600; color: var(--ink); }
+
+/* Coût d'un premier employé : partage du calcul et tableau d'exemples (lisible sans JavaScript). */
+.outil-partage { display: grid; gap: .75rem; margin-top: 1rem; }
+.outil-partage textarea { width: 100%; font-family: ui-monospace, monospace; font-size: .8rem; }
+.outil-exemples { margin-top: 2rem; }

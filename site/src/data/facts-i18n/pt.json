@@ -1,0 +1,1169 @@
+{
+ "ac.fin_age_reference": {
+  "display": "a partir do fim do mês em que é atingida a idade de referência",
+  "ref": "art. 2 n.º 2 alíneas c e d LACI (RS 837.0)"
+ },
+ "ac.plafond": {
+  "display": "CHF 148 200"
+ },
+ "ac.solidarite": {
+  "display": "não é devida nenhuma contribuição AC sobre a parte do salário que ultrapassa CHF 148 200 por ano",
+  "ref": "art. 3 n.º 2 LACI"
+ },
+ "ac.taux_part": {
+  "display": "1,1 %",
+  "ref": "art. 3 n.º 3 LACI"
+ },
+ "ac.taux_total": {
+  "display": "2,2 %",
+  "ref": "art. 3 n.º 2 LACI (RS 837.0)"
+ },
+ "ai.taux": {
+  "display": "1,4 %",
+  "ref": "art. 3 n.º 1 LAI (RS 831.20)"
+ },
+ "annee.reference": {
+  "display": "2026"
+ },
+ "apg.taux": {
+  "display": "0,5 %",
+  "ref": "art. 36 n.º 1 OAPG (RS 834.11), art. 27 LAPG"
+ },
+ "avs.changements_2027": {
+  "display": "os montantes são ajustados em 1 de janeiro de 2027 e as taxas mantêm-se inalteradas",
+  "ref": "Ordenança do Conselho Federal de 2.10.2026 (ajustamentos AVS/AI/APG e LPP)"
+ },
+ "avs.debut_cotisation_actifs": {
+  "display": "a partir de 1 de janeiro seguinte ao 17.º aniversário",
+  "ref": "art. 3 n.º 2 alínea a LAVS"
+ },
+ "avs.frais_administration_plafond": {
+  "display": "5 %",
+  "ref": "art. 69 n.º 1 LAVS (RS 831.10); art. 1 da ordenança do DFI sobre a taxa máxima das contribuições para as despesas de administração na AVS (RS 831.143.41)"
+ },
+ "avs.franchise_retraite": {
+  "display": "CHF 16 800",
+  "ref": "art. 6quater n.º 1 RAVS"
+ },
+ "avs.franchise_retraite_debut": {
+  "display": "a partir do mês seguinte àquele em que é atingida a idade de referência; é reduzida proporcionalmente se a atividade não durar todo o ano ou se a idade de referência for atingida no decurso do ano"
+ },
+ "avs.franchise_retraite_mois": {
+  "display": "CHF 1 400"
+ },
+ "avs.franchise_retraite_renonciation": {
+  "ref": "art. 6quater n.º 2 e 3 RAVS (RS 831.101)"
+ },
+ "avs.franchise_salaire_minime": {
+  "display": "CHF 2 500",
+  "ref": "art. 34d RAVS (RS 831.101)"
+ },
+ "avs.ind_accessoire_minime": {
+  "display": "CHF 2 500 por ano civil",
+  "ref": "art. 19 RAVS (RS 831.101)"
+ },
+ "avs.ind_bareme_max": {
+  "display": "CHF 60 500"
+ },
+ "avs.ind_bareme_min": {
+  "display": "CHF 10 100",
+  "ref": "art. 8 n.º 1 LAVS; art. 21 RAVS"
+ },
+ "avs.ind_cotisation_min": {
+  "display": "CHF 530"
+ },
+ "avs.ind_cotisation_min_2027": {
+  "display": "CHF 541",
+  "ref": "art. 8 n.º 2 LAVS; art. 3 LAI; art. 27 LAPG (AVS 444, AI 71, APG 26 CHF)"
+ },
+ "avs.ind_min_deja_percu": {
+  "display": "salvo se a contribuição mínima já tiver sido cobrada sobre um salário",
+  "ref": "art. 8 n.º 2 LAVS (RS 831.10)"
+ },
+ "avs.ind_taux": {
+  "display": "10,0 %",
+  "ref": "art. 8 n.º 1 LAVS (8,1 % AVS) + art. 3 LAI (1,4 %) + art. 36 OAPG (0,5 %)"
+ },
+ "avs.menage_jeunes": {
+  "display": "até 31 de dezembro do ano em que completam 25 anos, para um salário que não exceda CHF 750 por ano e por empregador",
+  "ref": "art. 34d n.º 2 alínea a RAVS (RS 831.101)"
+ },
+ "avs.taux_avs": {
+  "display": "8,7 %",
+  "ref": "art. 5 n.º 1 e art. 13 LAVS"
+ },
+ "avs.taux_avs_part": {
+  "display": "4,35 %"
+ },
+ "avs.taux_part_salarie": {
+  "display": "5,3 %"
+ },
+ "avs.taux_total_salaire": {
+  "display": "10,6 %",
+  "ref": "art. 5 n.º 1 e 13 LAVS (RS 831.10); art. 3 n.º 1 LAI; art. 36 n.º 1 OAPG"
+ },
+ "ch.af_min_enfant": {
+  "display": "CHF 215 por mês"
+ },
+ "ch.af_min_formation": {
+  "display": "CHF 268 por mês"
+ },
+ "ch.af_minimum": {
+  "ref": "art. 5 n.º 1 e 2 LAFam (RS 836.2)"
+ },
+ "co.acte_authentique": {
+  "ref": "art. 629 n.º 1 CO (SA); art. 777 n.º 1 CO (Sàrl)"
+ },
+ "co.ag_delai": {
+  "display": "seis meses",
+  "ref": "art. 699 n.º 2 CO (SA); art. 805 n.º 2 CO (Sàrl)"
+ },
+ "co.ag_virtuelle": {
+  "ref": "art. 701d CO; art. 805 n.º 5 ponto 2bis CO (Sàrl)"
+ },
+ "co.annexe_dispense": {
+  "display": "as empresas em nome individual e as sociedades de pessoas que não estejam sujeitas às regras das grandes empresas não são obrigadas a elaborar um anexo",
+  "ref": "art. 959c n.º 3 CO (RS 220)"
+ },
+ "co.apport_nature": {
+  "ref": "art. 634, 635, 635a CO; art. 777c n.º 2 CO (Sàrl, por analogia)"
+ },
+ "co.compta_obligation": {
+  "ref": "art. 957 n.º 1 CO (RS 220)"
+ },
+ "co.compta_principes": {
+  "ref": "art. 957a CO (RS 220)"
+ },
+ "co.compta_seuil": {
+  "display": "CHF 500 000",
+  "ref": "art. 957 n.º 1 CO (RS 220)"
+ },
+ "co.compta_seuil_exact": {
+  "display": "Com um volume de negócios de exatamente CHF 500 000, a contabilidade completa é obrigatória."
+ },
+ "co.compta_simplifiee": {
+  "ref": "art. 957 n.º 2 e 3 CO (RS 220)"
+ },
+ "co.comptes_annuels_contenu": {
+  "ref": "art. 958 n.º 2 CO (RS 220)"
+ },
+ "co.comptes_delai": {
+  "display": "seis meses",
+  "ref": "art. 958 n.º 3, 1.ª frase CO (RS 220)"
+ },
+ "co.comptes_monnaie_contrevaleurs": {
+  "ref": "art. 958d n.º 3 CO (RS 220)"
+ },
+ "co.comptes_signature": {
+  "ref": "art. 958 n.º 3, 2.ª frase CO (RS 220)"
+ },
+ "co.conservation": {
+  "display": "10 anos",
+  "ref": "art. 958f n.º 1 CO (RS 220)"
+ },
+ "co.decision_ecrite": {
+  "ref": "art. 701 n.º 3 CO"
+ },
+ "co.grandes_entreprises": {
+  "ref": "art. 961 CO (RS 220)"
+ },
+ "co.grandes_entreprises_dispense": {
+  "display": "quando a empresa ou a pessoa coletiva que a controla elabora contas segundo uma norma contabilística reconhecida",
+  "ref": "art. 961d n.º 1 CO (RS 220)"
+ },
+ "co.liquidation_appel_creanciers": {
+  "ref": "art. 742 n.º 2 CO"
+ },
+ "co.liquidation_delai": {
+  "ref": "art. 745 n.º 2 e 3 CO"
+ },
+ "co.liquidation_delai_an": {
+  "display": "um ano"
+ },
+ "co.liquidation_delai_mois": {
+  "display": "três meses"
+ },
+ "co.opting_out": {
+  "ref": "art. 727a n.º 2 CO"
+ },
+ "co.opting_out_emplois": {
+  "display": "10 postos de trabalho a tempo inteiro"
+ },
+ "co.opting_out_requisition": {
+  "display": "requerimento de inscrição apresentado antes do início do exercício, com as contas do último exercício",
+  "ref": "art. 727a n.º 2 e 2bis CO (RS 220)"
+ },
+ "co.perte_capital": {
+  "ref": "art. 725a n.º 1 CO"
+ },
+ "co.perte_capital_sursis": {
+  "display": "salvo se o conselho de administração apresentar um pedido de moratória concordatária",
+  "ref": "art. 725a n.º 3 CO (RS 220)"
+ },
+ "co.registre_actions": {
+  "ref": "art. 686 n.º 1 CO"
+ },
+ "co.representation_domicile": {
+  "ref": "art. 718 n.º 4 CO (SA); art. 814 n.º 3 CO (Sàrl)"
+ },
+ "co.revision_bilan": {
+  "display": "CHF 20 milhões"
+ },
+ "co.revision_ca": {
+  "display": "CHF 40 milhões"
+ },
+ "co.revision_condition": {
+  "display": "dois dos três valores seguintes em dois exercícios consecutivos"
+ },
+ "co.revision_emplois": {
+  "display": "250 postos de trabalho a tempo inteiro"
+ },
+ "co.revision_ordinaire_motifs": {
+  "display": "sociedades abertas ao público e as sociedades obrigadas a elaborar contas consolidadas; os acionistas que representem pelo menos 10 % do capital podem também exigi-la",
+  "ref": "art. 727 n.º 1 ponto 1 e 3, n.º 2 CO (RS 220)"
+ },
+ "co.revision_ordinaire_seuils": {
+  "ref": "art. 727 n.º 1 ponto 2 CO"
+ },
+ "co.ri_dispense": {
+  "display": "os membros das profissões liberais e os agricultores que não explorem uma empresa sob a forma comercial"
+ },
+ "co.ri_exceptions": {
+  "display": "membros das profissões liberais e agricultores que não explorem uma empresa sob a forma comercial",
+  "ref": "art. 931 n.º 1 e 3 CO (RS 220)"
+ },
+ "co.ri_seuil": {
+  "display": "CHF 100 000",
+  "ref": "art. 931 n.º 1 CO (RS 220)"
+ },
+ "co.ri_volontaire": {
+  "display": "a inscrição voluntária continua a ser possível",
+  "ref": "art. 931 n.º 3 CO (RS 220)"
+ },
+ "co.sa_actionnaire_unique": {
+  "ref": "art. 620 n.º 1 CO (RS 220)"
+ },
+ "co.sa_capital_devise": {
+  "ref": "art. 621 n.º 2 CO"
+ },
+ "co.sa_capital_min": {
+  "display": "CHF 100 000",
+  "ref": "art. 621 n.º 1 CO"
+ },
+ "co.sa_liberation_min": {
+  "ref": "art. 632 n.º 1 e 2 CO"
+ },
+ "co.sa_liberation_montant": {
+  "display": "CHF 50 000"
+ },
+ "co.sa_liberation_pct": {
+  "display": "20 %"
+ },
+ "co.sarl_analogie_insolvabilite": {
+  "display": "aplicáveis por analogia à Sàrl",
+  "ref": "art. 820 CO (RS 220)"
+ },
+ "co.sarl_associe_unique": {
+  "ref": "art. 772 n.º 1 CO (RS 220)"
+ },
+ "co.sarl_capital_devise": {
+  "ref": "art. 773 n.º 2 CO (RS 220)"
+ },
+ "co.sarl_capital_min": {
+  "display": "CHF 20 000",
+  "ref": "art. 773 n.º 1 CO (RS 220)"
+ },
+ "co.sarl_dettes_actif": {
+  "ref": "art. 772 CO (RS 220)"
+ },
+ "co.sarl_liberation": {
+  "ref": "art. 777c n.º 1 CO"
+ },
+ "co.sarl_responsabilite_organes": {
+  "ref": "art. 827 CO (RS 220)"
+ },
+ "co.statuts_siege": {
+  "ref": "art. 776 ponto 1 CO (RS 220)"
+ },
+ "co.surendettement": {
+  "ref": "art. 725b CO"
+ },
+ "co.surendettement_assainissement": {
+  "display": "perspetiva séria de saneamento, sem comprometer ainda mais os créditos",
+  "ref": "art. 725b n.º 4 ponto 2 CO (RS 220)"
+ },
+ "co.surendettement_delai": {
+  "display": "90 dias"
+ },
+ "co.surendettement_postposition": {
+  "display": "postergação de créditos que cubra a insuficiência de ativo, incluindo juros",
+  "ref": "art. 725b n.º 4 ponto 1 CO (RS 220)"
+ },
+ "formspark.conservation_envois": {
+  "display": "até à sua eliminação pelo responsável pelo tratamento e, depois, 30 dias durante os quais um envio eliminado continua recuperável"
+ },
+ "formspark.ip_conservation": {
+  "display": "12 meses"
+ },
+ "formspark.sous_traitants_usa": {
+  "display": "Sentry (relatórios de erros) e Mapbox (mapa das estatísticas do formulário), nos Estados Unidos"
+ },
+ "ga4.cookie_ga_duree": {
+  "display": "2 anos"
+ },
+ "ge.af_enfant": {
+  "display": "CHF 311 por mês"
+ },
+ "ge.af_formation": {
+  "display": "CHF 415 por mês"
+ },
+ "ge.af_naissance": {
+  "display": "CHF 2 073"
+ },
+ "ge.af_taux": {
+  "display": "2,22 %",
+  "ref": "art. 27 n.º 3 LAF-GE (rsGE J 5 10); RAF (rsGE J 5 10.01)"
+ },
+ "ge.amat_taux": {
+  "ref": "art. 3 n.º 2 e 3 LAMat-GE (rsGE J 5 07)"
+ },
+ "ge.amat_taux_part": {
+  "display": "0,029 %"
+ },
+ "ge.amat_taux_total": {
+  "display": "0,058 %",
+  "ref": "art. 3 n.º 2 e 3 LAMat-GE (rsGE J 5 07)"
+ },
+ "ge.dris_tou_formulaire": {
+  "display": "formulário DRIS/TOU (pedido de retificação da tributação na fonte / tributação ordinária posterior)"
+ },
+ "ge.frontaliers_regime": {
+  "ref": "art. 91 LIFD; Acordo CH-FR de 29 de janeiro de 1973 sobre a compensação financeira relativa aos trabalhadores fronteiriços que trabalham em Genebra"
+ },
+ "ge.notaire_emolument_fixe": {
+  "display": "entre CHF 500 e CHF 2 000, no máximo CHF 1 000 para uma sociedade constituída por uma única pessoa",
+  "ref": "art. 25 n.º 1 REmNot (RSG E 6 05.03)"
+ },
+ "ge.notaire_emolument_proportionnel": {
+  "display": "um emolumento proporcional ao capital, degressivo por escalões, de 7 ‰ até CHF 50 000",
+  "ref": "art. 25 n.º 2 REmNot (RSG E 6 05.03)"
+ },
+ "ge.pm_declaration_delai": {
+  "display": "antes de 30 de abril (encerramento a 31 de dezembro do ano anterior)"
+ },
+ "ge.pp_amende_max": {
+  "display": "CHF 1 000"
+ },
+ "ge.pp_amende_max_grave": {
+  "display": "CHF 10 000"
+ },
+ "ge.pp_annexes": {
+  "display": "os certificados de salário de qualquer atividade assalariada, as declarações das prestações recebidas como membro do conselho de administração ou de outro órgão de uma pessoa coletiva, e o estado completo dos títulos, dos créditos e das dívidas",
+  "ref": "art. 29 n.º 1 LPFisc (rsGE D 3 17)"
+ },
+ "ge.pp_delai_mois": {
+  "display": "31 de março"
+ },
+ "ge.pp_delai_refus": {
+  "display": "já foi concedido um prazo até essa data ou até uma data posterior, a declaração já chegou à administração ou já foi efetuada uma liquidação oficiosa"
+ },
+ "ge.pp_duree_1": {
+  "display": "até três meses"
+ },
+ "ge.pp_duree_2": {
+  "display": "até cinco meses"
+ },
+ "ge.pp_duree_3": {
+  "display": "mais de cinco meses"
+ },
+ "ge.pp_emolument_3m": {
+  "display": "CHF 20"
+ },
+ "ge.pp_emolument_5m": {
+  "display": "CHF 40"
+ },
+ "ge.pp_emolument_plus": {
+  "display": "CHF 60"
+ },
+ "ge.pp_independant_comptes": {
+  "display": "contas anuais assinadas (balanço, demonstração de resultados e, se for o caso, anexo) ou, em contabilidade simplificada (art. 957 n.º 2 CO), relação das receitas e despesas, estado do património, levantamentos e entradas privados",
+  "ref": "art. 29 n.º 2 LPFisc (rsGE D 3 17); art. 125 n.º 2 LIFD (RS 642.11)"
+ },
+ "ge.pp_logiciel": {
+  "display": "GeTax (programa para descarregar) ou espaço fiscal das e-démarches (online)"
+ },
+ "ge.pp_prolongation": {
+  "ref": "Regulamento que fixa os emolumentos da AFC (REmAFC)"
+ },
+ "ge.pp_prolongation_fin_en_ligne": {
+  "display": "31 de outubro"
+ },
+ "ge.pp_rappel_amende": {
+  "ref": "art. 37 e 68 LPFisc (rsGE D 3 17); REmAFC"
+ },
+ "ge.pp_rappel_frais": {
+  "display": "CHF 20"
+ },
+ "ge.pp_sommation_delai": {
+  "display": "10 dias"
+ },
+ "ge.pp_sommation_frais": {
+  "display": "CHF 40"
+ },
+ "ge.salaire_minimum": {
+  "display": "CHF 24.59 por hora",
+  "ref": "art. 39K LIRT (rsGE J 1 05); decreto relativo ao salário mínimo cantonal para o ano de 2026 (rsGE J 1 05.03), art. 1"
+ },
+ "ge.salaire_minimum_2027": {
+  "display": "CHF 24.73 por hora",
+  "ref": "art. 39K LIRT (rsGE J 1 05); montante fixado pelo Conselho de Estado em 7 de outubro de 2026, aplicável a partir de 1 de janeiro de 2027"
+ },
+ "ge.salaire_minimum_exclus": {
+  "display": "os trabalhadores com menos de 18 anos completos, os aprendizes, os voluntários e os estágios ou medidas de inserção e de formação previstos pela legislação cantonal ou federal"
+ },
+ "ge.salaire_minimum_secteurs": {
+  "ref": "art. 39K LIRT (rsGE J 1 05); decreto relativo ao salário mínimo cantonal (rsGE J 1 05.03), art. 1 n.º 2"
+ },
+ "ge.salaire_minimum_vacances": {
+  "ref": "art. 39K LIRT (rsGE J 1 05)"
+ },
+ "ge.teletravail_exemple_b": {
+  "display": "91 dias de teletrabalho em França, 141 dias na Suíça e 8 dias de missões temporárias, em 240 dias de trabalho: 237 dias continuam tributáveis na Suíça e 3 dias de missões são-no em França"
+ },
+ "ge.teletravail_fonction_publique": {
+  "display": "os dias de teletrabalho em França continuam, em princípio, tributáveis na Suíça, salvo se o empregador exercer uma atividade industrial e comercial",
+  "ref": "art. 21 n.º 2 CDI franco-suíça; página da AFC-GE"
+ },
+ "ge.teletravail_frontaliers": {
+  "display": "40 %",
+  "ref": "Aditamento de 27 de junho de 2023 à CDI franco-suíça de 9 de setembro de 1966, em vigor desde 24 de julho de 2025 e aplicável a partir de 1 de janeiro de 2026; acordo amigável de 22 de dezembro de 2022 para 2023 a 2025"
+ },
+ "ge.teletravail_missions_exces": {
+  "display": "só os dias de missões temporárias que ultrapassem o limite anual de dias, ou que elevem o total acima do limiar de teletrabalho, são tributáveis em França"
+ },
+ "ge.teletravail_missions_max": {
+  "display": "10 dias de missões temporárias por ano"
+ },
+ "ge.teletravail_tt_seul": {
+  "display": "quando o teletrabalho, sem as missões temporárias, ultrapassa o limiar, o regime de teletrabalho não se aplica e a parte do salário correspondente aos dias em teletrabalho é tributável em França desde o primeiro dia"
+ },
+ "ge.tou_autres_revenus_seuil": {
+  "display": "CHF 3 000"
+ },
+ "ge.tou_motifs_autres": {
+  "display": "um património tributável, um imóvel em propriedade, uma atividade independente em Genebra, outra atividade no estrangeiro, um cônjuge casado sem atividade ou uma tributação ordinária posterior já efetuada"
+ },
+ "is.champ": {
+  "ref": "art. 83 e 91 LIFD (RS 642.11)"
+ },
+ "is.exception_epoux": {
+  "display": "os cônjuges que vivem em economia comum quando um deles tem a nacionalidade suíça ou uma autorização de estabelecimento",
+  "ref": "art. 83 n.º 2 LIFD (RS 642.11)"
+ },
+ "is.quasi_resident": {
+  "display": "90 %",
+  "ref": "art. 99a n.º 1 alínea a LIFD; art. 14 OIS"
+ },
+ "is.rectification_delai_echeance": {
+  "display": "31 de março do ano fiscal seguinte ao vencimento da prestação",
+  "ref": "art. 137 n.º 1 LIFD"
+ },
+ "is.tou_autres_revenus": {
+  "display": "de rendimentos que não estão sujeitos a imposto na fonte",
+  "ref": "art. 89 n.º 1 alínea b LIFD (RS 642.11)"
+ },
+ "is.tou_conjoint": {
+  "ref": "art. 89 n.º 3 e 89a n.º 2 LIFD"
+ },
+ "is.tou_delai": {
+  "display": "31 de março do ano posterior ao ano fiscal",
+  "ref": "art. 89a n.º 3 LIFD"
+ },
+ "is.tou_delai_non_resident": {
+  "display": "31 de março do ano posterior ao ano fiscal",
+  "ref": "art. 99a n.º 1 LIFD; art. 14 n.º 1 OIS (RS 642.118.2)"
+ },
+ "is.tou_demande_resident": {
+  "ref": "art. 89a n.º 3 e 5 LIFD; art. 89 n.º 5 LIFD; art. 10 n.º 1 OIS"
+ },
+ "is.tou_depart": {
+  "display": "no momento da entrega da declaração de saída",
+  "ref": "art. 89a n.º 3, 2.ª frase LIFD"
+ },
+ "is.tou_obligatoire": {
+  "display": "CHF 120 000",
+  "ref": "art. 89 n.º 1 alínea a LIFD; art. 9 n.º 1 OIS (RS 642.118.2)"
+ },
+ "laa.anp_seuil": {
+  "display": "8 horas por semana",
+  "ref": "art. 13 OLAA"
+ },
+ "laa.gain_max": {
+  "display": "CHF 148 200",
+  "ref": "art. 22 n.º 1 OLAA (RS 832.202)"
+ },
+ "laa.obligation": {
+  "ref": "art. 1a n.º 1 alínea a LAA (RS 832.20)"
+ },
+ "laa.debut_couverture": {
+  "ref": "art. 3 n.º 1 LAA (RS 832.20)"
+ },
+ "laa.primes_repartition": {
+  "ref": "art. 91 n.º 1 a 3 LAA (RS 832.20)"
+ },
+ "laa.trajet_temps_partiel": {
+  "ref": "art. 13 n.º 2 OLAA (RS 832.202)"
+ },
+ "lia.impot_anticipe": {
+  "display": "35 %",
+  "ref": "art. 13 n.º 1 alínea a LIA (RS 642.21)"
+ },
+ "lia.procedure_declaration": {
+  "display": "procedimento de declaração, admitido nomeadamente para os dividendos distribuídos dentro de um grupo",
+  "ref": "art. 20 LIA (RS 642.21)"
+ },
+ "lia.remboursement": {
+  "display": "quem detinha o direito de usufruto à data de vencimento do dividendo",
+  "ref": "art. 21 LIA (RS 642.21)"
+ },
+ "lifd.impot_benefice_pm": {
+  "display": "8,5 %",
+  "ref": "art. 68 LIFD (RS 642.11)"
+ },
+ "lifd.periode_fiscale": {
+  "display": "um ano civil",
+  "ref": "art. 40 n.º 1 LIFD (RS 642.11)"
+ },
+ "lifd.reclamation_delai": {
+  "display": "30 dias seguintes à notificação",
+  "ref": "art. 39 n.º 1 LPFisc (rsGE D 3 17); art. 132 n.º 1 LIFD"
+ },
+ "lifd.taxation_office_reclamation": {
+  "display": "unicamente com o fundamento de que a tributação é manifestamente inexata; a reclamação deve ser fundamentada e indicar, se for o caso, os meios de prova",
+  "ref": "art. 39 n.º 2 LPFisc (rsGE D 3 17); art. 132 n.º 3 LIFD"
+ },
+ "lpp.age_epargne": {
+  "display": "a partir de 1 de janeiro seguinte ao 24.º aniversário"
+ },
+ "lpp.age_risque": {
+  "display": "a partir de 1 de janeiro seguinte ao 17.º aniversário",
+  "ref": "art. 7 n.º 1 LPP"
+ },
+ "lpp.annualisation": {
+  "ref": "art. 2 n.º 2 LPP (RS 831.40)"
+ },
+ "lpp.bonif_25_34": {
+  "display": "7 %",
+  "ref": "art. 16 LPP"
+ },
+ "lpp.bonif_35_44": {
+  "display": "10 %"
+ },
+ "lpp.bonif_45_54": {
+  "display": "15 %"
+ },
+ "lpp.bonif_55_65": {
+  "display": "18 %"
+ },
+ "lpp.bonifications_vieillesse": {
+  "ref": "art. 16 LPP"
+ },
+ "lpp.deduction_coordination": {
+  "display": "CHF 26 460"
+ },
+ "lpp.deduction_coordination_2027": {
+  "display": "CHF 26 880"
+ },
+ "lpp.exceptions_opp2": {
+  "display": "os trabalhadores contratados por um período limitado não superior a três meses, sem prejuízo do art. 1k OPP 2, e os que exercem uma atividade acessória estando já seguros pela sua atividade principal ou sendo independentes a título principal",
+  "ref": "art. 1j n.º 1 alíneas b e c OPP 2 (RS 831.441.1)"
+ },
+ "lpp.repartition_cotisations": {
+  "display": "pelo menos metade",
+  "ref": "art. 66 n.º 1 LPP (RS 831.40)"
+ },
+ "lpp.salaire_coordonne_min": {
+  "display": "CHF 3 780"
+ },
+ "lpp.salaire_coordonne_min_2027": {
+  "display": "CHF 3 840"
+ },
+ "lpp.salaire_max": {
+  "display": "CHF 90 720"
+ },
+ "lpp.salaire_max_2027": {
+  "display": "CHF 92 160"
+ },
+ "lpp.seuil_entree": {
+  "display": "CHF 22 680",
+  "ref": "art. 7 n.º 1 LPP; art. 5 OPP 2"
+ },
+ "lpp.seuil_entree_2027": {
+  "display": "CHF 23 040"
+ },
+ "lpp.tranche_25_34": {
+  "display": "dos 25 aos 34 anos"
+ },
+ "lpp.tranche_35_44": {
+  "display": "dos 35 aos 44 anos"
+ },
+ "lpp.tranche_45_54": {
+  "display": "dos 45 aos 54 anos"
+ },
+ "lpp.tranche_55_65": {
+  "display": "dos 55 aos 65 anos"
+ },
+ "lt.base_calcul": {
+  "display": "o montante recebido pela sociedade como contrapartida das quotas ou ações, incluindo o prémio de emissão (ágio), mas, no mínimo, o seu valor nominal",
+  "ref": "art. 8 n.º 1 alínea a LT (RS 641.10)"
+ },
+ "lt.base_emission": {
+  "display": "sobre o montante recebido pela sociedade como contrapartida dos direitos de participação, incluindo o prémio de emissão, mas, no mínimo, sobre o valor nominal",
+  "ref": "art. 8 n.º 1 alínea a LT (RS 641.10)"
+ },
+ "lt.droit_emission": {
+  "display": "1 %"
+ },
+ "lt.franchise": {
+  "display": "CHF 1 000 000",
+  "ref": "art. 6 n.º 1 alínea h LT"
+ },
+ "ltc.cookies_refus": {
+  "ref": "art. 45c alínea b LTC (RS 784.10)"
+ },
+ "ltpm.annonce_delai": {
+  "display": "um mês",
+  "ref": "art. 9 n.º 4 LTPM (RS 955.3)"
+ },
+ "ltpm.annonce_societe": {
+  "display": "a sociedade comunica a identidade dos seus beneficiários efetivos",
+  "ref": "art. 9 n.º 1 LTPM (RS 955.3)"
+ },
+ "ltpm.exemptions": {
+  "display": "as sociedades cotadas em bolsa e as suas filiais detidas em mais de 75 %, as instituições de previdência profissional supervisionadas e as pessoas coletivas detidas em pelo menos 75 % por entidades públicas",
+  "ref": "art. 3 LTPM (RS 955.3)"
+ },
+ "ltpm.modification_delai": {
+  "display": "um mês",
+  "ref": "art. 10 LTPM (RS 955.3)"
+ },
+ "nlpd.delai_reponse_acces": {
+  "display": "30 dias"
+ },
+ "nlpd.devoir_information": {
+  "ref": "art. 19 n.º 1-2 LPD"
+ },
+ "nlpd.droit_acces": {
+  "ref": "art. 25 LPD"
+ },
+ "nlpd.droits_rectification_effacement": {
+  "ref": "art. 32 LPD"
+ },
+ "nlpd.entree_vigueur": {
+  "display": "1 de setembro de 2023"
+ },
+ "nlpd.etranger_adequation": {
+  "ref": "art. 16 LPD"
+ },
+ "nlpd.etranger_information": {
+  "ref": "art. 19 n.º 4 LPD"
+ },
+ "nlpd.pfpdt": {
+  "display": "Préposé fédéral à la protection des données et à la transparence (PFPDT, Comissário federal para a proteção de dados e a transparência)"
+ },
+ "nlpd.remise_portabilite": {
+  "ref": "art. 28 LPD"
+ },
+ "nlpd.usa_dpf": {
+  "ref": "anexo 1 OPDo (RS 235.11)"
+ },
+ "oemol.dissolution": {
+  "display": "CHF 70"
+ },
+ "oemol.inscription_ri": {
+  "display": "CHF 80"
+ },
+ "oemol.inscription_sa": {
+  "display": "CHF 420",
+  "ref": "anexo ponto 1.3 OEmol-RC (RS 221.411.1)"
+ },
+ "oemol.inscription_sarl": {
+  "display": "CHF 420",
+  "ref": "anexo ponto 1.3 OEmol-RC"
+ },
+ "oemol.inscription_succursale": {
+  "ref": "anexo ponto 1.8 e 1.9 OEmol-RC"
+ },
+ "oemol.inscription_succursale_ch": {
+  "display": "CHF 200"
+ },
+ "oemol.inscription_succursale_etranger": {
+  "display": "CHF 400"
+ },
+ "oemol.modification_adresse": {
+  "display": "CHF 30",
+  "ref": "anexo ponto 1.3 OEmol-RC"
+ },
+ "oemol.modification_personne": {
+  "display": "CHF 20"
+ },
+ "oemol.modification_statuts": {
+  "display": "CHF 200",
+  "ref": "anexo ponto 1.3 OEmol-RC"
+ },
+ "oemol.radiation": {
+  "display": "CHF 80"
+ },
+ "oip.publicite_prix_effectif": {
+  "display": "preço efetivamente a pagar, IVA incluído",
+  "ref": "art. 2 n.º 1 alínea d e art. 13 n.º 1 OIP (RS 942.211)"
+ },
+ "olico": {
+  "ref": "art. 9 Olico (RS 221.431); art. 958f n.º 4 CO"
+ },
+ "olico.supports_modifiables": {
+  "display": "integridade garantida por um processo técnico, momento de registo comprovável, procedimentos documentados e registos de atividade conservados",
+  "ref": "art. 9 n.º 1 alínea b Olico (RS 221.431)"
+ },
+ "orc.domiciliataire": {
+  "ref": "art. 117 n.º 3 ORC (RS 221.411)"
+ },
+ "orc.siege_domicile": {
+  "ref": "art. 117 n.º 1 e 2 ORC (RS 221.411)"
+ },
+ "p3a.max_avec_lpp": {
+  "display": "CHF 7 258",
+  "ref": "art. 7 n.º 1 alínea a OPP 3 (RS 831.461.3)"
+ },
+ "p3a.max_sans_lpp": {
+  "ref": "art. 7 n.º 1 alínea b OPP 3"
+ },
+ "p3a.max_sans_lpp_montant": {
+  "display": "CHF 36 288"
+ },
+ "p3a.max_sans_lpp_taux": {
+  "display": "20 %"
+ },
+ "p3a.rachat": {
+  "display": "pagamento retroativo das contribuições em falta dos dez anos anteriores, além da contribuição ordinária do ano, desde que essa contribuição ordinária tenha sido integralmente paga",
+  "ref": "art. 7a OPP 3 (RS 831.461.3)"
+ },
+ "p3a.rachat_premiere_periode": {
+  "display": "período fiscal de 2026"
+ },
+ "page.date_verification": {
+  "display": "21 de dezembro de 2026"
+ },
+ "politique.conservation_demandes": {
+  "display": "12 meses"
+ },
+ "politique.ga4_conservation": {
+  "display": "14 meses"
+ },
+ "tva.annonce_delai": {
+  "display": "30 dias",
+  "ref": "art. 66 n.º 1 LTVA (RS 641.20)"
+ },
+ "tva.assujettissement_volontaire": {
+  "ref": "art. 11 LTVA (RS 641.20); art. 14 n.º 4 LTVA"
+ },
+ "tva.conservation": {
+  "ref": "art. 70 n.º 2 e 3 LTVA; art. 42 n.º 6 LTVA (RS 641.20)"
+ },
+ "tva.correction_delai": {
+  "display": "180.º dia",
+  "ref": "art. 72 n.º 1 LTVA (RS 641.20)"
+ },
+ "tva.decompte_annuel": {
+  "ref": "art. 35 n.º 1bis alínea b e art. 35a LTVA; art. 76a-76c OTVA (RS 641.201)"
+ },
+ "tva.decompte_annuel_demande_delai": {
+  "display": "60 dias",
+  "ref": "art. 76a n.º 1 e art. 76b n.º 1 OTVA (RS 641.201)"
+ },
+ "tva.decompte_annuel_nouveaux": {
+  "ref": "art. 76a n.º 2 OTVA (RS 641.201)"
+ },
+ "tva.decompte_annuel_plafond": {
+  "display": "CHF 5 005 000"
+ },
+ "tva.decompte_annuel_regularite": {
+  "display": "três períodos fiscais anteriores",
+  "ref": "art. 76b n.º 2 OTVA (RS 641.201)"
+ },
+ "tva.decompte_annuel_toutes_methodes": {
+  "ref": "art. 35 n.º 1bis alínea b LTVA (RS 641.20)"
+ },
+ "tva.deduction_limites": {
+  "ref": "art. 28 n.º 1 e art. 29 n.º 1 LTVA (RS 641.20)"
+ },
+ "tva.delai_decompte": {
+  "display": "60 dias",
+  "ref": "art. 71 n.º 1 LTVA (RS 641.20)"
+ },
+ "tva.delai_paiement": {
+  "display": "60 dias",
+  "ref": "art. 86 n.º 1 LTVA (RS 641.20)"
+ },
+ "tva.effective_vers_tdfn": {
+  "display": "três anos",
+  "ref": "art. 37 n.º 4 LTVA (RS 641.20)"
+ },
+ "tva.fin_annonce": {
+  "display": "nos 30 dias seguintes ao fim da atividade, o mais tardar no fim da liquidação",
+  "ref": "art. 14 n.º 2 e art. 66 n.º 2 LTVA (RS 641.20)"
+ },
+ "tva.fin_liberation_existante": {
+  "display": "no termo do exercício comercial no decurso do qual o limiar foi atingido",
+  "ref": "art. 14 n.º 3 LTVA (RS 641.20); art. 9 n.º 3 OTVA (RS 641.201)"
+ },
+ "tva.lieu_services": {
+  "ref": "art. 8 n.º 1 LTVA (RS 641.20)"
+ },
+ "tva.periode_effective": {
+  "display": "trimestral",
+  "ref": "art. 35 n.º 1 LTVA (RS 641.20)"
+ },
+ "tva.periode_tdfn": {
+  "display": "semestral",
+  "ref": "art. 35 n.º 1, 2.ª frase LTVA (RS 641.20)"
+ },
+ "tva.plateformes_conditions": {
+  "ref": "art. 20a LTVA (RS 641.20)"
+ },
+ "tva.prescription": {
+  "ref": "art. 42 n.º 1 e 6 LTVA (RS 641.20)"
+ },
+ "tva.prescription_absolue": {
+  "display": "10 anos"
+ },
+ "tva.prescription_interruption": {
+  "ref": "art. 42 n.º 2 e 3 LTVA (RS 641.20)"
+ },
+ "tva.prescription_recouvrement": {
+  "display": "cinco anos a contar da data em que o crédito se torna definitivo, dez anos no máximo",
+  "ref": "art. 91 n.º 1 e 5 LTVA (RS 641.20)"
+ },
+ "tva.prescription_relative": {
+  "display": "5 anos"
+ },
+ "tva.reevaluation_delai": {
+  "display": "três meses",
+  "ref": "art. 9 n.º 1 e 2 OTVA (RS 641.201)"
+ },
+ "tva.reevaluation_fin_max": {
+  "display": "início do quarto mês"
+ },
+ "tva.seuil": {
+  "display": "CHF 100 000",
+  "ref": "art. 10 n.º 2 alínea a LTVA (RS 641.20)"
+ },
+ "tva.seuil_associations": {
+  "display": "CHF 250 000",
+  "ref": "art. 10 n.º 2 alínea c LTVA (RS 641.20)"
+ },
+ "tva.seuil_debut_activite": {
+  "ref": "art. 14 n.º 3 LTVA (RS 641.20); art. 14 n.º 1 alínea a LTVA"
+ },
+ "tva.seuil_debut_mois": {
+  "display": "doze meses"
+ },
+ "tva.sortie_sous_seuil": {
+  "ref": "art. 14 n.º 5 LTVA (RS 641.20)"
+ },
+ "tva.taux_hebergement": {
+  "display": "3,8 %",
+  "ref": "art. 25 n.º 4 LTVA (RS 641.20)"
+ },
+ "tva.taux_normal": {
+  "display": "8,1 %",
+  "ref": "art. 25 n.º 1 LTVA (RS 641.20)"
+ },
+ "tva.taux_reduit": {
+  "display": "2,6 %"
+ },
+ "tva.tdfn_duree_min": {
+  "display": "pelo menos um período fiscal",
+  "ref": "art. 37 n.º 4 LTVA (RS 641.20)"
+ },
+ "tva.tdfn_plafond_ca": {
+  "display": "CHF 5 024 000"
+ },
+ "tva.tdfn_plafond_impot": {
+  "display": "CHF 108 000"
+ },
+ "tva.tdfn_plafonds": {
+  "ref": "art. 37 n.º 1 LTVA (RS 641.20)"
+ },
+ "tva.vote_13e_rente_2026": {
+  "ref": "decreto federal sobre o financiamento adicional da AVS, votação de 29 de novembro de 2026"
+ },
+ "tva.vote_2026_date": {
+  "display": "29 de novembro de 2026"
+ },
+ "vd.accueil_jour_ccvd": {
+  "display": "0,16 %"
+ },
+ "vd.af_enfant_1_2": {
+  "display": "CHF 322 por mês",
+  "ref": "LVLAFam (RSV 836.01)"
+ },
+ "vd.af_enfant_3": {
+  "display": "CHF 365 por mês"
+ },
+ "vd.af_formation_1_2": {
+  "display": "CHF 425 por mês"
+ },
+ "vd.af_formation_3": {
+  "display": "CHF 468 por mês"
+ },
+ "vd.af_naissance": {
+  "display": "CHF 1 617"
+ },
+ "vd.af_taux_ccvd": {
+  "display": "2,29 %"
+ },
+ "vd.fonpro": {
+  "display": "0,09 %",
+  "ref": "art. 139 LVLFPr"
+ },
+ "vd.frais_af_ccvd": {
+  "display": "0,08 %"
+ },
+ "vd.frontaliers_france": {
+  "display": "tributáveis em França, sem retenção na fonte, se regressarem, em regra, todos os dias ao seu domicílio, tiverem entregado o certificado de residência fiscal ao empregador e não ultrapassarem 40 % de teletrabalho; caso contrário, o empregador retém o imposto na fonte",
+  "ref": "Acordo franco-suíço de 11 de abril de 1983 sobre a tributação das remunerações dos trabalhadores fronteiriços; prática da ACI de Vaud"
+ },
+ "vd.pcfam_part": {
+  "display": "0,09 %",
+  "ref": "LPCFam (RSV 850.053); decreto do Conselho de Estado de 18 de dezembro de 2024"
+ },
+ "vd.pm_delai_general": {
+  "display": "trinta dias após a aprovação das contas"
+ },
+ "vd.pm_delai_jours": {
+  "display": "255 dias"
+ },
+ "vd.pp_delai_fenetre_1": {
+  "display": "30 de junho"
+ },
+ "vd.pp_delai_max": {
+  "display": "30 de setembro"
+ },
+ "vd.pp_delai_mois": {
+  "display": "15 de março"
+ },
+ "vd.pp_demande_fenetre_1": {
+  "display": "15 de maio"
+ },
+ "vd.pp_demande_fenetre_2": {
+  "display": "16 de maio"
+ },
+ "vd.pp_demande_limite": {
+  "display": "30 de junho"
+ },
+ "vd.pp_documents_independant": {
+  "display": "os balanços e demonstrações de resultados assinados quando a contabilidade é mantida segundo os usos comerciais, na sua falta um estado dos ativos e passivos e uma relação das receitas e despesas, bem como o questionário geral para independentes"
+ },
+ "vd.pp_documents_salarie": {
+  "display": "o certificado de salário, os extratos bancários dos valores fiscais dos títulos a 31 de dezembro, os certificados oficiais das contribuições para o terceiro pilar A e das recompras no segundo pilar superiores a CHF 10 000, os comprovativos dos ganhos de lotaria e das despesas de guarda dos filhos por terceiros"
+ },
+ "vd.pp_logiciel": {
+  "display": "Serviço online VaudTax (o programa VaudTax para descarregar deixou de ser produzido desde a declaração de 2025)"
+ },
+ "vd.pp_sommation_emolument": {
+  "display": "CHF 50"
+ },
+ "vd.pp_tolerance": {
+  "display": "30 de junho"
+ },
+ "vd.salaire_minimum_principe": {
+  "display": "o princípio de um salário mínimo cantonal foi inscrito na Constituição pela votação de 14 de junho de 2026, mas nenhuma lei de aplicação entrou em vigor e não se aplica nenhum montante cantonal geral",
+  "ref": "Constituição do cantão de Vaud; votação cantonal de 14 de junho de 2026"
+ },
+ "vd.total_employeur_ccvd": {
+  "display": "2,62 %",
+  "ref": "nota informativa CCVD 2026"
+ },
+ "editeur.ide": {
+  "display": "CHE-193.650.350"
+ },
+ "editeur.adresse": {
+  "display": "Boulevard Georges-Favon 26, 1204 Genève"
+ },
+ "editeur.siege": {
+  "display": "Genebra"
+ },
+ "posthog.localisation": {
+  "display": "servidores do PostHog Cloud UE em Frankfurt (Alemanha)",
+  "ref": ""
+ },
+ "posthog.cookie_duree": {
+  "display": "um ano",
+  "ref": ""
+ },
+ "politique.cookie_choix_duree": {
+  "display": "12 meses",
+  "ref": ""
+ },
+ "ac.plafond_2027": {
+  "display": "CHF 148 200"
+ },
+ "laa.gain_max_2027": {
+  "display": "CHF 148 200",
+  "ref": "art. 22 n.º 1 OLAA (RS 832.202)"
+ },
+ "ac.taux_total_2027": {
+  "display": "2,2 %",
+  "ref": "art. 3 n.º 2 LACI (RS 837.0)"
+ },
+ "ac.taux_part_2027": {
+  "display": "1,1 %",
+  "ref": "art. 3 n.º 3 LACI"
+ },
+ "ai.taux_2027": {
+  "display": "1,4 %",
+  "ref": "art. 3 n.º 1 LAI (RS 831.20)"
+ },
+ "apg.taux_2027": {
+  "display": "0,5 %",
+  "ref": "art. 36 n.º 1 OAPG (RS 834.11), art. 27 LAPG"
+ },
+ "avs.taux_avs_2027": {
+  "display": "8,7 %",
+  "ref": "art. 5 n.º 1 e art. 13 LAVS"
+ },
+ "avs.taux_avs_part_2027": {
+  "display": "4,35 %"
+ },
+ "avs.taux_part_salarie_2027": {
+  "display": "5,3 %"
+ },
+ "avs.taux_total_salaire_2027": {
+  "display": "10,6 %",
+  "ref": "art. 5 n.º 1 e 13 LAVS (RS 831.10); art. 3 n.º 1 LAI; art. 36 n.º 1 OAPG"
+ },
+ "avs.ind_taux_2027": {
+  "display": "10,0 %",
+  "ref": "art. 8 n.º 1 LAVS (8,1 % AVS) + art. 3 LAI (1,4 %) + art. 36 OAPG (0,5 %)"
+ },
+ "avs.franchise_retraite_2027": {
+  "display": "CHF 16 800",
+  "ref": "art. 6quater n.º 1 RAVS"
+ },
+ "avs.franchise_retraite_mois_2027": {
+  "display": "CHF 1 400"
+ },
+ "avs.franchise_salaire_minime_2027": {
+  "display": "CHF 2 500",
+  "ref": "art. 34d RAVS (RS 831.101)"
+ },
+ "avs.ind_bareme_min_2027": {
+  "display": "CHF 10 300",
+  "ref": "art. 8 n.º 1 LAVS; art. 21 RAVS"
+ },
+ "avs.ind_bareme_max_2027": {
+  "display": "CHF 61 500"
+ },
+ "p3a.max_sans_lpp_2027": {
+  "ref": "art. 7 n.º 1 alínea b OPP 3"
+ },
+ "p3a.max_sans_lpp_montant_2027": {
+  "display": "CHF 36 864"
+ },
+ "p3a.max_sans_lpp_taux_2027": {
+  "display": "20 %"
+ },
+ "ge.af_enfant_2027": {
+  "display": "CHF 311 por mês"
+ },
+ "ge.af_formation_2027": {
+  "display": "CHF 415 por mês"
+ },
+ "ge.af_naissance_2027": {
+  "display": "CHF 2 073"
+ },
+ "ge.af_taux_2027": {
+  "display": "2,22 %",
+  "ref": "art. 27 n.º 3 LAF-GE (rsGE J 5 10); RAF (rsGE J 5 10.01)"
+ },
+ "ge.amat_taux_2027": {
+  "ref": "art. 3 n.º 2 e 3 LAMat-GE (rsGE J 5 07)"
+ },
+ "ge.amat_taux_part_2027": {
+  "display": "0,029 %"
+ },
+ "ge.amat_taux_total_2027": {
+  "display": "0,058 %",
+  "ref": "art. 3 n.º 2 e 3 LAMat-GE (rsGE J 5 07)"
+ },
+ "vd.af_enfant_1_2_2027": {
+  "display": "CHF 322 por mês",
+  "ref": "LVLAFam (RSV 836.01)"
+ },
+ "vd.af_enfant_3_2027": {
+  "display": "CHF 365 por mês"
+ },
+ "vd.af_formation_1_2_2027": {
+  "display": "CHF 425 por mês"
+ },
+ "vd.af_formation_3_2027": {
+  "display": "CHF 468 por mês"
+ },
+ "vd.af_naissance_2027": {
+  "display": "CHF 1 617"
+ },
+ "vd.af_taux_ccvd_2027": {
+  "display": "2,29 %"
+ },
+ "vd.fonpro_2027": {
+  "display": "0,09 %",
+  "ref": "art. 139 LVLFPr"
+ },
+ "vd.pcfam_part_2027": {
+  "display": "0,09 %",
+  "ref": "LPCFam (RSV 850.053); decreto do Conselho de Estado de 18 de dezembro de 2024"
+ },
+ "annee.reference_2027": {
+  "display": "2027"
+ },
+ "p3a.max_avec_lpp_2027": {
+  "display": "CHF 7 373"
+ },
+ "vd.accueil_jour_ccvd_2027": {
+  "display": "0,16 %"
+ },
+ "vd.frais_af_ccvd_2027": {
+  "display": "0,08 %"
+ },
+ "vd.total_employeur_ccvd_2027": {
+  "display": "2,62 %",
+  "ref": "nota informativa CCVD 2027"
+ },
+ "vd.impot_benefice_taux_effectif_2027": {
+  "display": "taxa efetiva não publicada pela administração fiscal do cantão de Vaud"
+ },
+ "ai.taux_part": {
+  "display": "0,7 %"
+ },
+ "ai.taux_part_2027": {
+  "display": "0,7 %"
+ },
+ "apg.taux_part": {
+  "display": "0,25 %"
+ },
+ "apg.taux_part_2027": {
+  "display": "0,25 %"
+ },
+ "politique.delai_reponse": {
+  "display": "48 horas úteis"
+ },
+ "odoo.localisation": {
+  "display": "Bélgica, França",
+  "ref": ""
+ },
+ "odoo.sauvegardes": {
+  "display": "França, Países Baixos, Suécia",
+  "ref": ""
+ }
+}

@@ -1,0 +1,212 @@
+name: CI
+
+# Pull requests et push sur main : contrôles complets et build (job « site »), puis Lighthouse mobile sur le site
+# construit (job « lighthouse », bloquant, budgets dans site/lighthouserc.mobile.json).
+# Job « deploy » : sur push vers main et bascule annuelle planifiée (jamais sur workflow_dispatch ni pull request), après site + lighthouse, si la variable du dépôt DEPLOY_ENABLED vaut
+# « true » (garde-fou tant que le contenu de lancement n'est pas prêt). rsync par clé restreinte, bascule atomique,
+# contrôle du buildId en ligne, rollback automatique, IndexNow (scripts/deploy-site.sh, docs/deploy.md).
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+  # Bascule annuelle des faits datés (src/lib/periodes.ts) : reconstruction complète et déploiement (job « deploy »,
+  # seulement si DEPLOY_ENABLED) le 1er janvier à 00 h 30 heure suisse (23 h 30 UTC le 31 décembre, CET = UTC+1), pour que
+  # les pages statiques affichent les valeurs de la nouvelle année. Reprises à 06 h 30 les 1er, 2 et 3 janvier si GitHub a
+  # sauté, retardé ou fait échouer le premier passage (exécutions planifiées non garanties) ; un nouveau build identique
+  # est sans effet. Le cron GitHub est en UTC ; le build prend la date de Zurich (src/lib/periodes.ts).
+  schedule:
+    - cron: "30 23 31 12 *"
+    - cron: "30 5 1-3 1 *"
+
+concurrency:
+  group: ${{ github.event_name == 'pull_request' && format('ci-pr-{0}', github.event.pull_request.number) || (github.ref == 'refs/heads/main' && 'justeo-prod' || format('ci-{0}', github.ref)) }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+permissions:
+  contents: read
+
+env:
+  NEXT_TELEMETRY_DISABLED: "1"
+
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    # 45 min : la suite navigateur (88 tests) prend 22 à 30 min selon le runner ; 30 min coupait un run sain (25.12).
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          fetch-depth: 0
+
+      - name: Mentions interdites (dépôt, hors docs/)
+        env:
+          FORBIDDEN_PATTERNS: ${{ secrets.FORBIDDEN_PATTERNS }}
+        run: |
+          bash scripts/check-forbidden.sh
+          if [ -e content-staging ]; then bash scripts/check-forbidden.sh content-staging; fi
+
+      - name: Secrets (gitleaks, tout l'historique)
+        run: docker run --rm -v "$PWD":/repo:ro zricethezav/gitleaks:v8.21.2@sha256:0e99e8821643ea5b235718642b93bb32486af9c8162c8b8731f7cbdc951a7f46 detect --source /repo --no-banner --redact
+
+      - uses: ./.github/actions/setup-site
+
+      - name: Types (tsc)
+        working-directory: site
+        run: npx tsc --noEmit
+
+      - name: Lint
+        working-directory: site
+        run: npm run lint
+
+      - name: Jetons, échéances et style des sources
+        shell: bash
+        run: |
+          status=0
+          node scripts/check-content.mjs | tee -a "$GITHUB_STEP_SUMMARY" || status=1
+          node scripts/lint-style.mjs || status=1
+          exit "$status"
+
+      - name: Tests unitaires (slugs, contenus, i18n, métadonnées, SEO)
+        working-directory: site
+        run: npm test
+
+      - name: Restaurer le cache de build Next.js
+        uses: actions/cache@caa296126883cff596d87d8935842f9db880ef25 # v5
+        with:
+          path: site/.next/cache
+          key: next-${{ runner.os }}-${{ hashFiles('site/package-lock.json', 'site/next.config.ts') }}-${{ github.sha }}
+          restore-keys: next-${{ runner.os }}-${{ hashFiles('site/package-lock.json', 'site/next.config.ts') }}-
+
+      # prebuild : variables de build (check-env : Formspark, GA4 et PostHog obligatoires en CI,
+      # sinon échec : pas de formulaire muet en production), clés i18n (check-i18n) et métadonnées (lint-metadata), bloquants.
+      # Variables du dépôt (Settings → Variables) : GA4, Formspark propre à Justeo, PostHog (hôte UE).
+      - name: Build
+        working-directory: site
+        env:
+          NEXT_PUBLIC_GA4_ID: ${{ vars.NEXT_PUBLIC_GA4_ID }}
+          NEXT_PUBLIC_FORMSPARK_FORM_ID: ${{ vars.NEXT_PUBLIC_FORMSPARK_FORM_ID }}
+          NEXT_PUBLIC_POSTHOG_TOKEN: ${{ vars.NEXT_PUBLIC_POSTHOG_TOKEN }}
+          NEXT_PUBLIC_POSTHOG_HOST: ${{ vars.NEXT_PUBLIC_POSTHOG_HOST }}
+        run: npm run build
+
+      - name: Contrôles SEO du HTML généré (canonical, hreflang, JSON-LD, sitemap, h1, title, description)
+        working-directory: site
+        run: npm run test:html
+
+      - name: Mentions interdites (site généré)
+        env:
+          FORBIDDEN_PATTERNS: ${{ secrets.FORBIDDEN_PATTERNS }}
+        run: bash scripts/check-forbidden.sh site/out
+
+      - name: Style rédactionnel (site généré)
+        run: node scripts/lint-style.mjs site/out
+
+      - name: Liens internes
+        run: node scripts/check-links.mjs site/out
+
+      # Anti-duplication avant publication (doublons internes et proximité avec le site de référence), bloquant.
+      - name: Similarité de contenu (bloquant)
+        env:
+          SIMILARITY_REFERENCE_SITEMAP: ${{ secrets.SIMILARITY_REFERENCE_SITEMAP }}
+          SIMILARITY_BLOCKING: "1"
+        run: node scripts/check-similarity.mjs
+
+      - name: Chaîne de publication du serveur (tests locaux de justeo-release)
+        run: bash scripts/test-deploy-server.sh
+
+      - name: Sélection de la purge des demandes (tests hors ligne)
+        run: python3 scripts/test-purge-demandes.py
+
+      - name: Navigateur pour les tests (Playwright Chromium)
+        working-directory: site
+        run: npx playwright install --with-deps chromium
+
+      # Parcours de demande (Formspark intercepté), CSP de production sans violation, débordement 360/390/1440,
+      # clavier (menu, langues), axe (serious/critical), action visible à 375×600 bandeau ouvert. Bloquant.
+      - name: Tests navigateur (Playwright + axe)
+        working-directory: site
+        env:
+          AXE_REPORT_DIR: ${{ github.workspace }}/site/.axe
+        run: npm run test:browser
+
+      - name: Rapports axe (toutes les violations, 1440 et 390 px)
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: axe-${{ github.run_id }}
+          path: site/.axe/
+          if-no-files-found: ignore
+          include-hidden-files: true
+          retention-days: 30
+
+      - name: Site généré (pour Lighthouse et le futur déploiement)
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: site-out
+          path: site/out
+          if-no-files-found: error
+          retention-days: 7
+
+  lighthouse:
+    needs: site
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version-file: .nvmrc
+
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          name: site-out
+          path: site/out
+
+      - name: Lighthouse mobile (perf ≥ 0,95, SEO = 1, a11y ≥ 0,95, CLS < 0,05)
+        working-directory: site
+        run: npm run lighthouse
+
+      - name: Rapport Lighthouse
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: lighthouse-${{ github.run_id }}
+          path: site/.lighthouseci/
+          if-no-files-found: ignore
+          include-hidden-files: true
+          retention-days: 30
+
+  deploy:
+    # Lighthouse tourne en parallèle sur le même build : il signale (CI rouge) sans bloquer la publication,
+    # comme sur les autres sites (décision Sam 2026-12-22).
+    needs: [site]
+    # Publication seulement sur push vers main ou par la bascule annuelle planifiée (jamais par déclenchement manuel ni
+    # pull request).
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event_name == 'schedule') && vars.DEPLOY_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    concurrency:
+      group: justeo-deploy
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          name: site-out
+          path: site/out
+
+      - name: Accès SSH
+        uses: ./.github/actions/ssh-deploy
+        with:
+          key: ${{ secrets.DEPLOY_SSH_KEY }}
+          known_hosts: ${{ secrets.DEPLOY_SSH_KNOWN_HOSTS }}
+
+      - name: Déploiement atomique, contrôle du buildId, IndexNow
+        env:
+          DEPLOY_SSH_HOST: ${{ secrets.DEPLOY_SSH_HOST }}
+          INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
+        run: bash scripts/deploy-site.sh

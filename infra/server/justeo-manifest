@@ -1,0 +1,51 @@
+#!/usr/bin/python3
+# /usr/local/sbin/justeo-manifest : empreinte d'intégrité d'un export ou d'une release de justeo.ch.
+# Copie versionnée : infra/server/justeo-manifest (utilisée aussi par scripts/deploy-site.sh, côté client, pour calculer
+# la même empreinte sur l'export local). Empreinte = SHA-256 de la liste triée « <sha256 du fichier>  <chemin relatif> ».
+# Refuse tout ce qui n'est pas un répertoire ou un fichier régulier (lien symbolique, FIFO, périphérique…).
+# Sortie : « manifest=<hex> files=<n> ». Usage : justeo-manifest <répertoire>
+import hashlib
+import os
+import stat
+import sys
+
+
+def fail(msg: str) -> None:
+    sys.stderr.write(f"justeo-manifest: {msg}\n")
+    sys.exit(1)
+
+
+def main() -> None:
+    if len(sys.argv) != 2:
+        fail("usage : justeo-manifest <répertoire>")
+    root = sys.argv[1]
+    st = os.lstat(root)
+    if not stat.S_ISDIR(st.st_mode):
+        fail("la racine n'est pas un répertoire")
+    entries = []
+    for dirpath, dirnames, filenames in os.walk(root, followlinks=False):
+        for name in dirnames + filenames:
+            path = os.path.join(dirpath, name)
+            rel = os.path.relpath(path, root)
+            if any(c in rel for c in "\n\r\\") or rel.startswith(".."):
+                fail(f"nom refusé : {rel!r}")
+            mode = os.lstat(path).st_mode
+            if stat.S_ISDIR(mode):
+                continue
+            if not stat.S_ISREG(mode):
+                fail(f"fichier non régulier refusé (lien symbolique ou spécial) : {rel}")
+            h = hashlib.sha256()
+            fd = os.open(path, os.O_RDONLY | os.O_NOFOLLOW)
+            with os.fdopen(fd, "rb") as f:
+                for block in iter(lambda: f.read(1 << 20), b""):
+                    h.update(block)
+            entries.append((rel.encode("utf-8", "surrogateescape"), h.hexdigest()))
+    entries.sort()
+    m = hashlib.sha256()
+    for rel, digest in entries:
+        m.update(digest.encode() + b"  " + rel + b"\n")
+    print(f"manifest={m.hexdigest()} files={len(entries)}")
+
+
+if __name__ == "__main__":
+    main()

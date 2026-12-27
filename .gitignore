@@ -1,0 +1,25 @@
+node_modules/
+.next/
+out/
+site/out/
+site/.next/
+*.log
+.env
+.env.*
+!.env.example
+.DS_Store
+/tmp/
+*.tsbuildinfo
+.lighthouseci/
+.axe/
+# .env.forbidden (motifs interdits locaux, = secret FORBIDDEN_PATTERNS) est couvert par .env.* : jamais versionné
+
+# Notes de travail, gardées en local uniquement
+/docs/
+/design/
+/content-staging/
+/CLAUDE.md
+/.claude/
+/scripts/submit-sitemaps.sh
+__pycache__/
+*.pyc

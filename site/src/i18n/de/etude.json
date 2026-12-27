@@ -1,0 +1,39 @@
+{
+  "pays": "Schweiz",
+  "credit": "Justeo (justeo.ch), nach Daten des Bundesamts für Statistik (BFS)",
+  "source": "Quelle: BFS, Tabelle",
+  "etat": "Datenstand",
+  "colonnes": {
+    "annee": "Jahr",
+    "emplois": "Beschäftigte",
+    "faillites": "Firmenkonkurse"
+  },
+  "graphiques": {
+    "emplois_ch": "Beschäftigte in Buchführung und Treuhand (NOGA 692000), Schweiz",
+    "faillites_ch": "Eröffnete Konkursverfahren gegen Unternehmen in der Schweiz, alle Branchen"
+  },
+  "formes": {
+    "titreSerie": "Neue Unternehmen im Schweizer Handelsregister nach Rechtsform",
+    "titreCantons": "Rechtsform der neuen Unternehmen nach Kanton, {trimestre}",
+    "source": "Quelle: SHAB, Neueintragungen (HR01), amtsblattportal.ch; Berechnung Justeo",
+    "colTrimestre": "Quartal",
+    "colTotal": "Neue Unternehmen",
+    "colCanton": "Kanton",
+    "colInscriptions": "Eintragungen HR01",
+    "colHors": "Zweigniederlassungen, Vereine und Stiftungen",
+    "groupes": {
+      "ei": "Einzelunternehmen",
+      "sarl": "GmbH",
+      "sa": "AG",
+      "personnes": "Personengesellschaften",
+      "autres": "Andere Rechtsformen"
+    },
+    "citation": "Im {trimestre} waren {ei} der {total} neu im Schweizer Handelsregister eingetragenen Unternehmen Einzelunternehmen, {sarl} GmbH und {sa} AG.",
+    "comparaison": "Ein Jahr zuvor, im {trimestre}, lagen die Anteile bei {ei}, {sarl} und {sa}.",
+    "csv": "Daten herunterladen (CSV)",
+    "integrer": "Diese Grafik auf Ihrer Website einbinden",
+    "integrerAide": "HTML-Code zum Einfügen in Ihre Seite: das Bild der Grafik, mit Quelle und Link zu dieser Seite.",
+    "alt": "Anteil von Einzelunternehmen, GmbH und AG an den neuen Schweizer Unternehmen, nach Quartal",
+    "credit": "Justeo, nach dem SHAB (amtsblattportal.ch)"
+  }
+}

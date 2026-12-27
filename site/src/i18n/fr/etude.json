@@ -1,0 +1,39 @@
+{
+  "pays": "Suisse",
+  "credit": "Justeo (justeo.ch), d'après l'Office fédéral de la statistique (OFS)",
+  "source": "Source : OFS, tableau",
+  "etat": "état de la base du",
+  "colonnes": {
+    "annee": "Année",
+    "emplois": "Emplois",
+    "faillites": "Faillites d’entreprises"
+  },
+  "graphiques": {
+    "emplois_ch": "Emplois dans les activités comptables et fiduciaires (NOGA 692000), Suisse",
+    "faillites_ch": "Faillites d’entreprises ouvertes en Suisse, toutes branches"
+  },
+  "formes": {
+    "titreSerie": "Nouvelles entreprises inscrites au registre du commerce suisse, par forme juridique",
+    "titreCantons": "Forme juridique des nouvelles entreprises par canton, {trimestre}",
+    "source": "Source : FOSC, nouvelles inscriptions (HR01), amtsblattportal.ch ; calcul Justeo",
+    "colTrimestre": "Trimestre",
+    "colTotal": "Nouvelles entreprises",
+    "colCanton": "Canton",
+    "colInscriptions": "Inscriptions HR01",
+    "colHors": "Succursales, associations et fondations",
+    "groupes": {
+      "ei": "Raison individuelle",
+      "sarl": "Sàrl",
+      "sa": "SA",
+      "personnes": "Sociétés de personnes",
+      "autres": "Autres formes"
+    },
+    "citation": "Au {trimestre}, {ei} des {total} nouvelles entreprises inscrites au registre du commerce suisse sont des raisons individuelles, {sarl} des Sàrl et {sa} des SA.",
+    "comparaison": "Un an plus tôt, au {trimestre}, les parts étaient de {ei}, {sarl} et {sa}.",
+    "csv": "Télécharger les données (CSV)",
+    "integrer": "Intégrer ce graphique sur votre site",
+    "integrerAide": "Code HTML à coller dans votre page : l’image du graphique, avec la source et un lien vers cette page.",
+    "alt": "Part de la raison individuelle, de la Sàrl et de la SA parmi les nouvelles entreprises suisses, par trimestre",
+    "credit": "Justeo, d’après la FOSC (amtsblattportal.ch)"
+  }
+}

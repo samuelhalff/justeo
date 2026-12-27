@@ -1,0 +1,64 @@
+#!/bin/bash
+# /usr/local/sbin/justeo-deploy-entry : commande forcée de la clé « github-actions justeo (deploy) » (utilisateur justeo-deploy).
+# Copie versionnée : infra/server/justeo-deploy-entry du dépôt samuelhalff/justeo. Voir docs/deploy.md.
+#
+# La clé ne peut faire que ceci :
+#   rsync (rrsync -wo -munge, écriture seule, limité à www/justeo/incoming/)   prepare <id>
+#   activate <id> <manifest>   rollback <id> <release en ligne attendue> [--noindex-ok]   commit <id>
+#   discard <id>   prune   status
+# Elle n'écrit que dans incoming/. Les releases validées, le lien current et l'état (previous, confirmed, txn,
+# manifests/) appartiennent à justeo-publish et ne changent que par /usr/local/sbin/justeo-release, appelé ici par
+# « sudo -n -u justeo-publish » (sudoers : cette seule commande). Pas de shell, pas de rechargement nginx.
+set -euo pipefail
+export LC_ALL=C PATH=/usr/sbin:/usr/bin:/sbin:/bin
+BASE=/etc/episto/proxy-extra/www/justeo
+IN="$BASE/incoming"
+REL="$BASE/releases"
+umask 022
+
+die() { echo "justeo-deploy: $*" >&2; exit 1; }
+valid_id() { [[ "${1:-}" =~ ^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$ ]] || die "identifiant de release invalide : '${1:-}'"; }
+release() { sudo -n -u justeo-publish /usr/local/sbin/justeo-release "$@"; }
+
+set -f   # pas d'expansion de motifs dans la commande reçue
+# shellcheck disable=SC2086
+set -- ${SSH_ORIGINAL_COMMAND:-}
+cmd="${1:-}"
+case "$cmd" in
+  rsync)
+    # Seul « rsync --server » (envoi depuis le client) est accepté ; rrsync vérifie les options et le chemin.
+    [[ "${2:-}" == "--server" ]] || die "rsync : mode refusé"
+    exec /usr/bin/rrsync -wo -munge "$IN" ;;
+  prepare)
+    # Copie (pas de liens durs : les fichiers des releases ne sont pas à la clé) de la release en ligne dans
+    # incoming/<id>, pour que rsync n'envoie que les différences.
+    id="${2:-}"; valid_id "$id"; [[ $# -eq 2 ]] || die "prepare <id>"
+    st=$(release status) || die "état illisible : prepare refusé"
+    cur=$(sed -n 's/^current=//p' <<<"$st")
+    rm -rf -- "${IN:?}/$id"
+    if [[ -n "$cur" && -d "$REL/$cur" ]]; then cp -R --no-dereference --preserve=mode,timestamps -- "$REL/$cur" "$IN/$id"; else mkdir -p -- "$IN/$id"; fi
+    echo "prepared=$id base=${cur:-vide}" ;;
+  activate)
+    id="${2:-}"; valid_id "$id"; [[ $# -eq 3 ]] || die "activate <id> <manifest>"
+    release activate "$id" "$3"
+    rm -rf -- "${IN:?}/$id" ;;
+  rollback)
+    [[ $# -eq 3 || $# -eq 4 ]] || die "rollback <id> <release en ligne attendue> [--noindex-ok]"
+    release "$@" ;;
+  commit)
+    [[ $# -eq 2 ]] || die "commit <id>"; release "$@" ;;
+  discard)
+    id="${2:-}"; valid_id "$id"; [[ $# -eq 2 ]] || die "discard <id>"
+    st=$(release status) || die "état illisible : discard refusé"   # avant toute suppression
+    rm -rf -- "${IN:?}/$id"
+    if grep -qxF "release=$id" <<<"$st"; then release discard "$id"; else echo "supprimée=$id (envoi seulement)"; fi ;;
+  prune)
+    [[ $# -eq 1 ]] || die "prune"
+    # Envois abandonnés depuis plus d'un jour.
+    find "$IN" -mindepth 1 -maxdepth 1 -type d -mtime +0 -exec rm -rf -- {} + 2>/dev/null || true
+    release prune ;;
+  status)
+    [[ $# -eq 1 ]] || die "status"; release status ;;
+  *)
+    die "commande refusée" ;;
+esac

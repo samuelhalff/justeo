@@ -1,0 +1,160 @@
+{
+ "comptabilite.suivi_simple": {
+  "delai": {
+   "fr": "Comptes annuels sous 6 semaines après réception de toutes les pièces de l’exercice.",
+   "texte": "Cuentas anuales en un plazo de 6 semanas desde la recepción de todos los documentos del ejercicio."
+  },
+  "depassement": {
+   "fr": "Au-delà de 300 écritures par an ou d'un compte bancaire, l'offre écrite fixe le prix mensuel selon le volume. Si l'exercice dépasse ensuite le volume convenu, chaque tranche de 1’000 écritures en plus coûte CHF 500, même entamée, et chaque compte bancaire ou carte en plus CHF 300 par an. Ces suppléments s’entendent hors TVA. Nous vous prévenons avant d'appliquer ces suppléments aux exercices suivants. Les corrections au-delà des écritures de bouclement sont facturées au tarif horaire.",
+   "texte": "Por encima de 300 asientos al año o de una cuenta bancaria, la oferta escrita fija el precio mensual según el volumen. Si un ejercicio supera después el volumen acordado, cada tramo adicional de 1.000 asientos cuesta CHF 500, aunque solo se haya empezado, y cada cuenta bancaria o tarjeta adicional CHF 300 al año. Le avisamos antes de aplicar estos suplementos a los ejercicios siguientes. Las correcciones que van más allá de los asientos de cierre se facturan por horas. Los suplementos no incluyen el IVA."
+  },
+  "volume": {
+   "fr": "Jusqu'à 300 écritures par an et un compte bancaire",
+   "texte": "Hasta 300 asientos al año y una cuenta bancaria"
+  }
+ },
+ "tva.decomptes": {
+  "delai": {
+   "fr": "Nous déposons le décompte dans le délai légal si vous nous remettez les pièces dans les 30 jours suivant la fin de la période.",
+   "texte": "Presentamos la declaración dentro del plazo legal si nos entrega los justificantes en los 30 días siguientes al final del período."
+  },
+  "depassement": {
+   "fr": "Décomptes supplémentaires ou travaux exclus : tarif horaire après préavis.",
+   "texte": "Declaraciones adicionales o trabajos excluidos: tarifa por hora, previo aviso."
+  }
+ },
+ "fiscalite.declaration_societe": {
+  "delai": {
+   "fr": "Déclaration prête dans les 4 semaines dès réception des comptes approuvés et des données complètes, dans le délai légal ou prolongé.",
+   "texte": "Declaración lista en un plazo de 4 semanas desde la recepción de las cuentas aprobadas y de los datos completos, dentro del plazo legal o prorrogado."
+  },
+  "depassement": {
+   "fr": "Imposition dans plusieurs cantons : prix fixé dans l'offre écrite. Travail hors forfait, après préavis : tarif horaire de la catégorie qui l'exécute.",
+   "texte": "Tributación en varios cantones: precio fijado en la oferta escrita. Trabajo fuera de la tarifa fija, previo aviso: tarifa por hora de la categoría que lo realiza."
+  }
+ },
+ "salaires.par_collaborateur": {
+  "delai": {
+   "fr": "Fiches de salaire et fichier de paiement sous 3 jours ouvrables après réception de toutes les données.",
+   "texte": "Nóminas y archivo de pago en un plazo de 3 días laborables desde la recepción de todos los datos."
+  },
+  "depassement": {
+   "fr": "Paie hors cycle, éléments au-delà de 5 par fiche ou travaux exclus : tarif horaire du support administratif après préavis.",
+   "texte": "Nómina fuera de ciclo, más de 5 conceptos por nómina o trabajos excluidos: tarifa por hora del apoyo administrativo, previo aviso."
+  }
+ },
+ "salaires.impot_source": {
+  "delai": {
+   "fr": "Avec la paie du mois.",
+   "texte": "Con la nómina del mes."
+  },
+  "depassement": {
+   "fr": "Canton supplémentaire : prix fixé dans l'offre écrite. Travail hors forfait, après préavis : tarif horaire de la catégorie qui l'exécute.",
+   "texte": "Cantón adicional: precio fijado en la oferta escrita. Trabajo fuera de la tarifa fija, previo aviso: tarifa por hora de la categoría que lo realiza."
+  }
+ },
+ "salaires.entree": {
+  "delai": {
+   "fr": "Avec la première paie du salarié.",
+   "texte": "Con la primera nómina del empleado."
+  },
+  "depassement": {
+   "fr": "Travail hors forfait, après préavis : tarif horaire de la catégorie qui l'exécute.",
+   "texte": "Trabajo fuera de la tarifa fija, previo aviso: tarifa por hora de la categoría que lo realiza."
+  }
+ },
+ "salaires.sortie": {
+  "delai": {
+   "fr": "Avec la dernière paie du salarié.",
+   "texte": "Con la última nómina del empleado."
+  },
+  "depassement": {
+   "fr": "Travail hors forfait, après préavis : tarif horaire de la catégorie qui l'exécute.",
+   "texte": "Trabajo fuera de la tarifa fija, previo aviso: tarifa por hora de la categoría que lo realiza."
+  }
+ },
+ "creation.sarl": {
+  "delai": {
+   "fr": "Projet de statuts et documents de fondation dans les 5 jours ouvrables dès réception des informations complètes ; le délai d'inscription dépend du registre du commerce.",
+   "texte": "Proyecto de estatutos y documentos de constitución en un plazo de 5 días laborables desde la recepción de la información completa; el plazo de inscripción depende del registro mercantil."
+  },
+  "depassement": {
+   "fr": "Plus de 3 fondateurs, fondateur personne morale ou siège hors du canton de Genève : prix confirmé dans l'offre écrite.",
+   "texte": "Más de 3 fundadores, un fundador persona jurídica o domicilio social fuera del cantón de Ginebra: precio confirmado en la oferta escrita."
+  },
+  "fondateurs": {
+   "fr": "Jusqu'à 3 fondateurs, personnes physiques",
+   "texte": "Hasta 3 fundadores, personas físicas"
+  }
+ },
+ "creation.sa": {
+  "delai": {
+   "fr": "Projet de statuts et documents de fondation dans les 5 jours ouvrables dès réception des informations complètes ; le délai d'inscription dépend du registre du commerce.",
+   "texte": "Proyecto de estatutos y documentos de constitución en un plazo de 5 días laborables desde la recepción de la información completa; el plazo de inscripción depende del registro mercantil."
+  },
+  "depassement": {
+   "fr": "Plus de 3 fondateurs, fondateur personne morale ou siège hors du canton de Genève : prix confirmé dans l'offre écrite.",
+   "texte": "Más de 3 fundadores, un fundador persona jurídica o domicilio social fuera del cantón de Ginebra: precio confirmado en la oferta escrita."
+  }
+ },
+ "domiciliation.siege": {
+  "delai": {
+   "fr": "Attestation de domiciliation remise dans les 5 jours ouvrables une fois votre identité et celle des ayants droit vérifiées.",
+   "texte": "Certificado de domiciliación entregado en un plazo de 5 días laborables tras completar la verificación de identidad."
+  },
+  "depassement": {
+   "fr": "Au-delà de 20 envois par mois : tarif horaire du support administratif après préavis.",
+   "texte": "Más de 20 envíos al mes: tarifa por hora del apoyo administrativo, previo aviso."
+  }
+ },
+ "ouverture.dossier": {
+  "delai": {
+   "fr": "Dossier ouvert dans les 5 jours ouvrables dès réception des documents complets.",
+   "texte": "Expediente abierto en un plazo de 5 días laborables desde la recepción de los documentos completos."
+  },
+  "depassement": {
+   "fr": "Dû une fois par entreprise (société ou raison individuelle), à l'ouverture du premier mandat récurrent (comptabilité, salaires, TVA, déclaration fiscale ou domiciliation), y compris un mandat chiffré sur devis. Pas dû pour une création de société seule ni pour une entreprise déjà cliente.",
+   "texte": "Se debe una sola vez por empresa (sociedad o empresa individual), al abrir el primer mandato recurrente (contabilidad, nóminas, IVA, declaración fiscal o domiciliación), incluido un mandato presupuestado. No se debe por una constitución de sociedad sola ni por una empresa que ya es cliente."
+  }
+ },
+ "taux.associe": {
+  "delai": {
+   "fr": "Indiqué dans le préavis.",
+   "texte": "Indicado en el aviso previo."
+  },
+  "depassement": {
+   "fr": "Sans objet : facturation au temps passé.",
+   "texte": "No aplicable: facturación por tiempo empleado."
+  }
+ },
+ "taux.comptable_senior": {
+  "delai": {
+   "fr": "Indiqué dans le préavis.",
+   "texte": "Indicado en el aviso previo."
+  },
+  "depassement": {
+   "fr": "Sans objet : facturation au temps passé.",
+   "texte": "No aplicable: facturación por tiempo empleado."
+  }
+ },
+ "taux.comptable": {
+  "delai": {
+   "fr": "Indiqué dans le préavis.",
+   "texte": "Indicado en el aviso previo."
+  },
+  "depassement": {
+   "fr": "Sans objet : facturation au temps passé.",
+   "texte": "No aplicable: facturación por tiempo empleado."
+  }
+ },
+ "taux.support_admin": {
+  "delai": {
+   "fr": "Indiqué dans le préavis.",
+   "texte": "Indicado en el aviso previo."
+  },
+  "depassement": {
+   "fr": "Sans objet : facturation au temps passé.",
+   "texte": "No aplicable: facturación por tiempo empleado."
+  }
+ }
+}

@@ -1,0 +1,5 @@
+# /etc/sudoers.d/justeo-deploy : la clé de déploiement de justeo.ch (justeo-deploy) ne peut lancer, sous le compte
+# non privilégié justeo-publish, que le programme qui valide et bascule les releases. Copie versionnée :
+# infra/server/justeo-deploy.sudoers (installée par infra/server/install-deploy.sh, contrôlée par visudo -c).
+Defaults!/usr/local/sbin/justeo-release env_reset, !setenv
+justeo-deploy ALL=(justeo-publish) NOPASSWD: /usr/local/sbin/justeo-release

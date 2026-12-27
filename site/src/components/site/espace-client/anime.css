@@ -1,0 +1,184 @@
+/* Espace client : animation des écrans fictifs (anime.tsx). Bloc dédié, propre à ces écrans.
+   État final par défaut (sans JS, mouvement réduit, écran visible au chargement) ; .anim.arme = séquence en cours, où :
+   [data-on="n"]  caché jusqu'à l'étape n ; [data-off="n"] caché dès l'étape n (et dans l'état final) ;
+   [data-press="n"] petit appui à l'étape n ; [data-tr="n"] surlignage qui se trace à l'étape n ;
+   [data-fade="n"] libellé barré (demande traitée) dès l'étape n. Les lignes .gl apparaissent sur place, sans glisser (Sam, 23.12), dévoilées sans fondu (contraste, rev23).
+   Seules opacity, transform, clip-path et background-size changent : aucune boîte ne bouge (CLS nul). --h vaut 1 quand caché ;
+   visibility: hidden retire en plus l'élément caché de l'arbre d'accessibilité et des contrôles de contraste.
+   Contraste à chaque image (revue Codex rev23, Lighthouse : pastille à demi transparente) : un texte n'est jamais
+   partiellement transparent. Il apparaît d'un coup à son opacité pleine et se dévoile de gauche à droite (clip-path) ;
+   il disparaît d'un coup. Seul le pointeur, sans texte, garde un fondu. */
+/* Écran étroit (360 px, allemand) : boutons et colonne de délai passent à la ligne au lieu d'être coupés par .app
+   (contrôle de débordement intérieur de tests/browser-anim.test.mts). */
+.anim .req, .anim .card-sub { flex-wrap: wrap; }
+@media (max-width: 599px) { .anim .app td.r { white-space: normal; } }
+.anim .sw { display: inline-grid; justify-items: end; align-items: center; vertical-align: middle; position: relative; }
+.anim .sw--g { justify-items: start; }
+.anim .sw > * { grid-area: 1 / 1; }
+.anim [data-off] { opacity: 0; visibility: hidden; }
+.anim [data-fade] { color: var(--ink-2); text-decoration: line-through; }
+.anim .cur { display: none; position: absolute; left: calc(100% - 24px); top: calc(100% - 13px); width: 16px; height: 20px; pointer-events: none; z-index: 1; }
+.anim .cur svg { display: block; fill: var(--ink); stroke: #FFFFFF; stroke-width: 1.2px; stroke-linejoin: round; }
+@keyframes ec-appui { 0% { transform: scale(1); } 45% { transform: scale(.94); } 100% { transform: scale(1); } }
+@media (prefers-reduced-motion: no-preference) {
+  .anim.arme .cur { display: block; }
+  /* --h: 0 propre à chaque élément de séquence : un libellé imbriqué dans un bouton qui s'efface n'hérite pas de son état caché. */
+  .anim.arme [data-on], .anim.arme [data-off] { --h: 0; opacity: calc(1 - var(--h)); visibility: visible;
+    transition: opacity 0s, visibility 0s, transform .5s cubic-bezier(.22, 1, .36, 1), clip-path .45s cubic-bezier(.22, 1, .36, 1); }
+  .anim.arme [data-on]:not(.cur) { clip-path: inset(0 calc(var(--h) * 100%) 0 0); }
+  .anim.arme .cur { transform: translate(calc(var(--h, 0) * -52px), calc(var(--h, 0) * 30px));
+    transition: opacity .3s ease-out, transform .95s cubic-bezier(.65, 0, .35, 1); }
+  .anim.arme [data-fade] { transition: color .45s ease-out; }
+  .anim.arme mark[data-tr] { background-repeat: no-repeat; background-size: calc((1 - var(--t, 0)) * 100%) 100%;
+    transition: background-size .9s cubic-bezier(.65, 0, .35, 1); }
+  .anim.arme.e1 [data-off="1"],
+  .anim.arme.e2 [data-off="2"],
+  .anim.arme.e3 [data-off="3"],
+  .anim.arme.e4 [data-off="4"],
+  .anim.arme.e5 [data-off="5"],
+  .anim.arme.e6 [data-off="6"],
+  .anim.arme.e7 [data-off="7"] { --h: 1; visibility: hidden; }
+  .anim.arme:not(.e1) [data-on="1"],
+  .anim.arme:not(.e2) [data-on="2"],
+  .anim.arme:not(.e3) [data-on="3"],
+  .anim.arme:not(.e4) [data-on="4"],
+  .anim.arme:not(.e5) [data-on="5"],
+  .anim.arme:not(.e6) [data-on="6"],
+  .anim.arme:not(.e7) [data-on="7"] { --h: 1; visibility: hidden; }
+  .anim.arme:not(.e1) [data-tr="1"],
+  .anim.arme:not(.e2) [data-tr="2"],
+  .anim.arme:not(.e3) [data-tr="3"],
+  .anim.arme:not(.e4) [data-tr="4"],
+  .anim.arme:not(.e5) [data-tr="5"],
+  .anim.arme:not(.e6) [data-tr="6"],
+  .anim.arme:not(.e7) [data-tr="7"] { --t: 1; }
+  .anim.arme.e1 [data-press="1"],
+  .anim.arme.e2 [data-press="2"],
+  .anim.arme.e3 [data-press="3"],
+  .anim.arme.e4 [data-press="4"],
+  .anim.arme.e5 [data-press="5"],
+  .anim.arme.e6 [data-press="6"],
+  .anim.arme.e7 [data-press="7"] { animation: ec-appui .34s ease-out; }
+  .anim.arme:not(.e1) [data-fade="1"],
+  .anim.arme:not(.e2) [data-fade="2"],
+  .anim.arme:not(.e3) [data-fade="3"],
+  .anim.arme:not(.e4) [data-fade="4"],
+  .anim.arme:not(.e5) [data-fade="5"],
+  .anim.arme:not(.e6) [data-fade="6"],
+  .anim.arme:not(.e7) [data-fade="7"] { color: var(--ink); text-decoration: none; }
+}
+
+/* Mode auto (Anime auto) : écran déjà visible au chargement. La séquence joue une fois par animations CSS, chaque élément
+   retardé du temps de son étape (--tN, posé par anime.tsx) ; fill-mode both : état initial avant le départ, état final
+   après. Rien ne joue en mouvement réduit, ni dès que le moteur a armé l'écran (.arme : séquence par étapes). Un élément
+   porte un seul attribut de séquence (les états intermédiaires s'imbriquent : data-on extérieur, data-off intérieur). */
+/* ec-on et ec-off : bascule franche (steps), jamais d'opacité intermédiaire ; ec-devoile : dévoilement du texte. */
+@keyframes ec-on { from { opacity: 0; visibility: hidden; } to { opacity: 1; visibility: visible; } }
+@keyframes ec-off { from { opacity: 1; visibility: visible; } to { opacity: 0; visibility: hidden; } }
+@keyframes ec-devoile { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
+@keyframes ec-barre { from { color: var(--ink); text-decoration-line: none; } to { color: var(--ink-2); text-decoration-line: line-through; } }
+@keyframes ec-trace { from { background-size: 0% 100%; } to { background-size: 100% 100%; } }
+.anim [data-on="1"], .anim [data-off="1"], .anim [data-fade="1"], .anim [data-tr="1"], .anim [data-press="1"] { --d: var(--t1); }
+.anim .cur[data-on="1"] { --on: var(--t1); } .anim .cur[data-off="1"] { --off: var(--t1); }
+.anim [data-on="2"], .anim [data-off="2"], .anim [data-fade="2"], .anim [data-tr="2"], .anim [data-press="2"] { --d: var(--t2); }
+.anim .cur[data-on="2"] { --on: var(--t2); } .anim .cur[data-off="2"] { --off: var(--t2); }
+.anim [data-on="3"], .anim [data-off="3"], .anim [data-fade="3"], .anim [data-tr="3"], .anim [data-press="3"] { --d: var(--t3); }
+.anim .cur[data-on="3"] { --on: var(--t3); } .anim .cur[data-off="3"] { --off: var(--t3); }
+.anim [data-on="4"], .anim [data-off="4"], .anim [data-fade="4"], .anim [data-tr="4"], .anim [data-press="4"] { --d: var(--t4); }
+.anim .cur[data-on="4"] { --on: var(--t4); } .anim .cur[data-off="4"] { --off: var(--t4); }
+.anim [data-on="5"], .anim [data-off="5"], .anim [data-fade="5"], .anim [data-tr="5"], .anim [data-press="5"] { --d: var(--t5); }
+.anim .cur[data-on="5"] { --on: var(--t5); } .anim .cur[data-off="5"] { --off: var(--t5); }
+.anim [data-on="6"], .anim [data-off="6"], .anim [data-fade="6"], .anim [data-tr="6"], .anim [data-press="6"] { --d: var(--t6); }
+.anim .cur[data-on="6"] { --on: var(--t6); } .anim .cur[data-off="6"] { --off: var(--t6); }
+.anim [data-on="7"], .anim [data-off="7"], .anim [data-fade="7"], .anim [data-tr="7"], .anim [data-press="7"] { --d: var(--t7); }
+.anim .cur[data-on="7"] { --on: var(--t7); } .anim .cur[data-off="7"] { --off: var(--t7); }
+@media (prefers-reduced-motion: no-preference) {
+  .anim.auto:not(.arme) [data-on] { animation: ec-on .45s steps(1, jump-start) var(--d, 0ms) both, ec-devoile .45s cubic-bezier(.22, 1, .36, 1) var(--d, 0ms) both; }
+  .anim.auto:not(.arme) [data-off] { animation: ec-off .45s steps(1, jump-end) var(--d, 0ms) both; }
+  .anim.auto:not(.arme) [data-fade] { animation: ec-barre .45s ease-out var(--d, 0ms) both; }
+  .anim.auto:not(.arme) mark[data-tr] { background-repeat: no-repeat; animation: ec-trace .9s cubic-bezier(.65, 0, .35, 1) var(--d, 0ms) both; }
+  .anim.auto:not(.arme) [data-press] { animation: ec-appui .34s ease-out var(--d, 0ms) both; }
+  /* Pointeur : glisse vers sa cible en 0,95 s dès son étape d'apparition (--on), quelle que soit la longueur de la
+     séquence (il arrive donc avant l'appui), et s'efface à son étape de disparition (--off). L'effacement n'a pas de
+     remplissage arrière, sinon il rendrait le pointeur visible avant son départ. */
+  .anim.auto:not(.arme) .cur[data-on] { display: block; animation: ec-cur-in .95s cubic-bezier(.65, 0, .35, 1) var(--on) both, ec-cur-out .3s ease-out var(--off) forwards; }
+}
+@keyframes ec-cur-in {
+  0% { opacity: 0; visibility: visible; transform: translate(-52px, 30px); }
+  15% { opacity: 1; }
+  100% { opacity: 1; visibility: visible; transform: none; }
+}
+@keyframes ec-cur-out { from { opacity: 1; visibility: visible; } to { opacity: 0; visibility: hidden; } }
+
+
+/* Petits écrans (bandeau d'accueil, pages de prestations) : texte d'au moins 14 px à toutes les largeurs. */
+.ec14 .app, .ec14 .app .s, .ec14 .app th, .ec14 .bdg, .ec14 .abtn, .ec14 .fx, .ec14 .app-bar .fx { font-size: 14px; }
+.ec14 .app { line-height: 1.45; }
+.anim .ib { display: inline-block; position: relative; }
+.mh { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; padding: 10px 12px; background: var(--sheet); border-bottom: 1px solid var(--rule-soft); }
+.mh b { display: block; font-weight: 600; }
+.mh .fx { flex: none; color: var(--ink-2); border: 1px solid var(--rule-soft); border-radius: var(--radius); padding: 0 6px; white-space: nowrap; }
+.app .mh .s { margin-top: 2px; }
+.mrow { display: grid; justify-items: start; gap: 4px; padding: 8px 12px; border-bottom: 1px solid var(--canvas); }
+.mrow:last-child { border-bottom: 0; }
+.mrow .ech { color: var(--ink-2); }
+.mrow--h { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 12px; }
+.mrow--fond { background: var(--canvas); }
+.mrow--f { justify-items: end; border-top: 1px solid var(--canvas); }
+.app td.ck { width: 1%; padding-right: 0; }
+.card .mh { background: transparent; }
+/* Bandeau d'accueil : écran blanc sur le bordeaux, colonne droite sur bureau, sous les actions sur mobile. */
+.open .hero-shot { margin: 0; max-width: 34rem; }
+.open .hero-shot figcaption { color: var(--on-petrol-2); max-width: none; }
+.open .hero-shot figcaption a { color: var(--white); }
+@media (min-width: 1024px) { .open .hero-shot { grid-column: 2; grid-row: 2; justify-self: end; width: 100%; } }
+/* Pages de prestations : en tête du texte, avant les listes. */
+.svc-shot { margin: 0 0 40px; }
+@media (min-width: 768px) { .svc-shot .plate { padding: 20px; } }
+.mrow .ln { display: flex; justify-content: space-between; gap: 12px; width: 100%; }
+.ec14 .bdg.lg { white-space: normal; text-align: left; }
+.card-sub + .mrow { border-top: 0; }
+
+.hero-shot .mrow--h { flex-wrap: nowrap; }
+.hero-shot .mrow--h .sw { flex: none; justify-items: end; }
+.hero-shot .mrow { padding-block: 5px; gap: 2px 8px; }
+.hero-shot .mh { padding-block: 8px; }
+.hero-shot [data-fade] { text-decoration-color: var(--rule); }
+.app sup { font-size: 14px; line-height: 0; }
+.anim .mh > div { min-width: 0; hyphens: auto; }
+.anim .mh .s { text-wrap: balance; }
+@media (max-width: 599px) {
+  .anim.plate { padding: 6px; }
+  .anim .app-body, .anim .card { min-width: 0; }
+  .anim .app td.r { width: 1%; white-space: nowrap; }
+  .anim .app .s { white-space: normal; }
+  .anim .app .s-only .bdg { white-space: nowrap; }
+  .anim .app .card-h { flex-wrap: wrap; }
+  /* Une deuxième ligne laisse une colonne entière aux statuts les plus longs. */
+  :is(#impots, #pieces) .app :is(table, tbody) { display: block; }
+  :is(#impots, #pieces) .app thead { display: none; }
+  :is(#impots, #pieces) .app tr { display: grid; padding: 8px 10px; gap: 4px; border-bottom: 1px solid var(--rule-soft); }
+  :is(#impots, #pieces) .app td { width: auto; border: 0; padding: 0; }
+  :is(#impots, #pieces) .app td.r { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+}
+
+/* Bouton d'envoi (Envoi, anime.tsx) : libellés superposés dans la même boîte, centrés ; chargement = anneau qui tourne. */
+.anim .abtn.bc { position: relative; display: inline-grid; justify-items: center; align-items: center; }
+.anim .bc-l { grid-area: 1 / 1; display: inline-flex; align-items: center; gap: 6px; }
+.anim .spin { flex: none; width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 2px; stroke-linecap: round; }
+@keyframes ec-tour { to { transform: rotate(1turn); } }
+/* Échange d'états au même endroit (pastilles, libellés du bouton) : l'ancien s'efface vite, le nouveau n'apparaît
+   qu'ensuite, pour ne jamais lire deux textes l'un sur l'autre. Ces états apparaissent entiers, sans dévoilement : un
+   état intermédiaire, remplacé peu après, n'est jamais coupé à demi (revue Codex rev24). */
+@media (prefers-reduced-motion: no-preference) {
+  /* L'anneau tourne un nombre fini de tours (les tests attendent la fin de toutes les animations) : dès son étape en mode
+     armé, depuis le chargement en mode auto (séquences de moins de 5 s). */
+  .anim.arme.e1 [data-on="1"] .spin, .anim.arme.e2 [data-on="2"] .spin, .anim.arme.e3 [data-on="3"] .spin,
+  .anim.arme.e4 [data-on="4"] .spin, .anim.arme.e5 [data-on="5"] .spin, .anim.arme.e6 [data-on="6"] .spin,
+  .anim.arme.e7 [data-on="7"] .spin { animation: ec-tour .8s linear 3; }
+  .anim.auto:not(.arme) .spin { animation: ec-tour .8s linear 7; }
+  .anim.arme :is(.sw, .bc) > [data-off]:not(.cur), .anim.arme :is(.sw, .bc) > [data-on] > [data-off] { transition: opacity 0s .18s, visibility 0s .18s; }
+  .anim.arme :is(.sw, .bc) > [data-on]:not(.cur) { transition-delay: .2s; clip-path: none; }
+  .anim.auto:not(.arme) :is(.sw, .bc) > [data-off]:not(.cur), .anim.auto:not(.arme) :is(.sw, .bc) > [data-on] > [data-off] { animation-duration: .18s; }
+  .anim.auto:not(.arme) :is(.sw, .bc) > [data-on]:not(.cur) { animation-name: ec-on; animation-delay: calc(var(--d, 0ms) + 200ms); }
+}

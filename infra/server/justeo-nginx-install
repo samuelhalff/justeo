@@ -1,0 +1,41 @@
+#!/bin/bash
+# /usr/local/sbin/justeo-nginx-install : installe la conf nginx de justeo.ch sur le proxy partagé du VPS episto.
+# Copie versionnée : infra/server/justeo-nginx-install. Lancé par un administrateur (ubuntu, sudo), jamais par la clé de déploiement.
+#   sudo /usr/local/sbin/justeo-nginx-install check   < infra/nginx/justeo.ch.conf   # diff seulement
+#   sudo /usr/local/sbin/justeo-nginx-install install < infra/nginx/justeo.ch.conf   # sauvegarde, nginx -t, reload, retour arrière
+# Même schéma que ga-nginx-install (guide-assurance).
+set -euo pipefail
+exec 9>/run/lock/justeo-nginx-install.lock; flock -w 60 9 || { echo "autre installation en cours" >&2; exit 1; }
+MODE="${1:-}"
+CONF=/etc/episto/proxy-extra/justeo.conf
+TMP=$(mktemp); trap 'rm -f "$TMP"' EXIT
+head -c 2000000 > "$TMP"
+case "$MODE" in
+  check)
+    # diff : 0 = identique, 1 = différences (affichées), autre = vraie erreur (fichier illisible…) → échec.
+    if [ -f "$CONF" ]; then
+      rc=0; diff -u "$CONF" "$TMP" || rc=$?
+      case "$rc" in 0) echo "identique à la conf en place" ;; 1) ;; *) echo "diff a échoué ($rc)" >&2; exit 1 ;; esac
+    else echo "aucune conf en place ($CONF)"; fi ;;
+  install)
+    [ -s "$TMP" ] || { echo "conf vide : refusée" >&2; exit 1; }
+    STAMP=$(date -u +%Y%m%dT%H%M%S)
+    HAD=0
+    if [ -f "$CONF" ]; then cp -p "$CONF" "$CONF.bak-$STAMP"; HAD=1; fi
+    # Remplacement atomique (le nom provisoire ne finit pas par .conf : jamais inclus par nginx).
+    install -m 644 -o root -g root "$TMP" "$CONF.new"
+    mv -f "$CONF.new" "$CONF"
+    if ! docker exec episto-proxy-1 nginx -t; then
+      if [ "$HAD" = 1 ]; then cp -p "$CONF.bak-$STAMP" "$CONF"; else rm -f "$CONF"; fi
+      echo "nginx -t a échoué : configuration précédente remise" >&2
+      docker exec episto-proxy-1 nginx -t || true
+      exit 1
+    fi
+    if ! docker exec episto-proxy-1 nginx -s reload; then
+      if [ "$HAD" = 1 ]; then cp -p "$CONF.bak-$STAMP" "$CONF"; else rm -f "$CONF"; fi
+      echo "reload refusé : configuration précédente remise (sans rechargement)" >&2
+      exit 1
+    fi
+    if [ "$HAD" = 1 ]; then echo "nginx rechargé (sauvegarde $CONF.bak-$STAMP)"; else echo "nginx rechargé (première installation)"; fi ;;
+  *) echo "mode inconnu (check|install)" >&2; exit 2 ;;
+esac
