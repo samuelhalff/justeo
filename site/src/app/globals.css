@@ -669,8 +669,8 @@ html[lang="de"] :is(h1, h2, .d-hero, .d-1, .d-2) { hyphens: auto; }
 .contact-side .prose + .prose { margin-top: 8px; }
 .field label.check { display: grid; grid-template-columns: 24px 1fr; gap: 12px; align-items: start; font-weight: 400; }
 .field select { appearance: none; -webkit-appearance: none; padding-right: 40px;
-  background-image: linear-gradient(45deg, transparent 50%, var(--ink) 50%), linear-gradient(135deg, var(--ink) 50%, transparent 50%);
-  background-position: calc(100% - 21px) 55%, calc(100% - 15px) 55%; background-size: 6px 6px, 6px 6px; background-repeat: no-repeat; }
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%231e1a1c' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m4 6 4 4 4-4'/%3E%3C/svg%3E");
+  background-position: right 14px center; background-size: 16px; background-repeat: no-repeat; }
 
 /* Guides : sources après l'article dans le flux ; sur bureau, en marge en haut à droite. Tableaux lisibles sur mobile. */
 @media (min-width: 1024px) { .read > .side { grid-row: 1 / span 3; } }
@@ -1223,3 +1223,46 @@ h1, h2, h3, .d-hero, .d-1, .d-2 { text-wrap: balance; }
 .offre-guide-p b { font: 450 28px/1.1 var(--f-display); }
 .offre-guide .offre-guide-p + .unit { margin-top: 8px; line-height: 1.5; }
 @media (min-width: 768px) { .offre-guide { grid-template-columns: 1fr auto; gap: 24px; } }
+
+/* Listes déroulantes : la liste ouverte reprend le style du site. Un navigateur sans base-select garde la liste du système. */
+@supports (appearance: base-select) {
+  select:not([multiple], [aria-hidden]),
+  select:not([multiple], [aria-hidden])::picker(select) { appearance: base-select; }
+  select:not([multiple], [aria-hidden]) { align-items: center; cursor: pointer; }
+  select:not([multiple], [aria-hidden])::picker-icon { display: none; }
+  select::picker(select) {
+    box-sizing: border-box;
+    max-height: min(24rem, 60vh);
+    margin-block: 6px;
+    padding: 6px;
+    border: 1px solid var(--rule);
+    border-radius: var(--radius);
+    background: var(--sheet);
+    color: var(--ink);
+    box-shadow: 0 12px 32px -12px rgb(0 0 0 / 0.28);
+  }
+  select:not([multiple]) option {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-height: 44px;
+    padding: 8px 12px;
+    border-radius: var(--radius);
+    color: var(--ink);
+    font-weight: 400;
+    white-space: normal;
+    cursor: pointer;
+  }
+  select:not([multiple]) option:is(:hover, :focus-visible) { background: var(--mark); outline: none; }
+  select:not([multiple]) option:focus-visible { box-shadow: inset 0 0 0 2px var(--petrol); }
+  select:not([multiple]) option:checked { font-weight: 600; }
+  select:not([multiple]) option::checkmark { order: 1; margin-left: auto; color: var(--petrol); }
+  select:not([multiple]) option:is([value=""], :disabled) { color: var(--ink-2); }
+  select:not([multiple]) option[value=""]::checkmark { visibility: hidden; }
+  select:not([multiple]) option[value=""]:disabled { display: none; }
+  @media (prefers-reduced-motion: no-preference) {
+    select::picker(select) { opacity: 0; transition: opacity 120ms ease-out, display 120ms allow-discrete, overlay 120ms allow-discrete; }
+    select:open::picker(select) { opacity: 1; }
+    @starting-style { select:open::picker(select) { opacity: 0; } }
+  }
+}
