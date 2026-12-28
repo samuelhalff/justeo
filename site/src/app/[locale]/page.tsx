@@ -37,7 +37,7 @@ export default async function Home({ params }: Props) {
   const compta = prixService("service-comptabilite");
   return (
     <Shell locale={locale} route="accueil"><main id="contenu">
-      <section className="open">
+      <section className="open home-open">
         <div className="wrap">
           <h1 className="d-hero">{typo(locale, item.h1)}</h1>
           <div>
@@ -100,3 +100,4 @@ export default async function Home({ params }: Props) {
     </main></Shell>
   );
 }
+
