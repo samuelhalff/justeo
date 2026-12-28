@@ -145,7 +145,7 @@ const ligne = (service: Poste, tarifId: string, periodicite: Periode, n = 1, pla
   return { service, tarifId, periodicite, min: m, max: plancher ? null : m };
 };
 const societe = (e: Entite) => e === "sarl" || e === "sa";
-/* Seuil du forfait comptable comparé au seul total annuel : 300 compris, 301 sur devis. */
+/* Seuil du forfait comptable comparé au seul total annuel : 200 compris, 201 avec supplément. */
 export const auDelaEcritures = (piecesAn: number) => Number.isFinite(piecesAn) && piecesAn > ECRITURES_REFERENCE_AN;
 const RECURRENTS: readonly Service[] = ["comptabilite", "salaires", "tva", "fiscalite"];
 
@@ -155,7 +155,7 @@ function chiffrer(service: Service, input: HonorairesInput, demandes: readonly S
       if (input.entite === "particulier") return null;
       /* Compte en monnaie étrangère : exclu du forfait, sans supplément publié, donc sur devis. */
       if (input.devise) return null;
-      /* Au-delà de 300 écritures, d'un compte ou avec une carte : forfait de base et suppléments publiés
+      /* Au-delà de 200 écritures, d'un compte ou avec une carte : forfait de base et suppléments publiés
          (tarifs.json, depassement : CHF 500 par tranche de 1'000 écritures en plus, même entamée, CHF 300 par an par
          compte ou carte en plus), à titre indicatif ; l'offre écrite fixe le prix mensuel selon le volume. */
       const l = [ligne(service, "comptabilite.suivi_simple", "mensuelle", 1, true)];

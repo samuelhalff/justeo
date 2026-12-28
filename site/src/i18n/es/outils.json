@@ -114,7 +114,7 @@
     "ouvertureComprise": "Apertura de expediente incluida ({montant}, una sola vez).",
     "anneesSuivantes": "Años siguientes, con los mismos servicios: {montant} al año",
     "ouvertureUneFois": "Apertura de expediente (una vez)",
-    "piecesAide": "La tarifa fija cubre {an} asientos al año, es decir, {mois} al mes: facturas, líneas del extracto bancario y diario mensual de nóminas, sin los asientos de cierre.",
+    "piecesAide": "La tarifa fija cubre {an} asientos al año: facturas, líneas del extracto bancario y diario mensual de nóminas, sin los asientos de cierre.",
     "noteDomiciliation": "Domiciliación: se factura por año civil iniciado, sin prorrateo; si empieza a mitad de año, se factura de nuevo en enero.",
     "domiciliationActivite": "Domiciliación solo para actividades sin riesgo elevado: sin intermediación financiera, criptoactivos ni estructuras opacas.",
     "voirDetailMini": "Ver el resultado: {libelle} {montant}",

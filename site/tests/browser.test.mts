@@ -875,7 +875,7 @@ test('choix des calculateurs et total mobile avant et après saisie', async () =
     await p.check('input[name$="-freq"][value="semestrielle"]');
     assert.match(await p.innerText('.outil-mini'), /CHF/);
     assert.ok(!(await p.innerText('.outil-mini')).includes(t("outils:honoraires.partielTitre")));
-    /* Saisie annuelle (constat 4) : 300 compris, 301 avec le supplément publié indicatif, retour à 300. */
+    /* Saisie annuelle (constat 4) : 200 compris, 201 avec le supplément publié indicatif, retour à 200. */
     const seuil = ECRITURES_REFERENCE_AN;
     for (const n of [seuil, seuil + 1, seuil]) {
       await p.fill('.outil-form input[id$="-pieces"]', String(n));

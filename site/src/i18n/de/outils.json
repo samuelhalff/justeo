@@ -114,7 +114,7 @@
     "ouvertureComprise": "Inklusive Dossiereröffnung ({montant}, einmalig).",
     "anneesSuivantes": "Folgejahre, gleiche Leistungen: {montant} pro Jahr",
     "ouvertureUneFois": "Dossiereröffnung (einmalig)",
-    "piecesAide": "Die Pauschale deckt {an} Buchungen pro Jahr, also {mois} pro Monat: Rechnungen, Kontoauszugszeilen und das monatliche Lohnjournal, ohne Abschlussbuchungen.",
+    "piecesAide": "Die Pauschale deckt {an} Buchungen pro Jahr: Rechnungen, Kontoauszugszeilen und das monatliche Lohnjournal, ohne Abschlussbuchungen.",
     "noteDomiciliation": "Domizil: pro angefangenes Kalenderjahr verrechnet, ohne Pro-rata; beginnt es im Lauf des Jahres, wird es im Januar erneut verrechnet.",
     "domiciliationActivite": "Domizil nur für Tätigkeiten ohne erhöhtes Risiko: keine Finanzintermediation, keine Krypto-Assets und keine intransparenten Strukturen.",
     "voirDetailMini": "Zum Ergebnis: {libelle} {montant}",

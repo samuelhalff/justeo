@@ -114,7 +114,7 @@
     "ouvertureComprise": "File opening included ({montant}, once).",
     "anneesSuivantes": "Following years, same services: {montant} per year",
     "ouvertureUneFois": "File opening (once)",
-    "piecesAide": "The fixed fee covers {an} entries per year, i.e. {mois} per month: invoices, bank statement lines and the monthly payroll journal, excluding closing entries.",
+    "piecesAide": "The fixed fee covers {an} entries per year: invoices, bank statement lines and the monthly payroll journal, excluding closing entries.",
     "noteDomiciliation": "Registered address: billed per calendar year started, without pro rata; if it starts during the year, it is billed again in January.",
     "domiciliationActivite": "Registered address only for activities that are not high-risk: no financial intermediation, crypto-assets or opaque structures.",
     "voirDetailMini": "See the result: {libelle} {montant}",

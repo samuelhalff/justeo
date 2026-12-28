@@ -114,7 +114,7 @@
     "ouvertureComprise": "Ouverture de dossier comprise ({montant}, une fois).",
     "anneesSuivantes": "Années suivantes, à prestations identiques : {montant} par an",
     "ouvertureUneFois": "Ouverture de dossier (une fois)",
-    "piecesAide": "Le forfait couvre {an} écritures par an, soit {mois} par mois : factures, lignes de relevé bancaire et journal mensuel des salaires, hors écritures de bouclement.",
+    "piecesAide": "Le forfait couvre {an} écritures par an : factures, lignes de relevé bancaire et journal mensuel des salaires, hors écritures de bouclement.",
     "noteDomiciliation": "Domiciliation : facturée par année civile entamée, sans prorata ; commencée en cours d'année, elle est facturée à nouveau en janvier.",
     "domiciliationActivite": "Domiciliation réservée aux activités sans risque élevé : pas d’intermédiation financière, de crypto-actifs ni de structure opaque.",
     "voirDetailMini": "Voir le résultat : {libelle} {montant}",

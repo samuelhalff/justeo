@@ -212,7 +212,7 @@ export function EstimationHonoraires({ locale, m, contact, tarifs, restrictions 
         </fieldset>
         {compta && <fieldset className="outil-precisions">
           <legend>{nomPoste("comptabilite")}</legend>
-          {champ("pieces", h.pieces, pieces, setPieces, remplir(h.piecesAide, { an: String(ECRITURES_REFERENCE_AN), mois: String(ECRITURES_REFERENCE_AN / 12) }))}
+          {champ("pieces", h.pieces, pieces, setPieces, remplir(h.piecesAide, { an: String(ECRITURES_REFERENCE_AN) }))}
           {entite !== "particulier" && champ("comptes", h.comptes, comptes, setComptes, `${remplir(h.comptesAide, { prix: chf(PRIX_COMPTE_N) })} ${suppCompte}`)}
           {entite !== "particulier" && champ("cartes", h.cartes, cartes, setCartes, `${remplir(h.cartesAide, { prix: chf(PRIX_COMPTE_N) })} ${suppCompte}`)}
           {entite !== "particulier" && <label className="outil-champ outil-case"><input type="checkbox" checked={devise} onChange={(e) => maj(setDevise)(e.target.checked)} /> <span>{h.devise}</span></label>}
