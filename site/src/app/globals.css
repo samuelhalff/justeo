@@ -1266,3 +1266,19 @@ h1, h2, h3, .d-hero, .d-1, .d-2 { text-wrap: balance; }
     @starting-style { select:open::picker(select) { opacity: 0; } }
   }
 }
+
+
+/* Identité Justeo : pictogramme bordeaux, lettrage inchangé. Le pied et les cartes OG restent en blanc. */
+.head .wm .brand-symbol { color: var(--petrol); }
+@media (max-width: 480px) { .head .brand .wm svg { height: 24px; } }
+/* Le symbole est le seul nouveau motif de l'accueil : aucun texte, interaction ou mouvement ajouté. */
+.home-open { position: relative; overflow: clip; isolation: isolate; }
+.home-open::before {
+  content: ""; position: absolute; z-index: -1; pointer-events: none;
+  width: clamp(240px, 42vw, 560px); aspect-ratio: 1;
+  top: -12%; right: max(-140px, calc((100% - 1440px) / 2 - 110px));
+  background: #fff; opacity: .055;
+  mask: url("/brand/justeo-symbol.svg") center / contain no-repeat;
+}
+@media (max-width: 767px) { .home-open::before { top: -36px; right: -78px; width: 280px; } }
+@media (max-width: 365px) { .head .tagline { display: none; } }
