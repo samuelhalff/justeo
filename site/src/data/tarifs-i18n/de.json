@@ -5,12 +5,12 @@
    "texte": "Jahresrechnung innert 6 Wochen nach Eingang aller Belege des Geschäftsjahres."
   },
   "depassement": {
-   "fr": "Au-delà de 300 écritures par an ou d'un compte bancaire, l'offre écrite fixe le prix mensuel selon le volume. Si l'exercice dépasse ensuite le volume convenu, chaque tranche de 1’000 écritures en plus coûte CHF 500, même entamée, et chaque compte bancaire ou carte en plus CHF 300 par an. Ces suppléments s’entendent hors TVA. Nous vous prévenons avant d'appliquer ces suppléments aux exercices suivants. Les corrections au-delà des écritures de bouclement sont facturées au tarif horaire.",
-   "texte": "Über 300 Buchungen pro Jahr oder ein Bankkonto hinaus legt die schriftliche Offerte den Monatspreis nach Volumen fest. Übersteigt ein Geschäftsjahr danach das vereinbarte Volumen, kostet jede weitere angefangene Tranche von 1’000 Buchungen CHF 500 und jedes weitere Bankkonto oder jede weitere Karte CHF 300 pro Jahr. Wir informieren Sie, bevor wir diese Zuschläge auf die folgenden Geschäftsjahre anwenden. Korrekturen über die Abschlussbuchungen hinaus werden zum Stundensatz verrechnet. Die Zuschläge verstehen sich exkl. MWST."
+   "fr": "Au-delà de 200 écritures par an ou d'un compte bancaire, l'offre écrite fixe le prix mensuel selon le volume. Si l'exercice dépasse ensuite le volume convenu, chaque tranche de 1’000 écritures en plus coûte CHF 500, même entamée, et chaque compte bancaire ou carte en plus CHF 300 par an. Ces suppléments s’entendent hors TVA. Nous vous prévenons avant d'appliquer ces suppléments aux exercices suivants. Les corrections au-delà des écritures de bouclement sont facturées au tarif horaire.",
+   "texte": "Über 200 Buchungen pro Jahr oder ein Bankkonto hinaus legt die schriftliche Offerte den Monatspreis nach Volumen fest. Übersteigt ein Geschäftsjahr danach das vereinbarte Volumen, kostet jede weitere angefangene Tranche von 1’000 Buchungen CHF 500 und jedes weitere Bankkonto oder jede weitere Karte CHF 300 pro Jahr. Wir informieren Sie, bevor wir diese Zuschläge auf die folgenden Geschäftsjahre anwenden. Korrekturen über die Abschlussbuchungen hinaus werden zum Stundensatz verrechnet. Die Zuschläge verstehen sich exkl. MWST."
   },
   "volume": {
-   "fr": "Jusqu'à 300 écritures par an et un compte bancaire",
-   "texte": "Bis zu 300 Buchungen pro Jahr und ein Bankkonto"
+   "fr": "Jusqu'à 200 écritures par an et un compte bancaire",
+   "texte": "Bis zu 200 Buchungen pro Jahr und ein Bankkonto"
   }
  },
  "tva.decomptes": {

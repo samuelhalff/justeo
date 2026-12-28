@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-21",
+  "version": "2026-12-28",
   "devise": "CHF",
   "statut": "publie",
   "regle": "Seuls ces montants peuvent apparaître sur le site. Toute prestation absente de « tarifs » est sur devis.",
@@ -24,7 +24,7 @@
   "tarifs": [
     {
       "id": "comptabilite.suivi_simple",
-      "ecritures_an": 300,
+      "ecritures_an": 200,
       "service": "comptabilite",
       "libelle": "Tenue de la comptabilité et comptes annuels, dossier simple",
       "type": "prix_plancher",
@@ -35,7 +35,7 @@
       "clientele": "entreprises",
       "inclus": [
         "1 société ou 1 raison individuelle, comptabilité tenue en CHF",
-        "Jusqu'à 300 écritures par exercice, toutes natures confondues ; une écriture est une pièce comptabilisée : une facture fournisseur, une facture client, une ligne de relevé bancaire ou le journal mensuel des salaires. Les écritures de bouclement ne sont pas comptées",
+        "Jusqu'à 200 écritures par exercice, toutes natures confondues ; une écriture est une pièce comptabilisée : une facture fournisseur, une facture client, une ligne de relevé bancaire ou le journal mensuel des salaires. Les écritures de bouclement ne sont pas comptées",
         "1 compte bancaire",
         "Saisie, rapprochement bancaire et contrôle des comptes de tiers",
         "1 jeu de comptes annuels par exercice (bilan, compte de résultat et, lorsqu'elle est exigée, annexe), écritures de bouclement comprises",
@@ -62,10 +62,10 @@
         "Dernières pièces de l'exercice remises au plus tard 3 mois après la clôture"
       ],
       "delai": "Comptes annuels sous 6 semaines après réception de toutes les pièces de l’exercice.",
-      "depassement": "Au-delà de 300 écritures par an ou d'un compte bancaire, l'offre écrite fixe le prix mensuel selon le volume. Si l'exercice dépasse ensuite le volume convenu, chaque tranche de 1’000 écritures en plus coûte CHF 500, même entamée, et chaque compte bancaire ou carte en plus CHF 300 par an. Ces suppléments s’entendent hors TVA. Nous vous prévenons avant d'appliquer ces suppléments aux exercices suivants. Les corrections au-delà des écritures de bouclement sont facturées au tarif horaire.",
+      "depassement": "Au-delà de 200 écritures par an ou d'un compte bancaire, l'offre écrite fixe le prix mensuel selon le volume. Si l'exercice dépasse ensuite le volume convenu, chaque tranche de 1’000 écritures en plus coûte CHF 500, même entamée, et chaque compte bancaire ou carte en plus CHF 300 par an. Ces suppléments s’entendent hors TVA. Nous vous prévenons avant d'appliquer ces suppléments aux exercices suivants. Les corrections au-delà des écritures de bouclement sont facturées au tarif horaire.",
       "appel": true,
       "publiable": true,
-      "volume": "Jusqu'à 300 écritures par an et un compte bancaire"
+      "volume": "Jusqu'à 200 écritures par an et un compte bancaire"
     },
     {
       "id": "tva.decomptes",

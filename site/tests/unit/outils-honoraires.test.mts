@@ -15,10 +15,11 @@ import data from "../../src/data/tarifs.json" with { type: "json" };
 import { EXEMPLE_ACCUEIL, prixService } from "../../src/lib/prix.ts";
 import { PRIX_COMPTE_N, PRIX_TRANCHE_N, TRANCHE_ECRITURES_N } from "../../src/lib/tarifs-limites.ts";
 
-const base: HonorairesInput = { entite: "sarl", pieces: 240, salaries: 3, tva: "effective", frequenceTva: "trimestrielle", services: ["comptabilite", "salaires", "creation", "tva", "fiscalite"] };
+const base: HonorairesInput = { entite: "sarl", pieces: 192, salaries: 3, tva: "effective", frequenceTva: "trimestrielle", services: ["comptabilite", "salaires", "creation", "tva", "fiscalite"] };
 const cle = (r: ReturnType<typeof estimerHonoraires>) => r.lignes.map((l) => [l.service, l.min, l.max]);
 
 test("grille HT confirmée : montants exacts", () => {
+  assert.equal(ECRITURES_REFERENCE_AN, 200, "forfait à CHF 149 : limite annuelle de 200 écritures");
   const attendu: Record<string, number> = {
     "comptabilite.suivi_simple": 149, "tva.decomptes": 1000, "fiscalite.declaration_societe": 1000,
     "salaires.par_collaborateur": 40, "salaires.impot_source": 20, "salaires.entree": 350, "salaires.sortie": 150,
@@ -105,8 +106,8 @@ test("raison individuelle : comptabilité dès 149 ; déclaration, création et 
   assert.deepEqual(r.mensuel, { min: 189, max: null });
 });
 
-test("volume au-delà de 300 écritures par an signalé, comparé au seul total annuel (constat 4)", () => {
-  /* Saisie annuelle : 300 compris, 301 avec le supplément publié indicatif, retour à 300 ; aucune conversion mensuelle.
+test("volume au-delà de 200 écritures par an signalé, comparé au seul total annuel (constat 4)", () => {
+  /* Saisie annuelle : 200 compris, 201 avec le supplément publié indicatif, retour à 200 ; aucune conversion mensuelle.
      Fable v2 (25.12) : la comptabilité reste chiffrée au-delà, le supplément s'ajoute. */
   for (const [n, au] of [[ECRITURES_REFERENCE_AN, false], [ECRITURES_REFERENCE_AN + 1, true], [ECRITURES_REFERENCE_AN, false], [25, false], [26, false]] as const) {
     const r = estimerHonoraires({ ...base, pieces: n });
@@ -227,16 +228,16 @@ test("volume au-delà du forfait : prix de base et supplément publié par tranc
   assert.ok(r.auDelaVolume && r.indicatif);
   assert.deepEqual(r.surDevis, []);
   assert.deepEqual(r.mensuel, { min: 149, max: null });
-  /* 2'400 - 300 = 2'100 écritures en plus : 3 tranches de 1'000 entamées × CHF 500. */
+  /* 2'400 - 200 = 2'200 écritures en plus : 3 tranches de 1'000 entamées × CHF 500. */
   assert.deepEqual(r.lignes.filter((l) => l.service === "supplementEcritures").map((l) => [l.periodicite, l.min, l.max]), [["annuelle", 1500, 1500]]);
 });
 
 test("conditions publiées : comptes en plus au supplément indicatif, monnaie étrangère et création hors cadre sur devis ; valeurs par défaut signalées", () => {
   /* Fable v2 (25.12) : 2 comptes en plus × CHF 300 par an ; compte en monnaie étrangère sans supplément publié, sur devis. */
-  const rc = estimerHonoraires({ ...base, services: ["comptabilite"], pieces: 240, comptes: 3 });
+  const rc = estimerHonoraires({ ...base, services: ["comptabilite"], pieces: 192, comptes: 3 });
   assert.deepEqual([rc.indicatif, rc.compteDevise, rc.surDevis], [true, false, []]);
   assert.deepEqual(rc.lignes.filter((l) => l.service === "supplementComptes").map((l) => l.min), [600]);
-  const rdv = estimerHonoraires({ ...base, services: ["comptabilite"], pieces: 240, devise: true });
+  const rdv = estimerHonoraires({ ...base, services: ["comptabilite"], pieces: 192, devise: true });
   assert.deepEqual([rdv.compteDevise, rdv.surDevis], [true, ["comptabilite"]]);
   const rh = estimerHonoraires({ ...base, services: ["creation"], creationHorsCadre: true });
   assert.deepEqual(rh.surDevis, ["creation"]);
@@ -448,7 +449,7 @@ test("présélection : déclaration fiscale d'entreprise retirée pour un indép
 });
 
 /* Règle 10 ter (24.12), C3, C5 : « valeur par défaut » = fonction pure de la valeur actuelle. */
-const DEF: ValeursDefaut = { entite: "sarl", pieces: 240, salaries: 1, salariesSource: 0, comptes: 1, cartes: 0, tva: "aPreciser", frequenceTva: "inconnue" };
+const DEF: ValeursDefaut = { entite: "sarl", pieces: 192, salaries: 1, salariesSource: 0, comptes: 1, cartes: 0, tva: "aPreciser", frequenceTva: "inconnue" };
 test("valeur par défaut : fonction de la seule valeur actuelle, réapparaît au retour à la valeur par défaut", () => {
   const creation: HonorairesInput = { ...base, entite: "sarl", services: ["creation"] };
   /* Création seule : forme juridique et cadre encore par défaut, donc « Exemple de calcul » (C5). */
@@ -456,10 +457,10 @@ test("valeur par défaut : fonction de la seule valeur actuelle, réapparaît au
   assert.deepEqual(champsParDefaut({ ...creation, entite: "sa" }, DEF), ["cadre"]);
   assert.deepEqual(champsParDefaut({ ...creation, entite: "sa", creationHorsCadre: true }, DEF), []);
   assert.deepEqual(champsParDefaut({ ...creation, entite: "sarl" }, DEF), ["entite", "cadre"], "retour à la valeur par défaut");
-  const compta: HonorairesInput = { ...base, services: ["comptabilite", "salaires"], pieces: 240, salaries: 1, salariesSource: 0 };
+  const compta: HonorairesInput = { ...base, services: ["comptabilite", "salaires"], pieces: 192, salaries: 1, salariesSource: 0 };
   assert.deepEqual(champsParDefaut(compta, DEF), ["entite", "pieces", "comptes", "cartes", "salaries", "source"]);
   assert.deepEqual(champsParDefaut({ ...compta, pieces: 120, salaries: 2, comptes: 1 }, DEF), ["entite", "comptes", "cartes", "source"]);
-  assert.deepEqual(champsParDefaut({ ...compta, pieces: 240 }, DEF).includes("pieces"), true);
+  assert.deepEqual(champsParDefaut({ ...compta, pieces: 192 }, DEF).includes("pieces"), true);
   /* « Je ne sais pas » n'est pas une hypothèse : jamais marqué ; méthode reprise de l'exemple : marquée. */
   const tva: HonorairesInput = { ...base, services: ["comptabilite", "tva"], tva: "aPreciser", frequenceTva: undefined };
   assert.ok(!champsParDefaut(tva, DEF).includes("tva"));
@@ -484,7 +485,7 @@ test("aucune formulation de réponse du visiteur dans les textes des outils, cin
   }
 });
 
-/* Fable v2 (25.12) : au-delà de 300 écritures, d'un compte ou avec une carte, les suppléments publiés de la grille
+/* Fable v2 (25.12) : au-delà de 200 écritures, d'un compte ou avec une carte, les suppléments publiés de la grille
    (comptabilite.suivi_simple.depassement) sont comptés dans le total, montants lus dans tarifs.json. Fable score7 : dits
    comme sur la grille, fermes ; seul le total est « estimation indicative ». */
 test("suppléments publiés : lus dans la grille, par tranche entamée et par compte ou carte, ouverture une fois", () => {
@@ -493,16 +494,16 @@ test("suppléments publiés : lus dans la grille, par tranche entamée et par co
   assert.ok(dep.includes(`chaque compte bancaire ou carte en plus CHF ${PRIX_COMPTE_N} par an`), dep);
   assert.deepEqual([TRANCHE_ECRITURES_N, PRIX_TRANCHE_N, PRIX_COMPTE_N], [1000, 500, 300]);
   const sup = (x: Partial<HonorairesInput>, s: "supplementEcritures" | "supplementComptes") =>
-    estimerHonoraires({ ...base, services: ["comptabilite"], pieces: 240, ...x }).lignes.filter((l) => l.service === s).reduce((a, l) => a + l.min, 0);
-  for (const [n, t] of [[300, 0], [301, 1], [1300, 1], [1301, 2], [2300, 2], [10_300, 10]] as const) assert.equal(sup({ pieces: n }, "supplementEcritures"), t * 500, String(n));
+    estimerHonoraires({ ...base, services: ["comptabilite"], pieces: 192, ...x }).lignes.filter((l) => l.service === s).reduce((a, l) => a + l.min, 0);
+  for (const [n, t] of [[199, 0], [200, 0], [201, 1], [1200, 1], [1201, 2], [2200, 2], [10_200, 10]] as const) assert.equal(sup({ pieces: n }, "supplementEcritures"), t * 500, String(n));
   for (const [comptes, cartes, k] of [[1, 0, 0], [1, 1, 1], [2, 0, 1], [3, 2, 4]] as const) assert.equal(sup({ comptes, cartes }, "supplementComptes"), k * 300, `${comptes}/${cartes}`);
-  const r = estimerHonoraires({ ...base, services: ["comptabilite"], pieces: 1301, comptes: 2, cartes: 1 });
+  const r = estimerHonoraires({ ...base, services: ["comptabilite"], pieces: 1201, comptes: 2, cartes: 1 });
   assert.equal(r.lignes.filter((l) => l.service === "ouverture").length, 1);
   assert.deepEqual(r.annuel, { min: 1000 + 600, max: 1600 });
   assert.deepEqual(r.mensuel, { min: 149, max: null });
   for (const l of LOCALES) {
     const h = (loadNamespace(l, "outils") as OutilsMessages).honoraires;
-    const t = resumeHonoraires({ ...base, services: ["comptabilite"], pieces: 1301, comptes: 2, cartes: 1 }, r, h, (n) => formatChf(l, n));
+    const t = resumeHonoraires({ ...base, services: ["comptabilite"], pieces: 1201, comptes: 2, cartes: 1 }, r, h, (n) => formatChf(l, n));
     assert.ok(t.includes(h.resumeIndicatif), `${l} : ${t}`);
     for (const k of ["prixTranche", "tranche", "prixCompte", "ecritures"]) assert.ok(h.noteVolume.includes(`{${k}}`), `${l} : noteVolume sans {${k}}`);
     assert.doesNotMatch(h.noteVolume + h.comptesAide + h.cartesAide, /\d{3}/, `${l} : montant écrit en dur dans le texte`);
@@ -534,7 +535,7 @@ test("supplément par compte ou carte : dit compté dans le total seulement s'il
   assert.ok(c.lignes.some((l) => l.service === "supplementComptes" && l.min === PRIX_COMPTE_N));
   assert.equal(supplementsDansTotal(c), true);
   /* Toute combinaison : le supplément par compte n'existe que si le total compte la comptabilité. */
-  for (const devise of [false, true]) for (const comptes of [1, 2, 3]) for (const cartes of [0, 1, 2]) for (const pieces of [240, 301, 2000]) {
+  for (const devise of [false, true]) for (const comptes of [1, 2, 3]) for (const cartes of [0, 1, 2]) for (const pieces of [192, 201, 2000]) {
     const r = estimerHonoraires({ ...base, services: ["comptabilite", "salaires", "tva"], salaries: 1, comptes, cartes, pieces, devise });
     if (r.lignes.some((l) => l.service === "supplementComptes" || l.service === "supplementEcritures")) assert.ok(supplementsDansTotal(r), `${devise}/${comptes}/${cartes}/${pieces}`);
     assert.equal(supplementsDansTotal(r), !devise, `${devise}/${comptes}/${cartes}/${pieces}`);

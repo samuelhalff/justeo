@@ -5,12 +5,12 @@
    "texte": "Annual accounts within 6 weeks of receiving all year-end records."
   },
   "depassement": {
-   "fr": "Au-delà de 300 écritures par an ou d'un compte bancaire, l'offre écrite fixe le prix mensuel selon le volume. Si l'exercice dépasse ensuite le volume convenu, chaque tranche de 1’000 écritures en plus coûte CHF 500, même entamée, et chaque compte bancaire ou carte en plus CHF 300 par an. Ces suppléments s’entendent hors TVA. Nous vous prévenons avant d'appliquer ces suppléments aux exercices suivants. Les corrections au-delà des écritures de bouclement sont facturées au tarif horaire.",
-   "texte": "Above 300 entries a year or one bank account, the written quote sets the monthly price according to volume. If a financial year then exceeds the agreed volume, each additional block of 1,000 entries costs CHF 500, even if only started, and each additional bank account or card CHF 300 per year. We tell you before applying these surcharges to the following financial years. Corrections beyond the year-end entries are charged at the hourly rate. These surcharges exclude VAT."
+   "fr": "Au-delà de 200 écritures par an ou d'un compte bancaire, l'offre écrite fixe le prix mensuel selon le volume. Si l'exercice dépasse ensuite le volume convenu, chaque tranche de 1’000 écritures en plus coûte CHF 500, même entamée, et chaque compte bancaire ou carte en plus CHF 300 par an. Ces suppléments s’entendent hors TVA. Nous vous prévenons avant d'appliquer ces suppléments aux exercices suivants. Les corrections au-delà des écritures de bouclement sont facturées au tarif horaire.",
+   "texte": "Above 200 entries a year or one bank account, the written quote sets the monthly price according to volume. If a financial year then exceeds the agreed volume, each additional block of 1,000 entries costs CHF 500, even if only started, and each additional bank account or card CHF 300 per year. We tell you before applying these surcharges to the following financial years. Corrections beyond the year-end entries are charged at the hourly rate. These surcharges exclude VAT."
   },
   "volume": {
-   "fr": "Jusqu'à 300 écritures par an et un compte bancaire",
-   "texte": "Up to 300 entries a year and one bank account"
+   "fr": "Jusqu'à 200 écritures par an et un compte bancaire",
+   "texte": "Up to 200 entries a year and one bank account"
   }
  },
  "tva.decomptes": {

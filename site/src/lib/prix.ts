@@ -1,7 +1,7 @@
 /* Prix affichés par le site (sommaire, bloc prix, décompte d'accueil), dérivés des SEULS tarifs publiés
    (src/lib/tarifs.ts ← src/data/tarifs.json). Aucun montant n'est tapé ailleurs. Formatage sans Intl (pas d'écart
    serveur/navigateur) : séparateur des milliers « ’ » (convention suisse). */
-import { TARIFS, type Tarif } from "./tarifs.ts";
+import { ECRITURES_REFERENCE_AN, TARIFS, type Tarif } from "./tarifs.ts";
 import { estimerHonoraires, type HonorairesInput } from "./outils/honoraires.ts";
 
 export const chf = (n: number) => String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, "’");
@@ -48,5 +48,5 @@ export const prixService = (routeId: string): PrixAffiche => {
 
 /* Panier du budget annuel sur Tarifs, repris par le lien vers l’estimateur. */
 /* TVA : taux de la dette fiscale nette, décomptes semestriels (fréquence de cette méthode, comprise dans le forfait). */
-export const EXEMPLE_ACCUEIL: HonorairesInput = { entite: "sarl", pieces: 240, salaries: 1, tva: "tdfn", frequenceTva: "semestrielle", services: ["comptabilite", "salaires", "tva", "fiscalite"] };
+export const EXEMPLE_ACCUEIL: HonorairesInput = { entite: "sarl", pieces: Math.floor(ECRITURES_REFERENCE_AN / 12) * 12, salaries: 1, tva: "tdfn", frequenceTva: "semestrielle", services: ["comptabilite", "salaires", "tva", "fiscalite"] };
 export const exempleAccueil = () => estimerHonoraires(EXEMPLE_ACCUEIL);

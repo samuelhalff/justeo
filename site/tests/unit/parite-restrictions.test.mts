@@ -97,7 +97,7 @@ test("suppléments : texte de dépassement de tarifs.json, à la fin des restric
     assert.equal(complet.split(`CHF\u00a0${PRIX_TRANCHE}`).length, 2, `${l} : supplément par tranche cité deux fois`);
     assert.doesNotMatch(complet, /indicati/i, `${l} : « indicatif » réservé au total du calculateur`);
   }
-  assert.match(depassementTarif("fr", "comptabilite.suivi_simple"), /^Au-delà de 300 écritures par an ou d’un compte bancaire, l’offre écrite fixe le prix mensuel selon le volume\. Si l’exercice dépasse ensuite le volume convenu, chaque tranche de 1’000 écritures en plus coûte CHF\u00a0500, même entamée, et chaque compte bancaire ou carte en plus CHF\u00a0300 par an\./);
+  assert.match(depassementTarif("fr", "comptabilite.suivi_simple"), /^Au-delà de 200 écritures par an ou d’un compte bancaire, l’offre écrite fixe le prix mensuel selon le volume\. Si l’exercice dépasse ensuite le volume convenu, chaque tranche de 1’000 écritures en plus coûte CHF\u00a0500, même entamée, et chaque compte bancaire ou carte en plus CHF\u00a0300 par an\./);
 });
 
 test("conditions d'une seule surface : reprises dans les restrictions de chaque langue", () => {

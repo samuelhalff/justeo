@@ -5,12 +5,12 @@
    "texte": "Cuentas anuales en un plazo de 6 semanas desde la recepción de todos los documentos del ejercicio."
   },
   "depassement": {
-   "fr": "Au-delà de 300 écritures par an ou d'un compte bancaire, l'offre écrite fixe le prix mensuel selon le volume. Si l'exercice dépasse ensuite le volume convenu, chaque tranche de 1’000 écritures en plus coûte CHF 500, même entamée, et chaque compte bancaire ou carte en plus CHF 300 par an. Ces suppléments s’entendent hors TVA. Nous vous prévenons avant d'appliquer ces suppléments aux exercices suivants. Les corrections au-delà des écritures de bouclement sont facturées au tarif horaire.",
-   "texte": "Por encima de 300 asientos al año o de una cuenta bancaria, la oferta escrita fija el precio mensual según el volumen. Si un ejercicio supera después el volumen acordado, cada tramo adicional de 1.000 asientos cuesta CHF 500, aunque solo se haya empezado, y cada cuenta bancaria o tarjeta adicional CHF 300 al año. Le avisamos antes de aplicar estos suplementos a los ejercicios siguientes. Las correcciones que van más allá de los asientos de cierre se facturan por horas. Los suplementos no incluyen el IVA."
+   "fr": "Au-delà de 200 écritures par an ou d'un compte bancaire, l'offre écrite fixe le prix mensuel selon le volume. Si l'exercice dépasse ensuite le volume convenu, chaque tranche de 1’000 écritures en plus coûte CHF 500, même entamée, et chaque compte bancaire ou carte en plus CHF 300 par an. Ces suppléments s’entendent hors TVA. Nous vous prévenons avant d'appliquer ces suppléments aux exercices suivants. Les corrections au-delà des écritures de bouclement sont facturées au tarif horaire.",
+   "texte": "Por encima de 200 asientos al año o de una cuenta bancaria, la oferta escrita fija el precio mensual según el volumen. Si un ejercicio supera después el volumen acordado, cada tramo adicional de 1.000 asientos cuesta CHF 500, aunque solo se haya empezado, y cada cuenta bancaria o tarjeta adicional CHF 300 al año. Le avisamos antes de aplicar estos suplementos a los ejercicios siguientes. Las correcciones que van más allá de los asientos de cierre se facturan por horas. Los suplementos no incluyen el IVA."
   },
   "volume": {
-   "fr": "Jusqu'à 300 écritures par an et un compte bancaire",
-   "texte": "Hasta 300 asientos al año y una cuenta bancaria"
+   "fr": "Jusqu'à 200 écritures par an et un compte bancaire",
+   "texte": "Hasta 200 asientos al año y una cuenta bancaria"
   }
  },
  "tva.decomptes": {

@@ -114,7 +114,7 @@
     "ouvertureComprise": "Abertura de processo incluída ({montant}, uma vez).",
     "anneesSuivantes": "Anos seguintes, com os mesmos serviços: {montant} por ano",
     "ouvertureUneFois": "Abertura de processo (uma vez)",
-    "piecesAide": "A avença cobre {an} lançamentos por ano, ou seja, {mois} por mês: faturas, linhas do extrato bancário e diário mensal de salários, sem os lançamentos de encerramento.",
+    "piecesAide": "A avença cobre {an} lançamentos por ano: faturas, linhas do extrato bancário e diário mensal de salários, sem os lançamentos de encerramento.",
     "noteDomiciliation": "Domiciliação: faturada por ano civil iniciado, sem pro rata; se começar a meio do ano, é faturada de novo em janeiro.",
     "domiciliationActivite": "Domiciliação apenas para atividades sem risco elevado: sem intermediação financeira, criptoativos nem estruturas opacas.",
     "voirDetailMini": "Ver o resultado: {libelle} {montant}",
