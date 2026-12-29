@@ -184,7 +184,7 @@ body[data-menu="open"] .dock { display: none; }
 .sec-title p { margin-top: 12px; color: var(--ink-2); }
 
 /* Déroulement du mandat : séquence réelle */
-/* Numéros discrets, en police de texte, sans filets entre étapes (Sam, 23.12 : les grands chiffres faisaient « IA »). */
+/* La séquence reste structurée en liste ; aucune numérotation visuelle décorative. */
 .steps { list-style: none; margin: 0; padding: 0; }
 .steps li { padding: 0 0 16px; }
 .steps h3 { font: 600 18px/1.35 var(--f-text); margin-bottom: 4px; }
