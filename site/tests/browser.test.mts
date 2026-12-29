@@ -1497,7 +1497,7 @@ test('contact : adresse de réponse invalide refusée, erreur du champ, corrigé
   }
 });
 
-test('plus humain : numéros discrets, actions au premier écran, lignes d’index sans flèche, un seul retour au sommaire (Sam, 23.12)', async () => {
+test('plus humain : séquence sans numérotation décorative, actions au premier écran, lignes d’index sans flèche (Sam, 29.12)', async () => {
   for (const largeur of [390, 1440]) {
     const p = await nouvelle(largeur, 900);
     await p.goto(BASE + '/fr/', { waitUntil: 'load' });
@@ -1515,9 +1515,8 @@ test('plus humain : numéros discrets, actions au premier écran, lignes d’ind
         lien: getComputedStyle(document.querySelector('.toc .n')!).textDecorationLine,
       };
     });
-    assert.deepEqual(accueil.etape.slice(0, 1), ['16px'], String(accueil.etape));
+    assert.equal(accueil.etape[2], 'none', String(accueil.etape));
     assert.doesNotMatch(accueil.etape[1]!, /newsreader/i);
-    assert.equal(accueil.etape[2], 'counter(s) "."');
     assert.ok(accueil.filets.every((x) => x === 'none'), String(accueil.filets));
     assert.ok(accueil.ordre, 'les actions doivent précéder l’écran fictif');
     assert.equal(accueil.trust, 0);
