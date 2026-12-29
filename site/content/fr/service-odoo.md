@@ -31,9 +31,9 @@ sources:
   - { titre: "Odoo 19.0, documentation : import des relevés bancaires (CAMT.053, CSV, XLSX, OFX, QIF)", url: "https://www.odoo.com/documentation/19.0/applications/finance/accounting/bank/transactions.html", consulte_le: "2026-12-22" }
   - { titre: "Odoo 19.0, documentation : synchronisation bancaire", url: "https://www.odoo.com/documentation/19.0/applications/finance/accounting/bank/bank_synchronization.html", consulte_le: "2026-12-22" }
   - { titre: "Odoo 19.0, documentation : application Paie", url: "https://www.odoo.com/documentation/19.0/applications/hr/payroll.html", consulte_le: "2026-12-22" }
-  - { titre: "Odoo, annuaire des cabinets comptables en Suisse, niveau Ready", url: "https://www.odoo.com/accounting-firms/country/switzerland-41?grade=1_ready", consulte_le: "2026-12-22" }
+  - { titre: "Odoo, annuaire des cabinets comptables en Suisse", url: "https://www.odoo.com/accounting-firms/country/switzerland-41?grade=1_ready", consulte_le: "2026-12-22" }
 date_published: "2026-12-22"
-date_modified: "2026-12-23"
+date_modified: "2026-12-29"
 date_verification: "2026-12-22"
 ---
 
@@ -48,7 +48,7 @@ date_verification: "2026-12-22"
 
 {{tarif:comptabilite.suivi_simple.delai}}
 
-Odoo nous référence au niveau Ready dans son annuaire des cabinets comptables en Suisse ([voir l'annuaire Odoo](https://www.odoo.com/accounting-firms/country/switzerland-41?grade=1_ready)).
+Justeo est partenaire officiel Odoo.
 
 ## En option, hors TVA
 
