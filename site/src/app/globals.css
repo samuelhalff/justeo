@@ -916,7 +916,7 @@ h1, h2, h3, .d-hero, .d-1, .d-2 { text-wrap: balance; }
 }
 .field label.check { min-height: 44px; }
 .crumb ol { align-items: center; }
-.foot .tagline { display: block; color: var(--foot-text); }
+.foot .tagline { display: block; color: var(--foot-text); white-space: normal; text-wrap: balance; }
 .foot p { margin: 12px 0 0; }
 .foot-langs summary { cursor: pointer; color: var(--foot-link); text-decoration: underline; text-underline-offset: .2em; }
 .foot-langs ul { display: flex; flex-wrap: wrap; gap: 0 16px; }
