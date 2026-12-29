@@ -30,9 +30,9 @@ sources:
   - { titre: "Odoo 19.0, Dokumentation: Import von Bankauszügen (CAMT.053, CSV, XLSX, OFX, QIF)", url: "https://www.odoo.com/documentation/19.0/applications/finance/accounting/bank/transactions.html", consulte_le: "2026-12-22" }
   - { titre: "Odoo 19.0, Dokumentation: Banksynchronisation", url: "https://www.odoo.com/documentation/19.0/applications/finance/accounting/bank/bank_synchronization.html", consulte_le: "2026-12-22" }
   - { titre: "Odoo 19.0, Dokumentation: App Personalabrechnung", url: "https://www.odoo.com/documentation/19.0/applications/hr/payroll.html", consulte_le: "2026-12-22" }
-  - { titre: "Odoo, Verzeichnis der Buchhaltungsfirmen in der Schweiz, Stufe Ready", url: "https://www.odoo.com/accounting-firms/country/switzerland-41?grade=1_ready", consulte_le: "2026-12-22" }
+  - { titre: "Odoo, Verzeichnis der Buchhaltungsfirmen in der Schweiz", url: "https://www.odoo.com/accounting-firms/country/switzerland-41?grade=1_ready", consulte_le: "2026-12-22" }
 date_published: "2026-12-22"
-date_modified: "2026-12-23"
+date_modified: "2026-12-29"
 date_verification: "2026-12-22"
 ---
 
@@ -47,7 +47,7 @@ date_verification: "2026-12-22"
 
 {{tarif:comptabilite.suivi_simple.delai}}
 
-Odoo führt uns auf der Stufe Ready in seinem Verzeichnis der Buchhaltungsfirmen in der Schweiz ([Odoo-Verzeichnis ansehen](https://www.odoo.com/accounting-firms/country/switzerland-41?grade=1_ready)).
+Justeo ist offizieller Odoo-Partner.
 
 ## Optionen, exkl. MWST
 

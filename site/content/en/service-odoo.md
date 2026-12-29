@@ -30,9 +30,9 @@ sources:
   - { titre: "Odoo 19.0 documentation: importing bank transactions (CAMT.053, CSV, XLSX, OFX, QIF)", url: "https://www.odoo.com/documentation/19.0/applications/finance/accounting/bank/transactions.html", consulte_le: "2026-12-22" }
   - { titre: "Odoo 19.0 documentation: bank synchronisation", url: "https://www.odoo.com/documentation/19.0/applications/finance/accounting/bank/bank_synchronization.html", consulte_le: "2026-12-22" }
   - { titre: "Odoo 19.0 documentation: Payroll app", url: "https://www.odoo.com/documentation/19.0/applications/hr/payroll.html", consulte_le: "2026-12-22" }
-  - { titre: "Odoo directory of accounting firms in Switzerland, Ready level", url: "https://www.odoo.com/accounting-firms/country/switzerland-41?grade=1_ready", consulte_le: "2026-12-22" }
+  - { titre: "Odoo directory of accounting firms in Switzerland", url: "https://www.odoo.com/accounting-firms/country/switzerland-41?grade=1_ready", consulte_le: "2026-12-22" }
 date_published: "2026-12-22"
-date_modified: "2026-12-23"
+date_modified: "2026-12-29"
 date_verification: "2026-12-22"
 ---
 
@@ -47,7 +47,7 @@ date_verification: "2026-12-22"
 
 {{tarif:comptabilite.suivi_simple.delai}}
 
-Odoo lists us at Ready level in its directory of accounting firms in Switzerland ([see the Odoo directory](https://www.odoo.com/accounting-firms/country/switzerland-41?grade=1_ready)).
+Justeo is an official Odoo partner.
 
 ## Options, excluding VAT
 

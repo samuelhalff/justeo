@@ -30,9 +30,9 @@ sources:
   - { titre: "Documentación de Odoo 19.0: importación de extractos bancarios (CAMT.053, CSV, XLSX, OFX, QIF)", url: "https://www.odoo.com/documentation/19.0/applications/finance/accounting/bank/transactions.html", consulte_le: "2026-12-22" }
   - { titre: "Documentación de Odoo 19.0: sincronización bancaria", url: "https://www.odoo.com/documentation/19.0/applications/finance/accounting/bank/bank_synchronization.html", consulte_le: "2026-12-22" }
   - { titre: "Documentación de Odoo 19.0: aplicación Nómina", url: "https://www.odoo.com/documentation/19.0/applications/hr/payroll.html", consulte_le: "2026-12-22" }
-  - { titre: "Odoo, directorio de firmas contables en Suiza, nivel Ready", url: "https://www.odoo.com/accounting-firms/country/switzerland-41?grade=1_ready", consulte_le: "2026-12-22" }
+  - { titre: "Odoo, directorio de firmas contables en Suiza", url: "https://www.odoo.com/accounting-firms/country/switzerland-41?grade=1_ready", consulte_le: "2026-12-22" }
 date_published: "2026-12-22"
-date_modified: "2026-12-23"
+date_modified: "2026-12-29"
 date_verification: "2026-12-22"
 ---
 
@@ -47,7 +47,7 @@ date_verification: "2026-12-22"
 
 {{tarif:comptabilite.suivi_simple.delai}}
 
-Odoo nos incluye en el nivel Ready de su directorio de firmas contables en Suiza ([ver el directorio de Odoo](https://www.odoo.com/accounting-firms/country/switzerland-41?grade=1_ready)).
+Justeo es partner oficial de Odoo.
 
 ## Opciones, sin IVA
 
