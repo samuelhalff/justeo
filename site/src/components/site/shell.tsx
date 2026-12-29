@@ -100,7 +100,7 @@ export function Shell({ locale, route, children }: { locale: Locale; route?: Rou
         <div className="wrap">
           <div>
             <a className="wm" href={`/${locale}/`} aria-label={t("ui:homeAria")}><Wordmark /></a>
-            <span className="tagline">{t("ui:nav.tagline")}</span>
+            <span className="tagline">{t("ui:footer.slogan")}</span>
             <p><a href="mailto:info@justeo.ch">info@justeo.ch</a></p>
           </div>
           <ul aria-label={t("ui:footer.links")}>
