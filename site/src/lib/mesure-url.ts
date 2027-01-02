@@ -65,3 +65,19 @@ export const URL_JS = `var L=${JSON.stringify(LISTES)};function U(v,o){var u;try
 /* Mesure seulement sur les hôtes de production (jamais en local, en préproduction ni sur une copie du site). Les tests
    navigateur posent window.__justeoMesureTest avant le chargement pour exercer la mesure sur 127.0.0.1. */
 export const HOTES_MESURE = ["justeo.ch", "www.justeo.ch"] as const;
+
+/* La seule question « cet hôte est-il un hôte de production mesuré ? », posée par chaque amorce de mesure (GA4 :
+   lib/ga4-bootstrap.ts ; PostHog : lib/posthog.ts). Liste fermée : localhost, 127.0.0.1, ::1, adresse privée, hôte de
+   préproduction ou inconnu donnent faux. Casse ignorée. */
+export function hoteMesure(hote: string | null | undefined): boolean {
+  const h = String(hote ?? "").trim().toLowerCase();
+  return (HOTES_MESURE as readonly string[]).includes(h);
+}
+/* Dans le navigateur : hôte de la page ; au rendu serveur (pas de window) : faux. Le drapeau des tests navigateur
+   (tests/browser.test.mts, réseau de mesure intercepté) laisse la mesure s'exécuter sur le serveur de test. */
+export function mesureSurCetHote(): boolean {
+  if (typeof window === "undefined") return false;
+  return hoteMesure(window.location?.hostname) || Boolean((window as unknown as { __justeoMesureTest?: boolean }).__justeoMesureTest);
+}
+/* Même règle en JavaScript ES5 autonome, pour le script d'amorçage GA4. Définit H(h). */
+export const HOTE_JS = `function H(h){h=String(h==null?'':h).trim().toLowerCase();return ${JSON.stringify(HOTES_MESURE)}.indexOf(h)>=0}`;

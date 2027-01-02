@@ -12,12 +12,12 @@
    - Cookies bloqués : le choix est gardé dans localStorage (« justeo-consent » = choix:expiration, 12 mois,
      lib/consent.ts), relu ici.
    - Appareil interne : ?interne=1 marque l'appareil immédiatement en mémoire, puis dans localStorage (« mesure-interne »)
-     ou à défaut dans un cookie ; ?interne=0 le démarque. Hors des hôtes de production (lib/mesure-url.ts, HOTES_MESURE),
+     ou à défaut dans un cookie ; ?interne=0 le démarque. Hors des hôtes de production (lib/mesure-url.ts, hoteMesure),
      l'appareil est traité comme interne. Un appareil interne ne charge jamais gtag.js ni PostHog.
    - gtag.js n'est chargé qu'au premier geste (pointerdown, keydown, scroll, touchstart) ou après 3 s (LCP).
    - page_location et page_referrer passent par la règle commune de lib/mesure-url.ts (chemins du site seulement,
      campagnes en liste fermée, référent externe réduit à son origine). CSP : infra/nginx/justeo.ch.conf. */
-import { HOTES_MESURE, URL_JS } from "./mesure-url.ts";
+import { HOTE_JS, URL_JS } from "./mesure-url.ts";
 
 export const GA4_ID = process.env.NEXT_PUBLIC_GA4_ID ?? "";
 
@@ -28,7 +28,8 @@ if(iq==='1')w.__mesureInterne=true;
 var mi=false;try{var ls=w.localStorage;if(iq==='1')ls.setItem('mesure-interne','1');else if(iq==='0')ls.removeItem('mesure-interne');mi=ls.getItem('mesure-interne')==='1';}catch(e){}
 try{if(iq==='1')d.cookie='mesure_interne=1; Max-Age=31536000; Path=/; SameSite=Lax';else if(iq==='0')d.cookie='mesure_interne=; Max-Age=0; Path=/';else if(/(?:^|;\\s*)mesure_interne=1/.test(d.cookie))mi=true;}catch(e){}
 if(mi&&iq!=='0')w.__mesureInterne=true;
-if(${JSON.stringify(HOTES_MESURE)}.indexOf(location.hostname)<0&&!w.__justeoMesureTest)w.__mesureInterne=true;
+${HOTE_JS}
+if(!H(location.hostname)&&!w.__justeoMesureTest)w.__mesureInterne=true;
 if(w.__mesureInterne){w.gtag=function(){};return;}
 function gtag(){w.dataLayer.push(arguments);}
 function g(v){return v==='all'||v==='ga'||v==='accepted';}

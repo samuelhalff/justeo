@@ -15,7 +15,7 @@
      (formulaire, outils) ; jamais d'identify() ni de donnée personnelle dans les événements. */
 import { sansSaisies } from "./analytics-cles";
 import { EVENEMENT, lireChoix, phAutorise } from "./consent";
-import { CAMPAGNES, chaineMesure, chemin, HOTES_MESURE, hrefMesure, SOURCES, SUPPORTS, urlMesure } from "./mesure-url";
+import { CAMPAGNES, chaineMesure, chemin, hrefMesure, mesureSurCetHote, SOURCES, SUPPORTS, urlMesure } from "./mesure-url";
 
 const TOKEN = process.env.NEXT_PUBLIC_POSTHOG_TOKEN ?? "";
 const HOST = process.env.NEXT_PUBLIC_POSTHOG_HOST ?? "";
@@ -30,8 +30,7 @@ let instance: Instance | null = null;
 let charge = false;
 
 function interne(): boolean {
-  const w = window as unknown as { __mesureInterne?: boolean; __justeoMesureTest?: boolean };
-  return Boolean(w.__mesureInterne) || (!(HOTES_MESURE as readonly string[]).includes(location.hostname) && !w.__justeoMesureTest);
+  return Boolean((window as unknown as { __mesureInterne?: boolean }).__mesureInterne) || !mesureSurCetHote();
 }
 const accepte = () => phAutorise(lireChoix());
 
