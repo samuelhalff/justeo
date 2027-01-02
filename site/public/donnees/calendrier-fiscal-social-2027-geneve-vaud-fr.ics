@@ -1,0 +1,426 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Justeo//Calendrier fiscal et social 2027//FR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Calendrier fiscal et social 2027\, Genève et Vaud (Justeo)
+BEGIN:VEVENT
+UID:avs-acomptes-01-20270110@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:AVS/AI/APG/AC : paiement des acomptes de cotisations du 4e trimestr
+ e 2026 (employeurs au paiement trimestriel) \; au paiement mensuel\, l'éc
+ héance tombe le 10 de chaque mois
+DESCRIPTION:Concernés : Employeurs \; paiement trimestriel si la masse sal
+ ariale annuelle ne dépasse pas CHF 200 000\, mensuel au-delà\nBase léga
+ le : art. 34 al. 1 let. a et al. 3 RAVS\nSource officielle : https://www.a
+ hv-iv.ch/p/2.01.f
+URL:https://www.ahv-iv.ch/p/2.01.f
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lpp-versement-20270131@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:LPP : dernier jour pour verser à l'institution de prévoyance les 
+ cotisations 2026 de l'employeur et des salariés \; le règlement de l'ins
+ titution peut fixer des échéances plus proches
+DESCRIPTION:Concernés : Employeurs affiliés à une institution de prévoy
+ ance\nBase légale : art. 66 al. 4 LPP\nSource officielle : https://www.fe
+ dlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/797_797_797/20270
+ 101/fr/html/fedlex-data-admin-ch-eli-cc-1983-797_797_797-20270101-fr-html-
+ 3.html
+URL:https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/
+ 797_797_797/20270101/fr/html/fedlex-data-admin-ch-eli-cc-1983-797_797_797-
+ 20270101-fr-html-3.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ge-impot-source-annuel-20270131@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Impôt à la source 2026 : versement du solde restant dû
+DESCRIPTION:Concernés : Employeurs qui retiennent l'impôt à la source à
+  Genève\nBase légale : Directives de l'AFC de Genève sur l'imposition 
+ à la source 2027\, ch. 7.4\nSource officielle : https://www.ge.ch/documen
+ t/45804/annexe/file/845298
+URL:https://www.ge.ch/document/45804/annexe/file/845298
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:avs-declaration-salaires-20270201@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:AVS/AI/APG/AC : remise de la déclaration des salaires 2026 à la c
+ aisse de compensation \; le délai ordinaire du 30 janvier tombe un samedi
+  en 2027 et est reporté au premier jour ouvrable qui suit (DP no 2077)
+DESCRIPTION:Concernés : Employeurs\nBase légale : art. 36 al. 2 et 3 RAVS
+ \nSource officielle : https://www.ahv-iv.ch/p/2.01.f
+URL:https://www.ahv-iv.ch/p/2.01.f
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ge-acomptes-escompte-20270210@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Acomptes 2027 de l'impôt cantonal et communal : premier des douze 
+ paiements\, ou paiement unique qui donne droit à l'escompte
+DESCRIPTION:Concernés : Personnes physiques imposables à Genève \; les o
+ nze paiements suivants tombent le 10 de chaque mois\, jusqu'au 10 janvier 
+ 2028\nBase légale : art. 6 al. 1 et 2 et art. 7 LPGIP (rsGE D 3 18)\nSour
+ ce officielle : https://www.ge.ch/paiement-impots/acomptes-bordereaux-fact
+ ures-impots
+URL:https://www.ge.ch/paiement-impots/acomptes-bordereaux-factures-impots
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tva-t4-2026-20270228@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:TVA : décompte et paiement du 4e trimestre 2026
+DESCRIPTION:Concernés : Assujettis à la TVA au décompte trimestriel\nBas
+ e légale : art. 71 al. 1 et art. 86 al. 1 LTVA\nSource officielle : https
+ ://www.estv.admin.ch/estv/fr/accueil/taxe-sur-la-valeur-ajoutee/decompter-
+ tva/concordance-annuelle.html
+URL:https://www.estv.admin.ch/estv/fr/accueil/taxe-sur-la-valeur-ajoutee/de
+ compter-tva/concordance-annuelle.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tva-annuel-2026-20270228@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:TVA : remise et paiement du décompte annuel 2026
+DESCRIPTION:Concernés : Assujettis à la TVA au décompte annuel\nBase lé
+ gale : art. 35 al. 1bis let. b et art. 35a LTVA\nSource officielle : https
+ ://www.estv.admin.ch/estv/fr/accueil/taxe-sur-la-valeur-ajoutee/decompter-
+ tva/modifications-tva-2025/decompte-annuel.html
+URL:https://www.estv.admin.ch/estv/fr/accueil/taxe-sur-la-valeur-ajoutee/de
+ compter-tva/modifications-tva-2025/decompte-annuel.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tva-demande-annuel-20270228@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:TVA : dernier jour pour demander le décompte annuel à partir de 2
+ 027 (assujettis déjà inscrits)
+DESCRIPTION:Concernés : Assujettis à la TVA qui remplissent les condition
+ s du décompte annuel\nBase légale : art. 76b al. 1 OTVA\nSource officiel
+ le : https://www.estv.admin.ch/estv/fr/accueil/taxe-sur-la-valeur-ajoutee/
+ decompter-tva/modifications-tva-2025/decompte-annuel.html
+URL:https://www.estv.admin.ch/estv/fr/accueil/taxe-sur-la-valeur-ajoutee/de
+ compter-tva/modifications-tva-2025/decompte-annuel.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vd-certificats-salaire-20270228@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Envoi à l'administration cantonale des impôts d'un exemplaire des
+  certificats de salaire 2026
+DESCRIPTION:Concernés : Employeurs de salariés contribuables dans le cant
+ on de Vaud\nBase légale : art. 179 al. 1 let. d LI (BLV 642.11)\nSource o
+ fficielle : https://www.vd.ch/etat-droit-finances/impots/pour-les-employeu
+ rs/certificat-de-salaire-attestation-de-rentes
+URL:https://www.vd.ch/etat-droit-finances/impots/pour-les-employeurs/certif
+ icat-de-salaire-attestation-de-rentes
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vd-attestation-ear-20270228@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Première transmission de l'attestation de l'employeur sur les donn
+ ées salariales 2026 destinées à l'échange automatique de renseignement
+ s
+DESCRIPTION:Concernés : Employeurs vaudois de travailleurs visés par un a
+ ccord fiscal international qui prévoit cet échange\nBase légale : art. 
+ 129 al. 1 let. e LIFD\nSource officielle : https://www.vd.ch/etat-droit-fi
+ nances/impots/impot-a-la-source-pour-les-employeurs-et-les-personnes-impos
+ ees-a-la-source/attestation-de-lemployeur-/-donnees-salariales-destinees-a
+ -lear
+URL:https://www.vd.ch/etat-droit-finances/impots/impot-a-la-source-pour-les
+ -employeurs-et-les-personnes-imposees-a-la-source/attestation-de-lemployeu
+ r-/-donnees-salariales-destinees-a-lear
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ifd-echeance-20270301@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Impôt fédéral direct 2026 : terme général d'échéance \; l'im
+ pôt se paie dans les 30 jours qui suivent
+DESCRIPTION:Concernés : Contribuables dont l'année fiscale 2026 est l'ann
+ ée civile\nBase légale : art. 1 al. 1 de l'ordonnance du DFF (RS 642.124
+ ) \; art. 163 al. 1 LIFD\nSource officielle : https://www.fedlex.admin.ch/
+ filestore/fedlex.data.admin.ch/eli/cc/1993/717_717_717/20220101/fr/html/fe
+ dlex-data-admin-ch-eli-cc-1993-717_717_717-20220101-fr-html-6.html
+URL:https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/
+ 717_717_717/20220101/fr/html/fedlex-data-admin-ch-eli-cc-1993-717_717_717-
+ 20220101-fr-html-6.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vd-declaration-pp-20270315@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Déclaration d'impôt 2026 des personnes physiques : délai légal 
+ de dépôt \; un délai de tolérance court jusqu'au 30 juin
+DESCRIPTION:Concernés : Personnes physiques contribuables dans le canton d
+ e Vaud\nBase légale : art. 173 à 175 LI (BLV 642.11)\nSource officielle 
+ : https://www.vd.ch/etat-droit-finances/impots/impots-pour-les-individus/d
+ emander-un-delai-pour-deposer-ma-declaration-dimpot
+URL:https://www.vd.ch/etat-droit-finances/impots/impots-pour-les-individus/
+ demander-un-delai-pour-deposer-ma-declaration-dimpot
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ge-declaration-pp-20270331@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Déclaration fiscale 2026 des personnes physiques : délai initial 
+ de dépôt
+DESCRIPTION:Concernés : Personnes physiques imposables à Genève\nBase l
+ égale : art. 27 LPFisc (rsGE D 3 17)\nSource officielle : https://www.ge.
+ ch/remplir-ma-declaration-impot-tant-que-particulier/demander-delai-ma-dec
+ laration-impot
+URL:https://www.ge.ch/remplir-ma-declaration-impot-tant-que-particulier/dem
+ ander-delai-ma-declaration-impot
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ge-terme-general-20270331@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Impôts cantonaux et communaux 2026 des personnes physiques : terme
+  général d'échéance
+DESCRIPTION:Concernés : Personnes physiques imposables à Genève\nBase l
+ égale : art. 12 al. 1 LPGIP (rsGE D 3 18)\nSource officielle : https://si
+ lgeneve.ch/legis/program/books/rsg/htm/rsg_d3_18.htm
+URL:https://silgeneve.ch/legis/program/books/rsg/htm/rsg_d3_18.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vd-terme-general-20270331@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Impôts 2026 des personnes physiques : terme général d'échéance
+  \; un intérêt compensatoire est dû si les acomptes payés ne couvrent 
+ pas l'impôt
+DESCRIPTION:Concernés : Personnes physiques contribuables dans le canton d
+ e Vaud\nBase légale : Administration cantonale des impôts du canton de V
+ aud\, « Payer mes impôts »\nSource officielle : https://www.vd.ch/etat-
+ droit-finances/impots/impots-pour-les-individus/payer-mes-impots
+URL:https://www.vd.ch/etat-droit-finances/impots/impots-pour-les-individus/
+ payer-mes-impots
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:avs-acomptes-04-20270410@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:AVS/AI/APG/AC : paiement des acomptes de cotisations du 1er trimest
+ re 2027 (employeurs au paiement trimestriel) \; au paiement mensuel\, l'é
+ chéance tombe le 10 de chaque mois
+DESCRIPTION:Concernés : Employeurs \; paiement trimestriel si la masse sal
+ ariale annuelle ne dépasse pas CHF 200 000\, mensuel au-delà\nBase léga
+ le : art. 34 al. 1 let. a et al. 3 RAVS\nSource officielle : https://www.a
+ hv-iv.ch/p/2.01.f
+URL:https://www.ahv-iv.ch/p/2.01.f
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ge-declaration-pm-20270430@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Déclaration fiscale 2026 des entreprises dont les comptes sont bou
+ clés au 31 décembre
+DESCRIPTION:Concernés : Sociétés\, associations et fondations imposables
+  à Genève\nBase légale : art. 27 LPFisc (rsGE D 3 17)\nSource officiell
+ e : https://www.ge.ch/remplir-declaration-fiscale-mon-entreprise/demander-
+ delai-declaration-mon-entreprise
+URL:https://www.ge.ch/remplir-declaration-fiscale-mon-entreprise/demander-d
+ elai-declaration-mon-entreprise
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tva-acompte-1-20270530@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:TVA : premier acompte 2027 en cas de décompte annuel (méthode eff
+ ective et taux forfaitaires)
+DESCRIPTION:Concernés : Assujettis à la TVA au décompte annuel\nBase lé
+ gale : art. 86a LTVA\nSource officielle : https://www.estv.admin.ch/estv/f
+ r/accueil/taxe-sur-la-valeur-ajoutee/decompter-tva/modifications-tva-2025/
+ decompte-annuel.html
+URL:https://www.estv.admin.ch/estv/fr/accueil/taxe-sur-la-valeur-ajoutee/de
+ compter-tva/modifications-tva-2025/decompte-annuel.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tva-t1-2027-20270531@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:TVA : décompte et paiement du 1er trimestre 2027
+DESCRIPTION:Concernés : Assujettis à la TVA au décompte trimestriel\nBas
+ e légale : art. 71 al. 1 et art. 86 al. 1 LTVA\nSource officielle : https
+ ://www.estv.admin.ch/fr/payer-la-tva
+URL:https://www.estv.admin.ch/fr/payer-la-tva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:co-assemblee-generale-20270630@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Assemblée générale ordinaire qui approuve les comptes 2026\, pou
+ r un exercice clos le 31 décembre 2026
+DESCRIPTION:Concernés : Sociétés anonymes\nBase légale : art. 699 al. 2
+  CO\nSource officielle : https://www.fedlex.admin.ch/filestore/fedlex.data
+ .admin.ch/eli/cc/27/317_321_377/20261001/fr/html/fedlex-data-admin-ch-eli-
+ cc-27-317_321_377-20261001-fr-html-5.html
+URL:https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/27/31
+ 7_321_377/20261001/fr/html/fedlex-data-admin-ch-eli-cc-27-317_321_377-2026
+ 1001-fr-html-5.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vd-declaration-pp-tolerance-20270630@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Déclaration d'impôt 2026 des personnes physiques : fin du délai 
+ de tolérance
+DESCRIPTION:Concernés : Personnes physiques contribuables dans le canton d
+ e Vaud\nBase légale : art. 173 à 175 LI (BLV 642.11)\nSource officielle 
+ : https://www.vd.ch/etat-droit-finances/impots/impots-pour-les-individus/d
+ emander-un-delai-pour-deposer-ma-declaration-dimpot
+URL:https://www.vd.ch/etat-droit-finances/impots/impots-pour-les-individus/
+ demander-un-delai-pour-deposer-ma-declaration-dimpot
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:avs-acomptes-07-20270710@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+SUMMARY:AVS/AI/APG/AC : paiement des acomptes de cotisations du 2e trimestr
+ e 2027 (employeurs au paiement trimestriel) \; au paiement mensuel\, l'éc
+ héance tombe le 10 de chaque mois
+DESCRIPTION:Concernés : Employeurs \; paiement trimestriel si la masse sal
+ ariale annuelle ne dépasse pas CHF 200 000\, mensuel au-delà\nBase léga
+ le : art. 34 al. 1 let. a et al. 3 RAVS\nSource officielle : https://www.a
+ hv-iv.ch/p/2.01.f
+URL:https://www.ahv-iv.ch/p/2.01.f
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tva-t2-2027-20270829@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+SUMMARY:TVA : décompte et paiement du 2e trimestre 2027 (date calculée : 
+ 60 jours après le 30 juin 2027)
+DESCRIPTION:Concernés : Assujettis à la TVA au décompte trimestriel\nBas
+ e légale : art. 71 al. 1 et art. 86 al. 1 LTVA\nSource officielle : https
+ ://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/615/2025
+ 0331/fr/html/fedlex-data-admin-ch-eli-cc-2009-615-20250331-fr-html-7.html
+URL:https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/
+ 615/20250331/fr/html/fedlex-data-admin-ch-eli-cc-2009-615-20250331-fr-html
+ -7.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tva-acompte-2-20270830@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270830
+DTEND;VALUE=DATE:20270831
+SUMMARY:TVA : deuxième acompte 2027 en cas de décompte annuel (seul acomp
+ te pour la méthode des taux de la dette fiscale nette)
+DESCRIPTION:Concernés : Assujettis à la TVA au décompte annuel\nBase lé
+ gale : art. 86a LTVA\nSource officielle : https://www.estv.admin.ch/estv/f
+ r/accueil/taxe-sur-la-valeur-ajoutee/decompter-tva/modifications-tva-2025/
+ decompte-annuel.html
+URL:https://www.estv.admin.ch/estv/fr/accueil/taxe-sur-la-valeur-ajoutee/de
+ compter-tva/modifications-tva-2025/decompte-annuel.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:avs-acomptes-10-20271010@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20271010
+DTEND;VALUE=DATE:20271011
+SUMMARY:AVS/AI/APG/AC : paiement des acomptes de cotisations du 3e trimestr
+ e 2027 (employeurs au paiement trimestriel) \; au paiement mensuel\, l'éc
+ héance tombe le 10 de chaque mois
+DESCRIPTION:Concernés : Employeurs \; paiement trimestriel si la masse sal
+ ariale annuelle ne dépasse pas CHF 200 000\, mensuel au-delà\nBase léga
+ le : art. 34 al. 1 let. a et al. 3 RAVS\nSource officielle : https://www.a
+ hv-iv.ch/p/2.01.f
+URL:https://www.ahv-iv.ch/p/2.01.f
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tva-t3-2027-20271129@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20271129
+DTEND;VALUE=DATE:20271130
+SUMMARY:TVA : décompte et paiement du 3e trimestre 2027 (date calculée : 
+ 60 jours après le 30 septembre 2027)
+DESCRIPTION:Concernés : Assujettis à la TVA au décompte trimestriel\nBas
+ e légale : art. 71 al. 1 et art. 86 al. 1 LTVA\nSource officielle : https
+ ://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/615/2025
+ 0331/fr/html/fedlex-data-admin-ch-eli-cc-2009-615-20250331-fr-html-7.html
+URL:https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/
+ 615/20250331/fr/html/fedlex-data-admin-ch-eli-cc-2009-615-20250331-fr-html
+ -7.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tva-acompte-3-20271130@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+SUMMARY:TVA : troisième acompte 2027 en cas de décompte annuel (méthode 
+ effective et taux forfaitaires)
+DESCRIPTION:Concernés : Assujettis à la TVA au décompte annuel\nBase lé
+ gale : art. 86a LTVA\nSource officielle : https://www.estv.admin.ch/estv/f
+ r/accueil/taxe-sur-la-valeur-ajoutee/decompter-tva/modifications-tva-2025/
+ decompte-annuel.html
+URL:https://www.estv.admin.ch/estv/fr/accueil/taxe-sur-la-valeur-ajoutee/de
+ compter-tva/modifications-tva-2025/decompte-annuel.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pilier-3a-20271231@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:Pilier 3a : dernier jour où la cotisation 2027 doit être crédit
+ ée sur le compte de prévoyance pour être déduite en 2027
+DESCRIPTION:Concernés : Salariés et indépendants qui cotisent au pilier 
+ 3a\nBase légale : art. 7 al. 1 OPP 3\nSource officielle : https://www.bsv
+ .admin.ch/fr/votre-cotisation-au-3e-pilier
+URL:https://www.bsv.admin.ch/fr/votre-cotisation-au-3e-pilier
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

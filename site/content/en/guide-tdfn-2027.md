@@ -16,6 +16,7 @@ secondary_queries:
 internal_links:
   - { href: "/en/services/vat/", anchor: "VAT returns" }
   - { href: "/en/guides/vat-registration/", anchor: "registering for VAT" }
+  - { href: "/en/guides/tax-social-insurance-calendar-2027-geneva-vaud/", anchor: "VAT deadlines 2027" }
   - { href: "/en/guides/social-insurance-amounts-2027-self-employed-smes/", anchor: "key SME figures for 2027" }
   - { href: "/en/contact/", anchor: "describe your situation" }
 faq:
@@ -70,4 +71,4 @@ A business that carries out several activities receives a rate for each activity
 
 ## VAT returns handled by Justeo
 
-We prepare [VAT returns](/en/services/vat/) under the effective method or with net tax rates.
+We prepare [VAT returns](/en/services/vat/) under the effective method or with net tax rates. The filing dates are in the [tax and social insurance calendar 2027](/en/guides/tax-social-insurance-calendar-2027-geneva-vaud/).

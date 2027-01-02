@@ -50,7 +50,7 @@ Die Tabelle vereint die Sätze, Höchstbeträge und Schwellenwerte, die ein Schw
 
 {{tableau:chiffres-cles-2027}}
 
-Die Datei [KMU-Kennzahlen 2027 (CSV)](/donnees/chiffres-cles-pme-2027.csv) enthält diese Zeilen auf Französisch, Englisch und Deutsch, mit der Adresse jeder Quelle.
+Die Datei [KMU-Kennzahlen 2027 (CSV)](/donnees/chiffres-cles-pme-2027.csv) enthält diese Zeilen auf Französisch, Englisch und Deutsch, mit der Adresse jeder Quelle. Zahlungs- und Einreichungstermine stehen im [Steuer- und Sozialversicherungskalender 2027](/de/ratgeber/steuerkalender-sozialversicherungen-2027-genf-waadt/).
 
 ## Die Zahlen 2026 und 2027 im Vergleich
 

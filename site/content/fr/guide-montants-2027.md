@@ -50,7 +50,7 @@ Le tableau réunit les taux, les plafonds et les seuils qu'une PME suisse appliq
 
 {{tableau:chiffres-cles-2027}}
 
-Le fichier [chiffres clés PME 2027 (CSV)](/donnees/chiffres-cles-pme-2027.csv) reprend ces lignes en français, en anglais et en allemand, avec l'adresse de chaque source.
+Le fichier [chiffres clés PME 2027 (CSV)](/donnees/chiffres-cles-pme-2027.csv) reprend ces lignes en français, en anglais et en allemand, avec l'adresse de chaque source. Les dates de paiement et de dépôt sont dans le [calendrier fiscal et social 2027](/fr/guides/calendrier-fiscal-social-2027-geneve-vaud/).
 
 ## Les chiffres 2026 et 2027 côte à côte
 

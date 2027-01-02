@@ -8,6 +8,7 @@ import { getT } from "./i18n.ts";
 import { ORG_ID } from "./jsonld.ts";
 import { resoudre } from "./jetons.ts";
 import { abs, HREFLANG } from "./site.ts";
+import { icsChemin } from "./calendrier.ts";
 import { cellule, langueTableau, lignesDe, TABLEAUX, type Langue } from "./tableaux.ts";
 
 type Fichier = { chemin: string; format: string };
@@ -17,6 +18,7 @@ const csv = (id: string): Fichier => ({ chemin: `/donnees/${TABLEAUX[id]!.fichie
 export const PAGES_DONNEES: Record<string, { fichiers: (langue: Langue) => Fichier[]; periode?: string }> = {
   "guide-montants-2027": { fichiers: () => [csv("chiffres-cles-2027")], periode: "2027" },
   "guide-obligations-comptables-pme": { fichiers: () => [csv("checklist-comptable")] },
+  "guide-calendrier-fiscal-social-2027": { fichiers: (l) => [{ chemin: icsChemin(l), format: "text/calendar" }, csv("calendrier-2027")], periode: "2027" },
   "guide-tdfn-2027": { fichiers: () => [csv("tdfn-2027")], periode: "2027" },
   "guide-charges-patronales-cantons-2027": { fichiers: () => [csv("charges-cantons-2027")], periode: "2027" },
   "guide-glossaire": { fichiers: () => [csv("glossaire")] },

@@ -16,6 +16,7 @@ secondary_queries:
 internal_links:
   - { href: "/fr/services/tva/", anchor: "décomptes TVA" }
   - { href: "/fr/guides/tva-immatriculation/", anchor: "s'immatriculer à la TVA" }
+  - { href: "/fr/guides/calendrier-fiscal-social-2027-geneve-vaud/", anchor: "échéances TVA 2027" }
   - { href: "/fr/guides/montants-sociaux-2027-independants-pme/", anchor: "chiffres clés PME 2027" }
   - { href: "/fr/contact/", anchor: "décrire votre situation" }
 faq:
@@ -70,4 +71,4 @@ Une entreprise qui exerce plusieurs activités reçoit un taux pour chaque activ
 
 ## Décomptes TVA tenus par Justeo
 
-Nous établissons les [décomptes TVA](/fr/services/tva/) à la méthode effective ou aux taux de la dette fiscale nette.
+Nous établissons les [décomptes TVA](/fr/services/tva/) à la méthode effective ou aux taux de la dette fiscale nette. Les dates de remise figurent dans le [calendrier fiscal et social 2027](/fr/guides/calendrier-fiscal-social-2027-geneve-vaud/).

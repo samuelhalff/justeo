@@ -1,0 +1,840 @@
+{
+  "id": "calendrier-2027",
+  "fichier": "calendrier-fiscal-social-2027-geneve-vaud.csv",
+  "colonnes": [
+    {
+      "cle": "date",
+      "titre": {
+        "fr": "Date",
+        "en": "Date",
+        "de": "Datum"
+      }
+    },
+    {
+      "cle": "zone",
+      "titre": {
+        "fr": "Territoire",
+        "en": "Territory",
+        "de": "Gebiet"
+      }
+    },
+    {
+      "cle": "echeance",
+      "titre": {
+        "fr": "Échéance",
+        "en": "Deadline",
+        "de": "Frist"
+      }
+    },
+    {
+      "cle": "qui",
+      "titre": {
+        "fr": "Qui est concerné",
+        "en": "Who is concerned",
+        "de": "Wer betroffen ist"
+      }
+    },
+    {
+      "cle": "base",
+      "titre": {
+        "fr": "Base légale",
+        "en": "Legal basis",
+        "de": "Rechtsgrundlage"
+      }
+    },
+    {
+      "cle": "source",
+      "titre": {
+        "fr": "Source",
+        "en": "Source",
+        "de": "Quelle"
+      }
+    }
+  ],
+  "lignes": [
+    {
+      "id": "avs-acomptes-01",
+      "date": "2027-01-10",
+      "zone": {
+        "fr": "Suisse",
+        "en": "Switzerland",
+        "de": "Schweiz"
+      },
+      "echeance": {
+        "fr": "AVS/AI/APG/AC : paiement des acomptes de cotisations du 4e trimestre 2026 (employeurs au paiement trimestriel) ; au paiement mensuel, l'échéance tombe le 10 de chaque mois",
+        "en": "AVS/AI/APG/AC: payment of contribution instalments for the 4th quarter of 2026 (employers paying quarterly); employers paying monthly owe them on the 10th of every month",
+        "de": "AHV/IV/EO/ALV: Zahlung der Akontobeiträge für das 4. Quartal 2026 (Arbeitgeber mit vierteljährlicher Zahlung); bei monatlicher Zahlung jeweils am 10. des Monats"
+      },
+      "qui": {
+        "fr": "Employeurs ; paiement trimestriel si la masse salariale annuelle ne dépasse pas CHF 200 000, mensuel au-delà",
+        "en": "Employers; quarterly if annual payroll does not exceed CHF 200,000, monthly above that",
+        "de": "Arbeitgeber; vierteljährlich bei einer jährlichen Lohnsumme bis CHF 200 000, darüber monatlich"
+      },
+      "base": {
+        "fr": "art. 34 al. 1 let. a et al. 3 RAVS",
+        "en": "Art. 34 para. 1 let. a and para. 3 RAVS",
+        "de": "Art. 34 Abs. 1 Bst. a und Abs. 3 AHVV"
+      },
+      "source_url": "https://www.ahv-iv.ch/p/2.01.f",
+      "quote": "Vous devez payer les cotisations trimestriellement lorsque la somme annuelle des salaires ne dépasse pas 200 000 francs et mensuellement lorsqu’elle est supérieure à ce montant. Le dernier délai de paiement est toujours le 10e jour qui suit respectivement la fin du trimestre ou la fin du mois.",
+      "date_checked": "2027-01-02",
+      "preuve": "avs-cotisations-trimestrielles-2027"
+    },
+    {
+      "id": "lpp-versement",
+      "date": "2027-01-31",
+      "zone": {
+        "fr": "Suisse",
+        "en": "Switzerland",
+        "de": "Schweiz"
+      },
+      "echeance": {
+        "fr": "LPP : dernier jour pour verser à l'institution de prévoyance les cotisations 2026 de l'employeur et des salariés ; le règlement de l'institution peut fixer des échéances plus proches",
+        "en": "BVG: last day to transfer the employer's and employees' 2026 contributions to the pension fund; the pension fund's regulations may set earlier dates",
+        "de": "BVG: letzter Tag für die Überweisung der Arbeitgeber- und Arbeitnehmerbeiträge 2026 an die Vorsorgeeinrichtung; das Reglement der Vorsorgeeinrichtung kann frühere Termine festlegen"
+      },
+      "qui": {
+        "fr": "Employeurs affiliés à une institution de prévoyance",
+        "en": "Employers affiliated to a pension fund",
+        "de": "Einer Vorsorgeeinrichtung angeschlossene Arbeitgeber"
+      },
+      "base": {
+        "fr": "art. 66 al. 4 LPP",
+        "en": "Art. 66 para. 4 LPP",
+        "de": "Art. 66 Abs. 4 BVG"
+      },
+      "source_url": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/797_797_797/20270101/fr/html/fedlex-data-admin-ch-eli-cc-1983-797_797_797-20270101-fr-html-3.html",
+      "quote": "Il transfère à l’institution de prévoyance sa contribution ainsi que les cotisations des salariés au plus tard à la fin du premier mois suivant l’année civile ou l’année d’assurance pour laquelle les cotisations sont dues.",
+      "date_checked": "2027-01-02",
+      "preuve": "lpp-versement-cotisations-2026"
+    },
+    {
+      "id": "ge-impot-source-annuel",
+      "date": "2027-01-31",
+      "zone": {
+        "fr": "Genève",
+        "en": "Geneva",
+        "de": "Genf"
+      },
+      "echeance": {
+        "fr": "Impôt à la source 2026 : versement du solde restant dû",
+        "en": "Tax at source 2026: payment of any balance still due",
+        "de": "Quellensteuer 2026: Zahlung des noch geschuldeten Saldos"
+      },
+      "qui": {
+        "fr": "Employeurs qui retiennent l'impôt à la source à Genève",
+        "en": "Employers deducting tax at source in Geneva",
+        "de": "Arbeitgeber, die in Genf Quellensteuer abziehen"
+      },
+      "base": {
+        "fr": "Directives de l'AFC de Genève sur l'imposition à la source 2027, ch. 7.4",
+        "en": "Geneva Cantonal Tax Administration, directives on tax at source 2027, no. 7.4",
+        "de": "Weisungen der Steuerverwaltung des Kantons Genf zur Quellenbesteuerung 2027, Ziff. 7.4"
+      },
+      "source_url": "https://www.ge.ch/document/45804/annexe/file/845298",
+      "quote": "Au plus tard le 31 janvier de l’année suivante, le DPI doit verser à l’AFC le solde éventuel de l’impôt à la source restant dû. Passé ce délai, un intérêt moratoire est calculé et facturé sur tous les montants impayés.",
+      "date_checked": "2027-01-02",
+      "preuve": "ge-impot-source-annuel-2026"
+    },
+    {
+      "id": "avs-declaration-salaires",
+      "date": "2027-02-01",
+      "zone": {
+        "fr": "Suisse",
+        "en": "Switzerland",
+        "de": "Schweiz"
+      },
+      "echeance": {
+        "fr": "AVS/AI/APG/AC : remise de la déclaration des salaires 2026 à la caisse de compensation ; le délai ordinaire du 30 janvier tombe un samedi en 2027 et est reporté au premier jour ouvrable qui suit (DP no 2077)",
+        "en": "AVS/AI/APG/AC: 2026 salary declaration due at the compensation office; the ordinary deadline of 30 January is a Saturday in 2027 and moves to the next working day (DP no. 2077)",
+        "de": "AHV/IV/EO/ALV: Einreichung der Lohnmeldung 2026 bei der Ausgleichskasse; die ordentliche Frist vom 30. Januar ist 2027 ein Samstag und verschiebt sich auf den nächsten Werktag (WBB Rz. 2077)"
+      },
+      "qui": {
+        "fr": "Employeurs",
+        "en": "Employers",
+        "de": "Arbeitgeber"
+      },
+      "base": {
+        "fr": "art. 36 al. 2 et 3 RAVS",
+        "en": "Art. 36 para. 2 and 3 RAVS",
+        "de": "Art. 36 Abs. 2 und 3 AHVV"
+      },
+      "source_url": "https://www.ahv-iv.ch/p/2.01.f",
+      "quote": "Les cotisations définitives sont fixées ultérieurement sur la base de votre déclaration de salaire, qui doit être remise à la caisse de compensation au plus tard le 30 janvier qui suit la fin de l’année de cotisation.",
+      "date_checked": "2027-01-02",
+      "preuve": "avs-declaration-salaires-2026"
+    },
+    {
+      "id": "ge-acomptes-escompte",
+      "date": "2027-02-10",
+      "zone": {
+        "fr": "Genève",
+        "en": "Geneva",
+        "de": "Genf"
+      },
+      "echeance": {
+        "fr": "Acomptes 2027 de l'impôt cantonal et communal : premier des douze paiements, ou paiement unique qui donne droit à l'escompte",
+        "en": "2027 instalments of cantonal and communal tax: first of twelve payments, or single payment that earns the discount",
+        "de": "Akontozahlungen 2027 der Kantons- und Gemeindesteuer: erste von zwölf Raten oder Einmalzahlung mit Skonto"
+      },
+      "qui": {
+        "fr": "Personnes physiques imposables à Genève ; les onze paiements suivants tombent le 10 de chaque mois, jusqu'au 10 janvier 2028",
+        "en": "Individuals taxable in Geneva; the eleven following payments fall on the 10th of each month, until 10 January 2028",
+        "de": "In Genf steuerpflichtige natürliche Personen; die elf folgenden Raten sind jeweils am 10. des Monats fällig, bis zum 10. Januar 2028"
+      },
+      "base": {
+        "fr": "art. 6 al. 1 et 2 et art. 7 LPGIP (rsGE D 3 18)",
+        "en": "Art. 6 para. 1 and 2 and Art. 7 LPGIP (rsGE D 3 18)",
+        "de": "Art. 6 Abs. 1 und 2 und Art. 7 LPGIP (rsGE D 3 18)"
+      },
+      "source_url": "https://www.ge.ch/paiement-impots/acomptes-bordereaux-factures-impots",
+      "quote": "en 12 fois, au plus tard le 10 de chacun des mois de février à janvier",
+      "date_checked": "2027-01-02",
+      "preuve": "ge-acomptes-pp-2027"
+    },
+    {
+      "id": "tva-t4-2026",
+      "date": "2027-02-28",
+      "zone": {
+        "fr": "Suisse",
+        "en": "Switzerland",
+        "de": "Schweiz"
+      },
+      "echeance": {
+        "fr": "TVA : décompte et paiement du 4e trimestre 2026",
+        "en": "VAT: return and payment for the 4th quarter of 2026",
+        "de": "MWST: Abrechnung und Zahlung für das 4. Quartal 2026"
+      },
+      "qui": {
+        "fr": "Assujettis à la TVA au décompte trimestriel",
+        "en": "VAT-registered businesses filing quarterly",
+        "de": "Steuerpflichtige mit vierteljährlicher Abrechnung"
+      },
+      "base": {
+        "fr": "art. 71 al. 1 et art. 86 al. 1 LTVA",
+        "en": "Art. 71 para. 1 and Art. 86 para. 1 LTVA",
+        "de": "Art. 71 Abs. 1 und Art. 86 Abs. 1 MWSTG"
+      },
+      "source_url": "https://www.estv.admin.ch/estv/fr/accueil/taxe-sur-la-valeur-ajoutee/decompter-tva/concordance-annuelle.html",
+      "quote": "Celui-ci se calcule en fonction de l’échéance de la période fiscale considérée (en règle générale 60 jours après la fin de la période fiscale ou le 28 février de l’année suivante)",
+      "date_checked": "2027-01-02",
+      "preuve": "tva-t4-2026"
+    },
+    {
+      "id": "tva-annuel-2026",
+      "date": "2027-02-28",
+      "zone": {
+        "fr": "Suisse",
+        "en": "Switzerland",
+        "de": "Schweiz"
+      },
+      "echeance": {
+        "fr": "TVA : remise et paiement du décompte annuel 2026",
+        "en": "VAT: filing and payment of the 2026 annual return",
+        "de": "MWST: Einreichung und Zahlung der Jahresabrechnung 2026"
+      },
+      "qui": {
+        "fr": "Assujettis à la TVA au décompte annuel",
+        "en": "VAT-registered businesses filing annually",
+        "de": "Steuerpflichtige mit jährlicher Abrechnung"
+      },
+      "base": {
+        "fr": "art. 35 al. 1bis let. b et art. 35a LTVA",
+        "en": "Art. 35 para. 1bis let. b and Art. 35a LTVA",
+        "de": "Art. 35 Abs. 1bis Bst. b und Art. 35a MWSTG"
+      },
+      "source_url": "https://www.estv.admin.ch/estv/fr/accueil/taxe-sur-la-valeur-ajoutee/decompter-tva/modifications-tva-2025/decompte-annuel.html",
+      "quote": "Le décompte annuel doit être remis et payé avant la fin février de l'année suivante.",
+      "date_checked": "2027-01-02",
+      "preuve": "tva-decompte-annuel-2026"
+    },
+    {
+      "id": "tva-demande-annuel",
+      "date": "2027-02-28",
+      "zone": {
+        "fr": "Suisse",
+        "en": "Switzerland",
+        "de": "Schweiz"
+      },
+      "echeance": {
+        "fr": "TVA : dernier jour pour demander le décompte annuel à partir de 2027 (assujettis déjà inscrits)",
+        "en": "VAT: last day to apply for annual filing from 2027 (taxable persons already registered)",
+        "de": "MWST: letzter Tag für den Antrag auf jährliche Abrechnung ab 2027 (bereits eingetragene steuerpflichtige Personen)"
+      },
+      "qui": {
+        "fr": "Assujettis à la TVA qui remplissent les conditions du décompte annuel",
+        "en": "VAT-registered businesses that meet the conditions for annual filing",
+        "de": "Steuerpflichtige, die die Voraussetzungen der jährlichen Abrechnung erfüllen"
+      },
+      "base": {
+        "fr": "art. 76b al. 1 OTVA",
+        "en": "Art. 76b para. 1 OTVA",
+        "de": "Art. 76b Abs. 1 MWSTV"
+      },
+      "source_url": "https://www.estv.admin.ch/estv/fr/accueil/taxe-sur-la-valeur-ajoutee/decompter-tva/modifications-tva-2025/decompte-annuel.html",
+      "quote": "La demande doit être déposée sur l'ePortal au plus tard 60 jours après le début de la période fiscale (fin février).",
+      "date_checked": "2027-01-02",
+      "preuve": "tva-demande-decompte-annuel-2027"
+    },
+    {
+      "id": "vd-certificats-salaire",
+      "date": "2027-02-28",
+      "zone": {
+        "fr": "Vaud",
+        "en": "Vaud",
+        "de": "Waadt"
+      },
+      "echeance": {
+        "fr": "Envoi à l'administration cantonale des impôts d'un exemplaire des certificats de salaire 2026",
+        "en": "A copy of each 2026 salary certificate due at the cantonal tax administration",
+        "de": "Einreichung je eines Exemplars der Lohnausweise 2026 bei der kantonalen Steuerverwaltung"
+      },
+      "qui": {
+        "fr": "Employeurs de salariés contribuables dans le canton de Vaud",
+        "en": "Employers of employees who are taxpayers in the canton of Vaud",
+        "de": "Arbeitgeber von im Kanton Waadt steuerpflichtigen Arbeitnehmenden"
+      },
+      "base": {
+        "fr": "art. 179 al. 1 let. d LI (BLV 642.11)",
+        "en": "Art. 179 para. 1 let. d LI (BLV 642.11)",
+        "de": "Art. 179 Abs. 1 Bst. d LI (BLV 642.11)"
+      },
+      "source_url": "https://www.vd.ch/etat-droit-finances/impots/pour-les-employeurs/certificat-de-salaire-attestation-de-rentes",
+      "quote": "Le délai pour envoyer le certificat de salaire et attestation de rentes expire au 28 février de l'année qui suit la période fiscale.",
+      "date_checked": "2027-01-02",
+      "preuve": "vd-certificats-salaire-2026"
+    },
+    {
+      "id": "vd-attestation-ear",
+      "date": "2027-02-28",
+      "zone": {
+        "fr": "Vaud",
+        "en": "Vaud",
+        "de": "Waadt"
+      },
+      "echeance": {
+        "fr": "Première transmission de l'attestation de l'employeur sur les données salariales 2026 destinées à l'échange automatique de renseignements",
+        "en": "First filing of the employer's statement of 2026 salary data for the automatic exchange of information",
+        "de": "Erste Übermittlung der Arbeitgeberbescheinigung über die Lohndaten 2026 für den automatischen Informationsaustausch"
+      },
+      "qui": {
+        "fr": "Employeurs vaudois de travailleurs visés par un accord fiscal international qui prévoit cet échange",
+        "en": "Vaud employers of workers covered by an international tax agreement providing for this exchange",
+        "de": "Waadtländer Arbeitgeber von Arbeitnehmenden, für die ein internationales Steuerabkommen diesen Austausch vorsieht"
+      },
+      "base": {
+        "fr": "art. 129 al. 1 let. e LIFD",
+        "en": "Art. 129 para. 1 let. e LIFD",
+        "de": "Art. 129 Abs. 1 Bst. e DBG"
+      },
+      "source_url": "https://www.vd.ch/etat-droit-finances/impots/impot-a-la-source-pour-les-employeurs-et-les-personnes-imposees-a-la-source/attestation-de-lemployeur-/-donnees-salariales-destinees-a-lear",
+      "quote": "Quel que soit le mode de transmission utilisé, l’employeur dispose d’un délai au 28 février de l’année qui suit la période fiscale concernée pour transmettre l’attestation à l’ACI. La première transmission interviendra d’ici au 28 février 2027 pour les données relatives à l’année 2026.",
+      "date_checked": "2027-01-02",
+      "preuve": "vd-attestation-ear-2026"
+    },
+    {
+      "id": "ifd-echeance",
+      "date": "2027-03-01",
+      "zone": {
+        "fr": "Suisse",
+        "en": "Switzerland",
+        "de": "Schweiz"
+      },
+      "echeance": {
+        "fr": "Impôt fédéral direct 2026 : terme général d'échéance ; l'impôt se paie dans les 30 jours qui suivent",
+        "en": "Direct federal tax 2026: general due date; the tax is payable within the following 30 days",
+        "de": "Direkte Bundessteuer 2026: allgemeiner Fälligkeitstermin; die Steuer ist innert 30 Tagen danach zu zahlen"
+      },
+      "qui": {
+        "fr": "Contribuables dont l'année fiscale 2026 est l'année civile",
+        "en": "Taxpayers whose 2026 tax year is the calendar year",
+        "de": "Steuerpflichtige, deren Steuerjahr 2026 dem Kalenderjahr entspricht"
+      },
+      "base": {
+        "fr": "art. 1 al. 1 de l'ordonnance du DFF (RS 642.124) ; art. 163 al. 1 LIFD",
+        "en": "Art. 1 para. 1 of the FDF ordinance (RS 642.124); Art. 163 para. 1 LIFD",
+        "de": "Art. 1 Abs. 1 der Verordnung des EFD (SR 642.124); Art. 163 Abs. 1 DBG"
+      },
+      "source_url": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/717_717_717/20220101/fr/html/fedlex-data-admin-ch-eli-cc-1993-717_717_717-20220101-fr-html-6.html",
+      "quote": "Le terme général d’échéance est fixé au 1 er mars de l’année civile qui suit l’année fiscale.",
+      "date_checked": "2027-01-02",
+      "preuve": "ifd-echeance-generale-2026"
+    },
+    {
+      "id": "vd-declaration-pp",
+      "date": "2027-03-15",
+      "zone": {
+        "fr": "Vaud",
+        "en": "Vaud",
+        "de": "Waadt"
+      },
+      "echeance": {
+        "fr": "Déclaration d'impôt 2026 des personnes physiques : délai légal de dépôt ; un délai de tolérance court jusqu'au 30 juin",
+        "en": "2026 tax return for individuals: statutory filing date; a tolerance period runs until 30 June",
+        "de": "Steuererklärung 2026 der natürlichen Personen: gesetzliche Einreichungsfrist; eine Toleranzfrist läuft bis zum 30. Juni"
+      },
+      "qui": {
+        "fr": "Personnes physiques contribuables dans le canton de Vaud",
+        "en": "Individuals who are taxpayers in the canton of Vaud",
+        "de": "Im Kanton Waadt steuerpflichtige natürliche Personen"
+      },
+      "base": {
+        "fr": "art. 173 à 175 LI (BLV 642.11)",
+        "en": "Art. 173 to 175 LI (BLV 642.11)",
+        "de": "Art. 173 bis 175 LI (BLV 642.11)"
+      },
+      "source_url": "https://www.vd.ch/etat-droit-finances/impots/impots-pour-les-individus/demander-un-delai-pour-deposer-ma-declaration-dimpot",
+      "quote": "Le délai légal pour déposer votre déclaration d'impôt est fixé au 15 mars . Les contribuables disposent toutefois d’un délai de tolérance au 30 juin. Il est également possible de demander sans frais un délai supplémentaire pour déposer la déclaration d’impôt.",
+      "date_checked": "2027-01-02",
+      "preuve": "vd-declaration-pp-2026"
+    },
+    {
+      "id": "ge-declaration-pp",
+      "date": "2027-03-31",
+      "zone": {
+        "fr": "Genève",
+        "en": "Geneva",
+        "de": "Genf"
+      },
+      "echeance": {
+        "fr": "Déclaration fiscale 2026 des personnes physiques : délai initial de dépôt",
+        "en": "2026 tax return for individuals: initial filing date",
+        "de": "Steuererklärung 2026 der natürlichen Personen: ordentliche Einreichungsfrist"
+      },
+      "qui": {
+        "fr": "Personnes physiques imposables à Genève",
+        "en": "Individuals taxable in Geneva",
+        "de": "In Genf steuerpflichtige natürliche Personen"
+      },
+      "base": {
+        "fr": "art. 27 LPFisc (rsGE D 3 17)",
+        "en": "Art. 27 LPFisc (rsGE D 3 17)",
+        "de": "Art. 27 LPFisc (rsGE D 3 17)"
+      },
+      "source_url": "https://www.ge.ch/remplir-ma-declaration-impot-tant-que-particulier/demander-delai-ma-declaration-impot",
+      "quote": "Le délai initial est le 31 mars de l'année en cours.",
+      "date_checked": "2027-01-02",
+      "preuve": "ge-declaration-pp-2026"
+    },
+    {
+      "id": "ge-terme-general",
+      "date": "2027-03-31",
+      "zone": {
+        "fr": "Genève",
+        "en": "Geneva",
+        "de": "Genf"
+      },
+      "echeance": {
+        "fr": "Impôts cantonaux et communaux 2026 des personnes physiques : terme général d'échéance",
+        "en": "Cantonal and communal taxes 2026 for individuals: general due date",
+        "de": "Kantons- und Gemeindesteuern 2026 der natürlichen Personen: allgemeiner Fälligkeitstermin"
+      },
+      "qui": {
+        "fr": "Personnes physiques imposables à Genève",
+        "en": "Individuals taxable in Geneva",
+        "de": "In Genf steuerpflichtige natürliche Personen"
+      },
+      "base": {
+        "fr": "art. 12 al. 1 LPGIP (rsGE D 3 18)",
+        "en": "Art. 12 para. 1 LPGIP (rsGE D 3 18)",
+        "de": "Art. 12 Abs. 1 LPGIP (rsGE D 3 18)"
+      },
+      "source_url": "https://silgeneve.ch/legis/program/books/rsg/htm/rsg_d3_18.htm",
+      "quote": "Les impôts périodiques des personnes physiques sont échus le 31 mars de l'année civile qui suit l'année fiscale.",
+      "date_checked": "2027-01-02",
+      "preuve": "ge-terme-general-echeance-icc-2026"
+    },
+    {
+      "id": "vd-terme-general",
+      "date": "2027-03-31",
+      "zone": {
+        "fr": "Vaud",
+        "en": "Vaud",
+        "de": "Waadt"
+      },
+      "echeance": {
+        "fr": "Impôts 2026 des personnes physiques : terme général d'échéance ; un intérêt compensatoire est dû si les acomptes payés ne couvrent pas l'impôt",
+        "en": "2026 taxes for individuals: general due date; compensatory interest is owed if the instalments paid do not cover the tax",
+        "de": "Steuern 2026 der natürlichen Personen: allgemeiner Fälligkeitstermin; ein Ausgleichszins ist geschuldet, wenn die bezahlten Raten die Steuer nicht decken"
+      },
+      "qui": {
+        "fr": "Personnes physiques contribuables dans le canton de Vaud",
+        "en": "Individuals who are taxpayers in the canton of Vaud",
+        "de": "Im Kanton Waadt steuerpflichtige natürliche Personen"
+      },
+      "base": {
+        "fr": "Administration cantonale des impôts du canton de Vaud, « Payer mes impôts »",
+        "en": "Vaud cantonal tax administration, “Payer mes impôts” page",
+        "de": "Kantonale Steuerverwaltung Waadt, Seite «Payer mes impôts»"
+      },
+      "source_url": "https://www.vd.ch/etat-droit-finances/impots/impots-pour-les-individus/payer-mes-impots",
+      "quote": "Lorsque les tranches payées (acomptes) se révèlent insuffisantes pour couvrir l'impôt dû au terme général d'échéance (31 mars), un intérêt compensatoire est dû en faveur de l'Etat.",
+      "date_checked": "2027-01-02",
+      "preuve": "vd-terme-general-echeance-2026"
+    },
+    {
+      "id": "avs-acomptes-04",
+      "date": "2027-04-10",
+      "zone": {
+        "fr": "Suisse",
+        "en": "Switzerland",
+        "de": "Schweiz"
+      },
+      "echeance": {
+        "fr": "AVS/AI/APG/AC : paiement des acomptes de cotisations du 1er trimestre 2027 (employeurs au paiement trimestriel) ; au paiement mensuel, l'échéance tombe le 10 de chaque mois",
+        "en": "AVS/AI/APG/AC: payment of contribution instalments for the 1st quarter of 2027 (employers paying quarterly); employers paying monthly owe them on the 10th of every month",
+        "de": "AHV/IV/EO/ALV: Zahlung der Akontobeiträge für das 1. Quartal 2027 (Arbeitgeber mit vierteljährlicher Zahlung); bei monatlicher Zahlung jeweils am 10. des Monats"
+      },
+      "qui": {
+        "fr": "Employeurs ; paiement trimestriel si la masse salariale annuelle ne dépasse pas CHF 200 000, mensuel au-delà",
+        "en": "Employers; quarterly if annual payroll does not exceed CHF 200,000, monthly above that",
+        "de": "Arbeitgeber; vierteljährlich bei einer jährlichen Lohnsumme bis CHF 200 000, darüber monatlich"
+      },
+      "base": {
+        "fr": "art. 34 al. 1 let. a et al. 3 RAVS",
+        "en": "Art. 34 para. 1 let. a and para. 3 RAVS",
+        "de": "Art. 34 Abs. 1 Bst. a und Abs. 3 AHVV"
+      },
+      "source_url": "https://www.ahv-iv.ch/p/2.01.f",
+      "quote": "Vous devez payer les cotisations trimestriellement lorsque la somme annuelle des salaires ne dépasse pas 200 000 francs et mensuellement lorsqu’elle est supérieure à ce montant. Le dernier délai de paiement est toujours le 10e jour qui suit respectivement la fin du trimestre ou la fin du mois.",
+      "date_checked": "2027-01-02",
+      "preuve": "avs-cotisations-trimestrielles-2027"
+    },
+    {
+      "id": "ge-declaration-pm",
+      "date": "2027-04-30",
+      "zone": {
+        "fr": "Genève",
+        "en": "Geneva",
+        "de": "Genf"
+      },
+      "echeance": {
+        "fr": "Déclaration fiscale 2026 des entreprises dont les comptes sont bouclés au 31 décembre",
+        "en": "2026 tax return for businesses with a 31 December year-end",
+        "de": "Steuererklärung 2026 der Unternehmen mit Abschluss per 31. Dezember"
+      },
+      "qui": {
+        "fr": "Sociétés, associations et fondations imposables à Genève",
+        "en": "Companies, associations and foundations taxable in Geneva",
+        "de": "In Genf steuerpflichtige Gesellschaften, Vereine und Stiftungen"
+      },
+      "base": {
+        "fr": "art. 27 LPFisc (rsGE D 3 17)",
+        "en": "Art. 27 LPFisc (rsGE D 3 17)",
+        "de": "Art. 27 LPFisc (rsGE D 3 17)"
+      },
+      "source_url": "https://www.ge.ch/remplir-declaration-fiscale-mon-entreprise/demander-delai-declaration-mon-entreprise",
+      "quote": "Si vous bouclez les comptes de votre entreprise le 31 décembre, vous devez normalement faire parvenir la déclaration fiscale de votre entreprise à l'administration fiscale avant le 30 avril de l'année suivante.",
+      "date_checked": "2027-01-02",
+      "preuve": "ge-declaration-pm-2026"
+    },
+    {
+      "id": "tva-acompte-1",
+      "date": "2027-05-30",
+      "zone": {
+        "fr": "Suisse",
+        "en": "Switzerland",
+        "de": "Schweiz"
+      },
+      "echeance": {
+        "fr": "TVA : premier acompte 2027 en cas de décompte annuel (méthode effective et taux forfaitaires)",
+        "en": "VAT: first instalment for 2027 under annual filing (effective method and flat tax rates)",
+        "de": "MWST: erste Rate 2027 bei jährlicher Abrechnung (effektive Methode und Pauschalsteuersätze)"
+      },
+      "qui": {
+        "fr": "Assujettis à la TVA au décompte annuel",
+        "en": "VAT-registered businesses filing annually",
+        "de": "Steuerpflichtige mit jährlicher Abrechnung"
+      },
+      "base": {
+        "fr": "art. 86a LTVA",
+        "en": "Art. 86a LTVA",
+        "de": "Art. 86a MWSTG"
+      },
+      "source_url": "https://www.estv.admin.ch/estv/fr/accueil/taxe-sur-la-valeur-ajoutee/decompter-tva/modifications-tva-2025/decompte-annuel.html",
+      "quote": "L’échéance des acomptes à la méthode effective et aux taux forfaitaires est fixée au 30 mai, au 30 août et au 30 novembre. L’échéance de l’acompte à la méthode des taux de la dette fiscale nette est fixée au 30 août.",
+      "date_checked": "2027-01-02",
+      "preuve": "tva-acomptes-decompte-annuel-2027"
+    },
+    {
+      "id": "tva-t1-2027",
+      "date": "2027-05-31",
+      "zone": {
+        "fr": "Suisse",
+        "en": "Switzerland",
+        "de": "Schweiz"
+      },
+      "echeance": {
+        "fr": "TVA : décompte et paiement du 1er trimestre 2027",
+        "en": "VAT: return and payment for the 1st quarter of 2027",
+        "de": "MWST: Abrechnung und Zahlung für das 1. Quartal 2027"
+      },
+      "qui": {
+        "fr": "Assujettis à la TVA au décompte trimestriel",
+        "en": "VAT-registered businesses filing quarterly",
+        "de": "Steuerpflichtige mit vierteljährlicher Abrechnung"
+      },
+      "base": {
+        "fr": "art. 71 al. 1 et art. 86 al. 1 LTVA",
+        "en": "Art. 71 para. 1 and Art. 86 para. 1 LTVA",
+        "de": "Art. 71 Abs. 1 und Art. 86 Abs. 1 MWSTG"
+      },
+      "source_url": "https://www.estv.admin.ch/fr/payer-la-tva",
+      "quote": "1 er trimestre (échéance au 31 mai) parvient à l'AFC le 15 mai.",
+      "date_checked": "2027-01-02",
+      "preuve": "tva-t1-2027"
+    },
+    {
+      "id": "co-assemblee-generale",
+      "date": "2027-06-30",
+      "zone": {
+        "fr": "Suisse",
+        "en": "Switzerland",
+        "de": "Schweiz"
+      },
+      "echeance": {
+        "fr": "Assemblée générale ordinaire qui approuve les comptes 2026, pour un exercice clos le 31 décembre 2026",
+        "en": "Annual general meeting approving the 2026 accounts, for a financial year ended 31 December 2026",
+        "de": "Ordentliche Generalversammlung zur Genehmigung der Jahresrechnung 2026, bei Abschluss per 31. Dezember 2026"
+      },
+      "qui": {
+        "fr": "Sociétés anonymes",
+        "en": "Companies limited by shares (SA)",
+        "de": "Aktiengesellschaften"
+      },
+      "base": {
+        "fr": "art. 699 al. 2 CO",
+        "en": "Art. 699 para. 2 CO",
+        "de": "Art. 699 Abs. 2 OR"
+      },
+      "source_url": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/27/317_321_377/20261001/fr/html/fedlex-data-admin-ch-eli-cc-27-317_321_377-20261001-fr-html-5.html",
+      "quote": "L’assemblée générale ordinaire a lieu chaque année dans les six mois qui suivent la clôture de l’exercice.",
+      "date_checked": "2027-01-02",
+      "preuve": "co-assemblee-generale-2026"
+    },
+    {
+      "id": "vd-declaration-pp-tolerance",
+      "date": "2027-06-30",
+      "zone": {
+        "fr": "Vaud",
+        "en": "Vaud",
+        "de": "Waadt"
+      },
+      "echeance": {
+        "fr": "Déclaration d'impôt 2026 des personnes physiques : fin du délai de tolérance",
+        "en": "2026 tax return for individuals: end of the tolerance period",
+        "de": "Steuererklärung 2026 der natürlichen Personen: Ende der Toleranzfrist"
+      },
+      "qui": {
+        "fr": "Personnes physiques contribuables dans le canton de Vaud",
+        "en": "Individuals who are taxpayers in the canton of Vaud",
+        "de": "Im Kanton Waadt steuerpflichtige natürliche Personen"
+      },
+      "base": {
+        "fr": "art. 173 à 175 LI (BLV 642.11)",
+        "en": "Art. 173 to 175 LI (BLV 642.11)",
+        "de": "Art. 173 bis 175 LI (BLV 642.11)"
+      },
+      "source_url": "https://www.vd.ch/etat-droit-finances/impots/impots-pour-les-individus/demander-un-delai-pour-deposer-ma-declaration-dimpot",
+      "quote": "Le délai légal pour déposer votre déclaration d'impôt est fixé au 15 mars . Les contribuables disposent toutefois d’un délai de tolérance au 30 juin. Il est également possible de demander sans frais un délai supplémentaire pour déposer la déclaration d’impôt.",
+      "date_checked": "2027-01-02",
+      "preuve": "vd-declaration-pp-2026"
+    },
+    {
+      "id": "avs-acomptes-07",
+      "date": "2027-07-10",
+      "zone": {
+        "fr": "Suisse",
+        "en": "Switzerland",
+        "de": "Schweiz"
+      },
+      "echeance": {
+        "fr": "AVS/AI/APG/AC : paiement des acomptes de cotisations du 2e trimestre 2027 (employeurs au paiement trimestriel) ; au paiement mensuel, l'échéance tombe le 10 de chaque mois",
+        "en": "AVS/AI/APG/AC: payment of contribution instalments for the 2nd quarter of 2027 (employers paying quarterly); employers paying monthly owe them on the 10th of every month",
+        "de": "AHV/IV/EO/ALV: Zahlung der Akontobeiträge für das 2. Quartal 2027 (Arbeitgeber mit vierteljährlicher Zahlung); bei monatlicher Zahlung jeweils am 10. des Monats"
+      },
+      "qui": {
+        "fr": "Employeurs ; paiement trimestriel si la masse salariale annuelle ne dépasse pas CHF 200 000, mensuel au-delà",
+        "en": "Employers; quarterly if annual payroll does not exceed CHF 200,000, monthly above that",
+        "de": "Arbeitgeber; vierteljährlich bei einer jährlichen Lohnsumme bis CHF 200 000, darüber monatlich"
+      },
+      "base": {
+        "fr": "art. 34 al. 1 let. a et al. 3 RAVS",
+        "en": "Art. 34 para. 1 let. a and para. 3 RAVS",
+        "de": "Art. 34 Abs. 1 Bst. a und Abs. 3 AHVV"
+      },
+      "source_url": "https://www.ahv-iv.ch/p/2.01.f",
+      "quote": "Vous devez payer les cotisations trimestriellement lorsque la somme annuelle des salaires ne dépasse pas 200 000 francs et mensuellement lorsqu’elle est supérieure à ce montant. Le dernier délai de paiement est toujours le 10e jour qui suit respectivement la fin du trimestre ou la fin du mois.",
+      "date_checked": "2027-01-02",
+      "preuve": "avs-cotisations-trimestrielles-2027"
+    },
+    {
+      "id": "tva-t2-2027",
+      "date": "2027-08-29",
+      "zone": {
+        "fr": "Suisse",
+        "en": "Switzerland",
+        "de": "Schweiz"
+      },
+      "echeance": {
+        "fr": "TVA : décompte et paiement du 2e trimestre 2027 (date calculée : 60 jours après le 30 juin 2027)",
+        "en": "VAT: return and payment for the 2nd quarter of 2027 (calculated date: 60 days after 30 June 2027)",
+        "de": "MWST: Abrechnung und Zahlung für das 2. Quartal 2027 (berechnetes Datum: 60 Tage nach dem 30. Juni 2027)"
+      },
+      "qui": {
+        "fr": "Assujettis à la TVA au décompte trimestriel",
+        "en": "VAT-registered businesses filing quarterly",
+        "de": "Steuerpflichtige mit vierteljährlicher Abrechnung"
+      },
+      "base": {
+        "fr": "art. 71 al. 1 et art. 86 al. 1 LTVA",
+        "en": "Art. 71 para. 1 and Art. 86 para. 1 LTVA",
+        "de": "Art. 71 Abs. 1 und Art. 86 Abs. 1 MWSTG"
+      },
+      "source_url": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/615/20250331/fr/html/fedlex-data-admin-ch-eli-cc-2009-615-20250331-fr-html-7.html",
+      "quote": "L’assujetti est tenu de remettre spontanément le décompte de la créance fiscale à l’AFC, en la forme prescrite, dans les 60 jours qui suivent l’expiration de la période de décompte.",
+      "date_checked": "2027-01-02",
+      "preuve": "tva-t2-2027"
+    },
+    {
+      "id": "tva-acompte-2",
+      "date": "2027-08-30",
+      "zone": {
+        "fr": "Suisse",
+        "en": "Switzerland",
+        "de": "Schweiz"
+      },
+      "echeance": {
+        "fr": "TVA : deuxième acompte 2027 en cas de décompte annuel (seul acompte pour la méthode des taux de la dette fiscale nette)",
+        "en": "VAT: second instalment for 2027 under annual filing (the only instalment under the net tax rate method)",
+        "de": "MWST: zweite Rate 2027 bei jährlicher Abrechnung (einzige Rate bei der Saldosteuersatzmethode)"
+      },
+      "qui": {
+        "fr": "Assujettis à la TVA au décompte annuel",
+        "en": "VAT-registered businesses filing annually",
+        "de": "Steuerpflichtige mit jährlicher Abrechnung"
+      },
+      "base": {
+        "fr": "art. 86a LTVA",
+        "en": "Art. 86a LTVA",
+        "de": "Art. 86a MWSTG"
+      },
+      "source_url": "https://www.estv.admin.ch/estv/fr/accueil/taxe-sur-la-valeur-ajoutee/decompter-tva/modifications-tva-2025/decompte-annuel.html",
+      "quote": "L’échéance des acomptes à la méthode effective et aux taux forfaitaires est fixée au 30 mai, au 30 août et au 30 novembre. L’échéance de l’acompte à la méthode des taux de la dette fiscale nette est fixée au 30 août.",
+      "date_checked": "2027-01-02",
+      "preuve": "tva-acomptes-decompte-annuel-2027"
+    },
+    {
+      "id": "avs-acomptes-10",
+      "date": "2027-10-10",
+      "zone": {
+        "fr": "Suisse",
+        "en": "Switzerland",
+        "de": "Schweiz"
+      },
+      "echeance": {
+        "fr": "AVS/AI/APG/AC : paiement des acomptes de cotisations du 3e trimestre 2027 (employeurs au paiement trimestriel) ; au paiement mensuel, l'échéance tombe le 10 de chaque mois",
+        "en": "AVS/AI/APG/AC: payment of contribution instalments for the 3rd quarter of 2027 (employers paying quarterly); employers paying monthly owe them on the 10th of every month",
+        "de": "AHV/IV/EO/ALV: Zahlung der Akontobeiträge für das 3. Quartal 2027 (Arbeitgeber mit vierteljährlicher Zahlung); bei monatlicher Zahlung jeweils am 10. des Monats"
+      },
+      "qui": {
+        "fr": "Employeurs ; paiement trimestriel si la masse salariale annuelle ne dépasse pas CHF 200 000, mensuel au-delà",
+        "en": "Employers; quarterly if annual payroll does not exceed CHF 200,000, monthly above that",
+        "de": "Arbeitgeber; vierteljährlich bei einer jährlichen Lohnsumme bis CHF 200 000, darüber monatlich"
+      },
+      "base": {
+        "fr": "art. 34 al. 1 let. a et al. 3 RAVS",
+        "en": "Art. 34 para. 1 let. a and para. 3 RAVS",
+        "de": "Art. 34 Abs. 1 Bst. a und Abs. 3 AHVV"
+      },
+      "source_url": "https://www.ahv-iv.ch/p/2.01.f",
+      "quote": "Vous devez payer les cotisations trimestriellement lorsque la somme annuelle des salaires ne dépasse pas 200 000 francs et mensuellement lorsqu’elle est supérieure à ce montant. Le dernier délai de paiement est toujours le 10e jour qui suit respectivement la fin du trimestre ou la fin du mois.",
+      "date_checked": "2027-01-02",
+      "preuve": "avs-cotisations-trimestrielles-2027"
+    },
+    {
+      "id": "tva-t3-2027",
+      "date": "2027-11-29",
+      "zone": {
+        "fr": "Suisse",
+        "en": "Switzerland",
+        "de": "Schweiz"
+      },
+      "echeance": {
+        "fr": "TVA : décompte et paiement du 3e trimestre 2027 (date calculée : 60 jours après le 30 septembre 2027)",
+        "en": "VAT: return and payment for the 3rd quarter of 2027 (calculated date: 60 days after 30 September 2027)",
+        "de": "MWST: Abrechnung und Zahlung für das 3. Quartal 2027 (berechnetes Datum: 60 Tage nach dem 30. September 2027)"
+      },
+      "qui": {
+        "fr": "Assujettis à la TVA au décompte trimestriel",
+        "en": "VAT-registered businesses filing quarterly",
+        "de": "Steuerpflichtige mit vierteljährlicher Abrechnung"
+      },
+      "base": {
+        "fr": "art. 71 al. 1 et art. 86 al. 1 LTVA",
+        "en": "Art. 71 para. 1 and Art. 86 para. 1 LTVA",
+        "de": "Art. 71 Abs. 1 und Art. 86 Abs. 1 MWSTG"
+      },
+      "source_url": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/615/20250331/fr/html/fedlex-data-admin-ch-eli-cc-2009-615-20250331-fr-html-7.html",
+      "quote": "L’assujetti doit acquitter la créance fiscale née pendant une période de décompte dans les 60 jours qui suivent la fin de cette période.",
+      "date_checked": "2027-01-02",
+      "preuve": "tva-t3-2027"
+    },
+    {
+      "id": "tva-acompte-3",
+      "date": "2027-11-30",
+      "zone": {
+        "fr": "Suisse",
+        "en": "Switzerland",
+        "de": "Schweiz"
+      },
+      "echeance": {
+        "fr": "TVA : troisième acompte 2027 en cas de décompte annuel (méthode effective et taux forfaitaires)",
+        "en": "VAT: third instalment for 2027 under annual filing (effective method and flat tax rates)",
+        "de": "MWST: dritte Rate 2027 bei jährlicher Abrechnung (effektive Methode und Pauschalsteuersätze)"
+      },
+      "qui": {
+        "fr": "Assujettis à la TVA au décompte annuel",
+        "en": "VAT-registered businesses filing annually",
+        "de": "Steuerpflichtige mit jährlicher Abrechnung"
+      },
+      "base": {
+        "fr": "art. 86a LTVA",
+        "en": "Art. 86a LTVA",
+        "de": "Art. 86a MWSTG"
+      },
+      "source_url": "https://www.estv.admin.ch/estv/fr/accueil/taxe-sur-la-valeur-ajoutee/decompter-tva/modifications-tva-2025/decompte-annuel.html",
+      "quote": "L’échéance des acomptes à la méthode effective et aux taux forfaitaires est fixée au 30 mai, au 30 août et au 30 novembre. L’échéance de l’acompte à la méthode des taux de la dette fiscale nette est fixée au 30 août.",
+      "date_checked": "2027-01-02",
+      "preuve": "tva-acomptes-decompte-annuel-2027"
+    },
+    {
+      "id": "pilier-3a",
+      "date": "2027-12-31",
+      "zone": {
+        "fr": "Suisse",
+        "en": "Switzerland",
+        "de": "Schweiz"
+      },
+      "echeance": {
+        "fr": "Pilier 3a : dernier jour où la cotisation 2027 doit être créditée sur le compte de prévoyance pour être déduite en 2027",
+        "en": "Pillar 3a: last day for the 2027 contribution to be credited to the pension account to be deductible for 2027",
+        "de": "Säule 3a: letzter Tag, an dem der Beitrag 2027 dem Vorsorgekonto gutgeschrieben sein muss, um 2027 abziehbar zu sein"
+      },
+      "qui": {
+        "fr": "Salariés et indépendants qui cotisent au pilier 3a",
+        "en": "Employees and self-employed people who pay into pillar 3a",
+        "de": "Arbeitnehmende und Selbstständigerwerbende mit Säule 3a"
+      },
+      "base": {
+        "fr": "art. 7 al. 1 OPP 3",
+        "en": "Art. 7 para. 1 OPP 3",
+        "de": "Art. 7 Abs. 1 BVV 3"
+      },
+      "source_url": "https://www.bsv.admin.ch/fr/votre-cotisation-au-3e-pilier",
+      "quote": "celui-ci doit être crédité sur votre compte de pilier 3a au plus tard le 31 décembre de l'année en cours afin que la déduction puisse être prise en compte fiscalement pour la même année.",
+      "date_checked": "2027-01-02",
+      "preuve": "pilier-3a-2027"
+    }
+  ]
+}

@@ -1,0 +1,413 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Justeo//Calendrier fiscal et social 2027//FR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Tax and social insurance calendar 2027\, Geneva and Vaud (Just
+ eo)
+BEGIN:VEVENT
+UID:avs-acomptes-01-20270110@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:AVS/AI/APG/AC: payment of contribution instalments for the 4th quar
+ ter of 2026 (employers paying quarterly)\; employers paying monthly owe th
+ em on the 10th of every month
+DESCRIPTION:Who: Employers\; quarterly if annual payroll does not exceed CH
+ F 200\,000\, monthly above that\nLegal basis: Art. 34 para. 1 let. a and p
+ ara. 3 RAVS\nOfficial source: https://www.ahv-iv.ch/p/2.01.f
+URL:https://www.ahv-iv.ch/p/2.01.f
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lpp-versement-20270131@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:BVG: last day to transfer the employer's and employees' 2026 contri
+ butions to the pension fund\; the pension fund's regulations may set earli
+ er dates
+DESCRIPTION:Who: Employers affiliated to a pension fund\nLegal basis: Art. 
+ 66 para. 4 LPP\nOfficial source: https://www.fedlex.admin.ch/filestore/fed
+ lex.data.admin.ch/eli/cc/1983/797_797_797/20270101/fr/html/fedlex-data-adm
+ in-ch-eli-cc-1983-797_797_797-20270101-fr-html-3.html
+URL:https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/
+ 797_797_797/20270101/fr/html/fedlex-data-admin-ch-eli-cc-1983-797_797_797-
+ 20270101-fr-html-3.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ge-impot-source-annuel-20270131@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Tax at source 2026: payment of any balance still due
+DESCRIPTION:Who: Employers deducting tax at source in Geneva\nLegal basis: 
+ Geneva Cantonal Tax Administration\, directives on tax at source 2027\, no
+ . 7.4\nOfficial source: https://www.ge.ch/document/45804/annexe/file/84529
+ 8
+URL:https://www.ge.ch/document/45804/annexe/file/845298
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:avs-declaration-salaires-20270201@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:AVS/AI/APG/AC: 2026 salary declaration due at the compensation offi
+ ce\; the ordinary deadline of 30 January is a Saturday in 2027 and moves t
+ o the next working day (DP no. 2077)
+DESCRIPTION:Who: Employers\nLegal basis: Art. 36 para. 2 and 3 RAVS\nOffici
+ al source: https://www.ahv-iv.ch/p/2.01.f
+URL:https://www.ahv-iv.ch/p/2.01.f
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ge-acomptes-escompte-20270210@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:2027 instalments of cantonal and communal tax: first of twelve paym
+ ents\, or single payment that earns the discount
+DESCRIPTION:Who: Individuals taxable in Geneva\; the eleven following payme
+ nts fall on the 10th of each month\, until 10 January 2028\nLegal basis: A
+ rt. 6 para. 1 and 2 and Art. 7 LPGIP (rsGE D 3 18)\nOfficial source: https
+ ://www.ge.ch/paiement-impots/acomptes-bordereaux-factures-impots
+URL:https://www.ge.ch/paiement-impots/acomptes-bordereaux-factures-impots
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tva-t4-2026-20270228@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:VAT: return and payment for the 4th quarter of 2026
+DESCRIPTION:Who: VAT-registered businesses filing quarterly\nLegal basis: A
+ rt. 71 para. 1 and Art. 86 para. 1 LTVA\nOfficial source: https://www.estv
+ .admin.ch/estv/fr/accueil/taxe-sur-la-valeur-ajoutee/decompter-tva/concord
+ ance-annuelle.html
+URL:https://www.estv.admin.ch/estv/fr/accueil/taxe-sur-la-valeur-ajoutee/de
+ compter-tva/concordance-annuelle.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tva-annuel-2026-20270228@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:VAT: filing and payment of the 2026 annual return
+DESCRIPTION:Who: VAT-registered businesses filing annually\nLegal basis: Ar
+ t. 35 para. 1bis let. b and Art. 35a LTVA\nOfficial source: https://www.es
+ tv.admin.ch/estv/fr/accueil/taxe-sur-la-valeur-ajoutee/decompter-tva/modif
+ ications-tva-2025/decompte-annuel.html
+URL:https://www.estv.admin.ch/estv/fr/accueil/taxe-sur-la-valeur-ajoutee/de
+ compter-tva/modifications-tva-2025/decompte-annuel.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tva-demande-annuel-20270228@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:VAT: last day to apply for annual filing from 2027 (taxable persons
+  already registered)
+DESCRIPTION:Who: VAT-registered businesses that meet the conditions for ann
+ ual filing\nLegal basis: Art. 76b para. 1 OTVA\nOfficial source: https://w
+ ww.estv.admin.ch/estv/fr/accueil/taxe-sur-la-valeur-ajoutee/decompter-tva/
+ modifications-tva-2025/decompte-annuel.html
+URL:https://www.estv.admin.ch/estv/fr/accueil/taxe-sur-la-valeur-ajoutee/de
+ compter-tva/modifications-tva-2025/decompte-annuel.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vd-certificats-salaire-20270228@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:A copy of each 2026 salary certificate due at the cantonal tax admi
+ nistration
+DESCRIPTION:Who: Employers of employees who are taxpayers in the canton of 
+ Vaud\nLegal basis: Art. 179 para. 1 let. d LI (BLV 642.11)\nOfficial sourc
+ e: https://www.vd.ch/etat-droit-finances/impots/pour-les-employeurs/certif
+ icat-de-salaire-attestation-de-rentes
+URL:https://www.vd.ch/etat-droit-finances/impots/pour-les-employeurs/certif
+ icat-de-salaire-attestation-de-rentes
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vd-attestation-ear-20270228@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:First filing of the employer's statement of 2026 salary data for th
+ e automatic exchange of information
+DESCRIPTION:Who: Vaud employers of workers covered by an international tax 
+ agreement providing for this exchange\nLegal basis: Art. 129 para. 1 let. 
+ e LIFD\nOfficial source: https://www.vd.ch/etat-droit-finances/impots/impo
+ t-a-la-source-pour-les-employeurs-et-les-personnes-imposees-a-la-source/at
+ testation-de-lemployeur-/-donnees-salariales-destinees-a-lear
+URL:https://www.vd.ch/etat-droit-finances/impots/impot-a-la-source-pour-les
+ -employeurs-et-les-personnes-imposees-a-la-source/attestation-de-lemployeu
+ r-/-donnees-salariales-destinees-a-lear
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ifd-echeance-20270301@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Direct federal tax 2026: general due date\; the tax is payable with
+ in the following 30 days
+DESCRIPTION:Who: Taxpayers whose 2026 tax year is the calendar year\nLegal 
+ basis: Art. 1 para. 1 of the FDF ordinance (RS 642.124)\; Art. 163 para. 1
+  LIFD\nOfficial source: https://www.fedlex.admin.ch/filestore/fedlex.data.
+ admin.ch/eli/cc/1993/717_717_717/20220101/fr/html/fedlex-data-admin-ch-eli
+ -cc-1993-717_717_717-20220101-fr-html-6.html
+URL:https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/
+ 717_717_717/20220101/fr/html/fedlex-data-admin-ch-eli-cc-1993-717_717_717-
+ 20220101-fr-html-6.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vd-declaration-pp-20270315@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:2026 tax return for individuals: statutory filing date\; a toleranc
+ e period runs until 30 June
+DESCRIPTION:Who: Individuals who are taxpayers in the canton of Vaud\nLegal
+  basis: Art. 173 to 175 LI (BLV 642.11)\nOfficial source: https://www.vd.c
+ h/etat-droit-finances/impots/impots-pour-les-individus/demander-un-delai-p
+ our-deposer-ma-declaration-dimpot
+URL:https://www.vd.ch/etat-droit-finances/impots/impots-pour-les-individus/
+ demander-un-delai-pour-deposer-ma-declaration-dimpot
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ge-declaration-pp-20270331@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:2026 tax return for individuals: initial filing date
+DESCRIPTION:Who: Individuals taxable in Geneva\nLegal basis: Art. 27 LPFisc
+  (rsGE D 3 17)\nOfficial source: https://www.ge.ch/remplir-ma-declaration-
+ impot-tant-que-particulier/demander-delai-ma-declaration-impot
+URL:https://www.ge.ch/remplir-ma-declaration-impot-tant-que-particulier/dem
+ ander-delai-ma-declaration-impot
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ge-terme-general-20270331@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Cantonal and communal taxes 2026 for individuals: general due date
+DESCRIPTION:Who: Individuals taxable in Geneva\nLegal basis: Art. 12 para. 
+ 1 LPGIP (rsGE D 3 18)\nOfficial source: https://silgeneve.ch/legis/program
+ /books/rsg/htm/rsg_d3_18.htm
+URL:https://silgeneve.ch/legis/program/books/rsg/htm/rsg_d3_18.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vd-terme-general-20270331@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:2026 taxes for individuals: general due date\; compensatory interes
+ t is owed if the instalments paid do not cover the tax
+DESCRIPTION:Who: Individuals who are taxpayers in the canton of Vaud\nLegal
+  basis: Vaud cantonal tax administration\, “Payer mes impôts” page\nO
+ fficial source: https://www.vd.ch/etat-droit-finances/impots/impots-pour-l
+ es-individus/payer-mes-impots
+URL:https://www.vd.ch/etat-droit-finances/impots/impots-pour-les-individus/
+ payer-mes-impots
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:avs-acomptes-04-20270410@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:AVS/AI/APG/AC: payment of contribution instalments for the 1st quar
+ ter of 2027 (employers paying quarterly)\; employers paying monthly owe th
+ em on the 10th of every month
+DESCRIPTION:Who: Employers\; quarterly if annual payroll does not exceed CH
+ F 200\,000\, monthly above that\nLegal basis: Art. 34 para. 1 let. a and p
+ ara. 3 RAVS\nOfficial source: https://www.ahv-iv.ch/p/2.01.f
+URL:https://www.ahv-iv.ch/p/2.01.f
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ge-declaration-pm-20270430@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:2026 tax return for businesses with a 31 December year-end
+DESCRIPTION:Who: Companies\, associations and foundations taxable in Geneva
+ \nLegal basis: Art. 27 LPFisc (rsGE D 3 17)\nOfficial source: https://www.
+ ge.ch/remplir-declaration-fiscale-mon-entreprise/demander-delai-declaratio
+ n-mon-entreprise
+URL:https://www.ge.ch/remplir-declaration-fiscale-mon-entreprise/demander-d
+ elai-declaration-mon-entreprise
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tva-acompte-1-20270530@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:VAT: first instalment for 2027 under annual filing (effective metho
+ d and flat tax rates)
+DESCRIPTION:Who: VAT-registered businesses filing annually\nLegal basis: Ar
+ t. 86a LTVA\nOfficial source: https://www.estv.admin.ch/estv/fr/accueil/ta
+ xe-sur-la-valeur-ajoutee/decompter-tva/modifications-tva-2025/decompte-ann
+ uel.html
+URL:https://www.estv.admin.ch/estv/fr/accueil/taxe-sur-la-valeur-ajoutee/de
+ compter-tva/modifications-tva-2025/decompte-annuel.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tva-t1-2027-20270531@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:VAT: return and payment for the 1st quarter of 2027
+DESCRIPTION:Who: VAT-registered businesses filing quarterly\nLegal basis: A
+ rt. 71 para. 1 and Art. 86 para. 1 LTVA\nOfficial source: https://www.estv
+ .admin.ch/fr/payer-la-tva
+URL:https://www.estv.admin.ch/fr/payer-la-tva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:co-assemblee-generale-20270630@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Annual general meeting approving the 2026 accounts\, for a financia
+ l year ended 31 December 2026
+DESCRIPTION:Who: Companies limited by shares (SA)\nLegal basis: Art. 699 pa
+ ra. 2 CO\nOfficial source: https://www.fedlex.admin.ch/filestore/fedlex.da
+ ta.admin.ch/eli/cc/27/317_321_377/20261001/fr/html/fedlex-data-admin-ch-el
+ i-cc-27-317_321_377-20261001-fr-html-5.html
+URL:https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/27/31
+ 7_321_377/20261001/fr/html/fedlex-data-admin-ch-eli-cc-27-317_321_377-2026
+ 1001-fr-html-5.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vd-declaration-pp-tolerance-20270630@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:2026 tax return for individuals: end of the tolerance period
+DESCRIPTION:Who: Individuals who are taxpayers in the canton of Vaud\nLegal
+  basis: Art. 173 to 175 LI (BLV 642.11)\nOfficial source: https://www.vd.c
+ h/etat-droit-finances/impots/impots-pour-les-individus/demander-un-delai-p
+ our-deposer-ma-declaration-dimpot
+URL:https://www.vd.ch/etat-droit-finances/impots/impots-pour-les-individus/
+ demander-un-delai-pour-deposer-ma-declaration-dimpot
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:avs-acomptes-07-20270710@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+SUMMARY:AVS/AI/APG/AC: payment of contribution instalments for the 2nd quar
+ ter of 2027 (employers paying quarterly)\; employers paying monthly owe th
+ em on the 10th of every month
+DESCRIPTION:Who: Employers\; quarterly if annual payroll does not exceed CH
+ F 200\,000\, monthly above that\nLegal basis: Art. 34 para. 1 let. a and p
+ ara. 3 RAVS\nOfficial source: https://www.ahv-iv.ch/p/2.01.f
+URL:https://www.ahv-iv.ch/p/2.01.f
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tva-t2-2027-20270829@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+SUMMARY:VAT: return and payment for the 2nd quarter of 2027 (calculated dat
+ e: 60 days after 30 June 2027)
+DESCRIPTION:Who: VAT-registered businesses filing quarterly\nLegal basis: A
+ rt. 71 para. 1 and Art. 86 para. 1 LTVA\nOfficial source: https://www.fedl
+ ex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/615/20250331/fr/htm
+ l/fedlex-data-admin-ch-eli-cc-2009-615-20250331-fr-html-7.html
+URL:https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/
+ 615/20250331/fr/html/fedlex-data-admin-ch-eli-cc-2009-615-20250331-fr-html
+ -7.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tva-acompte-2-20270830@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270830
+DTEND;VALUE=DATE:20270831
+SUMMARY:VAT: second instalment for 2027 under annual filing (the only insta
+ lment under the net tax rate method)
+DESCRIPTION:Who: VAT-registered businesses filing annually\nLegal basis: Ar
+ t. 86a LTVA\nOfficial source: https://www.estv.admin.ch/estv/fr/accueil/ta
+ xe-sur-la-valeur-ajoutee/decompter-tva/modifications-tva-2025/decompte-ann
+ uel.html
+URL:https://www.estv.admin.ch/estv/fr/accueil/taxe-sur-la-valeur-ajoutee/de
+ compter-tva/modifications-tva-2025/decompte-annuel.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:avs-acomptes-10-20271010@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20271010
+DTEND;VALUE=DATE:20271011
+SUMMARY:AVS/AI/APG/AC: payment of contribution instalments for the 3rd quar
+ ter of 2027 (employers paying quarterly)\; employers paying monthly owe th
+ em on the 10th of every month
+DESCRIPTION:Who: Employers\; quarterly if annual payroll does not exceed CH
+ F 200\,000\, monthly above that\nLegal basis: Art. 34 para. 1 let. a and p
+ ara. 3 RAVS\nOfficial source: https://www.ahv-iv.ch/p/2.01.f
+URL:https://www.ahv-iv.ch/p/2.01.f
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tva-t3-2027-20271129@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20271129
+DTEND;VALUE=DATE:20271130
+SUMMARY:VAT: return and payment for the 3rd quarter of 2027 (calculated dat
+ e: 60 days after 30 September 2027)
+DESCRIPTION:Who: VAT-registered businesses filing quarterly\nLegal basis: A
+ rt. 71 para. 1 and Art. 86 para. 1 LTVA\nOfficial source: https://www.fedl
+ ex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/615/20250331/fr/htm
+ l/fedlex-data-admin-ch-eli-cc-2009-615-20250331-fr-html-7.html
+URL:https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/
+ 615/20250331/fr/html/fedlex-data-admin-ch-eli-cc-2009-615-20250331-fr-html
+ -7.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tva-acompte-3-20271130@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+SUMMARY:VAT: third instalment for 2027 under annual filing (effective metho
+ d and flat tax rates)
+DESCRIPTION:Who: VAT-registered businesses filing annually\nLegal basis: Ar
+ t. 86a LTVA\nOfficial source: https://www.estv.admin.ch/estv/fr/accueil/ta
+ xe-sur-la-valeur-ajoutee/decompter-tva/modifications-tva-2025/decompte-ann
+ uel.html
+URL:https://www.estv.admin.ch/estv/fr/accueil/taxe-sur-la-valeur-ajoutee/de
+ compter-tva/modifications-tva-2025/decompte-annuel.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pilier-3a-20271231@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:Pillar 3a: last day for the 2027 contribution to be credited to the
+  pension account to be deductible for 2027
+DESCRIPTION:Who: Employees and self-employed people who pay into pillar 3a\
+ nLegal basis: Art. 7 para. 1 OPP 3\nOfficial source: https://www.bsv.admin
+ .ch/fr/votre-cotisation-au-3e-pilier
+URL:https://www.bsv.admin.ch/fr/votre-cotisation-au-3e-pilier
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -50,7 +50,7 @@ The table brings together the rates, ceilings and thresholds a Swiss SME applies
 
 {{tableau:chiffres-cles-2027}}
 
-The file [Swiss SME key figures 2027 (CSV)](/donnees/chiffres-cles-pme-2027.csv) contains these rows in French, English and German, with the address of each source.
+The file [Swiss SME key figures 2027 (CSV)](/donnees/chiffres-cles-pme-2027.csv) contains these rows in French, English and German, with the address of each source. Payment and filing dates are in the [tax and social insurance calendar 2027](/en/guides/tax-social-insurance-calendar-2027-geneva-vaud/).
 
 ## The 2026 and 2027 figures side by side
 

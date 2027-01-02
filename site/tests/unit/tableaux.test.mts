@@ -7,6 +7,7 @@ import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { resoudre } from "../../src/lib/jetons.ts";
 import { TABLEAUX, tableauMarkdown, lignesDe, type Langue } from "../../src/lib/tableaux.ts";
+import { versIcs } from "../../src/lib/calendrier.ts";
 import { PAGES_DONNEES } from "../../src/lib/jsonld-citables.ts";
 import { ROUTES } from "../../src/lib/routes.ts";
 import { fichiers } from "../../scripts/donnees-citables.mts";
@@ -62,9 +63,25 @@ test("cotisations par canton : 26 cantons, taux employeur entre 1 % et 3 %", () 
   for (const l of t.lignes) assert.ok((l.taux_num as number) >= 1 && (l.taux_num as number) <= 3, String(l.code));
 });
 
+test("calendrier : dates de 2027 dans l'ordre, fichier .ics valide dans chaque langue", () => {
+  const t = TABLEAUX["calendrier-2027"]!;
+  const dates = t.lignes.map((l) => l.date as string);
+  assert.deepEqual(dates, [...dates].sort());
+  for (const d of dates) assert.match(d, /^2027-\d\d-\d\d$/);
+  for (const d of dates) assert.equal(new Date(`${d}T00:00:00Z`).toISOString().slice(0, 10), d, `date inexistante : ${d}`);
+  for (const l of LANGUES) {
+    const ics = versIcs(lignesDe(t, l), l);
+    assert.equal((ics.match(/BEGIN:VEVENT/g) ?? []).length, t.lignes.length);
+    assert.equal((ics.match(/END:VEVENT/g) ?? []).length, t.lignes.length);
+    assert.ok(ics.startsWith("BEGIN:VCALENDAR\r\n") && ics.endsWith("END:VCALENDAR\r\n"));
+    for (const ligne of ics.split("\r\n")) assert.ok(new TextEncoder().encode(ligne).length <= 75, `ligne de plus de 75 octets : ${ligne}`);
+    assert.equal(new Set(ics.match(/^UID:.*$/gm)).size, t.lignes.length, "UID uniques");
+  }
+});
+
 test("fichiers publiés sous public/ : identiques à ceux que produit scripts/donnees-citables.mts", () => {
   const f = fichiers();
-  assert.equal(f.size, Object.values(TABLEAUX).filter((t) => t.fichier).length);
+  assert.equal(f.size, Object.values(TABLEAUX).filter((t) => t.fichier).length + 3);
   for (const [chemin, contenu] of f) assert.equal(readFileSync(join(SITE, "public", chemin), "utf8"), contenu, `public/${chemin} périmé : node --no-warnings scripts/donnees-citables.mts`);
 });
 

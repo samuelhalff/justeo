@@ -12,6 +12,7 @@
    contrôlées par tests/unit/tableaux.test.mts. Identifiant ou cellule inconnus : le build échoue. */
 import chiffres from "../data/tableaux/chiffres-cles-2027.json" with { type: "json" };
 import checklist from "../data/tableaux/checklist-comptable.json" with { type: "json" };
+import calendrier from "../data/tableaux/calendrier-2027.json" with { type: "json" };
 import tdfn from "../data/tableaux/tdfn-2027.json" with { type: "json" };
 import cantons from "../data/tableaux/charges-cantons-2027.json" with { type: "json" };
 import glossaire from "../data/tableaux/glossaire.json" with { type: "json" };
@@ -31,7 +32,7 @@ export type Tableau = {
 };
 
 export const TABLEAUX: Record<string, Tableau> = Object.fromEntries(
-  ([chiffres, checklist, tdfn, cantons, glossaire] as unknown as Tableau[]).map((t) => [t.id, t]),
+  ([chiffres, checklist, calendrier, tdfn, cantons, glossaire] as unknown as Tableau[]).map((t) => [t.id, t]),
 );
 
 const LANGUES: readonly Langue[] = ["fr", "en", "de"];

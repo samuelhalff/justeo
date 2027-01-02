@@ -1,0 +1,428 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Justeo//Calendrier fiscal et social 2027//FR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Steuer- und Sozialversicherungskalender 2027\, Genf und Waadt 
+ (Justeo)
+BEGIN:VEVENT
+UID:avs-acomptes-01-20270110@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:AHV/IV/EO/ALV: Zahlung der Akontobeiträge für das 4. Quartal 2026
+  (Arbeitgeber mit vierteljährlicher Zahlung)\; bei monatlicher Zahlung je
+ weils am 10. des Monats
+DESCRIPTION:Betroffene: Arbeitgeber\; vierteljährlich bei einer jährliche
+ n Lohnsumme bis CHF 200 000\, darüber monatlich\nRechtsgrundlage: Art. 34
+  Abs. 1 Bst. a und Abs. 3 AHVV\nAmtliche Quelle: https://www.ahv-iv.ch/p/2
+ .01.f
+URL:https://www.ahv-iv.ch/p/2.01.f
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lpp-versement-20270131@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:BVG: letzter Tag für die Überweisung der Arbeitgeber- und Arbeitn
+ ehmerbeiträge 2026 an die Vorsorgeeinrichtung\; das Reglement der Vorsorg
+ eeinrichtung kann frühere Termine festlegen
+DESCRIPTION:Betroffene: Einer Vorsorgeeinrichtung angeschlossene Arbeitgebe
+ r\nRechtsgrundlage: Art. 66 Abs. 4 BVG\nAmtliche Quelle: https://www.fedle
+ x.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/797_797_797/20270101
+ /fr/html/fedlex-data-admin-ch-eli-cc-1983-797_797_797-20270101-fr-html-3.h
+ tml
+URL:https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/
+ 797_797_797/20270101/fr/html/fedlex-data-admin-ch-eli-cc-1983-797_797_797-
+ 20270101-fr-html-3.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ge-impot-source-annuel-20270131@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Quellensteuer 2026: Zahlung des noch geschuldeten Saldos
+DESCRIPTION:Betroffene: Arbeitgeber\, die in Genf Quellensteuer abziehen\nR
+ echtsgrundlage: Weisungen der Steuerverwaltung des Kantons Genf zur Quelle
+ nbesteuerung 2027\, Ziff. 7.4\nAmtliche Quelle: https://www.ge.ch/document
+ /45804/annexe/file/845298
+URL:https://www.ge.ch/document/45804/annexe/file/845298
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:avs-declaration-salaires-20270201@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:AHV/IV/EO/ALV: Einreichung der Lohnmeldung 2026 bei der Ausgleichsk
+ asse\; die ordentliche Frist vom 30. Januar ist 2027 ein Samstag und versc
+ hiebt sich auf den nächsten Werktag (WBB Rz. 2077)
+DESCRIPTION:Betroffene: Arbeitgeber\nRechtsgrundlage: Art. 36 Abs. 2 und 3 
+ AHVV\nAmtliche Quelle: https://www.ahv-iv.ch/p/2.01.f
+URL:https://www.ahv-iv.ch/p/2.01.f
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ge-acomptes-escompte-20270210@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Akontozahlungen 2027 der Kantons- und Gemeindesteuer: erste von zw
+ ölf Raten oder Einmalzahlung mit Skonto
+DESCRIPTION:Betroffene: In Genf steuerpflichtige natürliche Personen\; die
+  elf folgenden Raten sind jeweils am 10. des Monats fällig\, bis zum 10. 
+ Januar 2028\nRechtsgrundlage: Art. 6 Abs. 1 und 2 und Art. 7 LPGIP (rsGE D
+  3 18)\nAmtliche Quelle: https://www.ge.ch/paiement-impots/acomptes-border
+ eaux-factures-impots
+URL:https://www.ge.ch/paiement-impots/acomptes-bordereaux-factures-impots
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tva-t4-2026-20270228@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:MWST: Abrechnung und Zahlung für das 4. Quartal 2026
+DESCRIPTION:Betroffene: Steuerpflichtige mit vierteljährlicher Abrechnung\
+ nRechtsgrundlage: Art. 71 Abs. 1 und Art. 86 Abs. 1 MWSTG\nAmtliche Quelle
+ : https://www.estv.admin.ch/estv/fr/accueil/taxe-sur-la-valeur-ajoutee/dec
+ ompter-tva/concordance-annuelle.html
+URL:https://www.estv.admin.ch/estv/fr/accueil/taxe-sur-la-valeur-ajoutee/de
+ compter-tva/concordance-annuelle.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tva-annuel-2026-20270228@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:MWST: Einreichung und Zahlung der Jahresabrechnung 2026
+DESCRIPTION:Betroffene: Steuerpflichtige mit jährlicher Abrechnung\nRechts
+ grundlage: Art. 35 Abs. 1bis Bst. b und Art. 35a MWSTG\nAmtliche Quelle: h
+ ttps://www.estv.admin.ch/estv/fr/accueil/taxe-sur-la-valeur-ajoutee/decomp
+ ter-tva/modifications-tva-2025/decompte-annuel.html
+URL:https://www.estv.admin.ch/estv/fr/accueil/taxe-sur-la-valeur-ajoutee/de
+ compter-tva/modifications-tva-2025/decompte-annuel.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tva-demande-annuel-20270228@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:MWST: letzter Tag für den Antrag auf jährliche Abrechnung ab 2027
+  (bereits eingetragene steuerpflichtige Personen)
+DESCRIPTION:Betroffene: Steuerpflichtige\, die die Voraussetzungen der jäh
+ rlichen Abrechnung erfüllen\nRechtsgrundlage: Art. 76b Abs. 1 MWSTV\nAmtl
+ iche Quelle: https://www.estv.admin.ch/estv/fr/accueil/taxe-sur-la-valeur-
+ ajoutee/decompter-tva/modifications-tva-2025/decompte-annuel.html
+URL:https://www.estv.admin.ch/estv/fr/accueil/taxe-sur-la-valeur-ajoutee/de
+ compter-tva/modifications-tva-2025/decompte-annuel.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vd-certificats-salaire-20270228@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Einreichung je eines Exemplars der Lohnausweise 2026 bei der kanton
+ alen Steuerverwaltung
+DESCRIPTION:Betroffene: Arbeitgeber von im Kanton Waadt steuerpflichtigen A
+ rbeitnehmenden\nRechtsgrundlage: Art. 179 Abs. 1 Bst. d LI (BLV 642.11)\nA
+ mtliche Quelle: https://www.vd.ch/etat-droit-finances/impots/pour-les-empl
+ oyeurs/certificat-de-salaire-attestation-de-rentes
+URL:https://www.vd.ch/etat-droit-finances/impots/pour-les-employeurs/certif
+ icat-de-salaire-attestation-de-rentes
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vd-attestation-ear-20270228@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Erste Übermittlung der Arbeitgeberbescheinigung über die Lohndate
+ n 2026 für den automatischen Informationsaustausch
+DESCRIPTION:Betroffene: Waadtländer Arbeitgeber von Arbeitnehmenden\, für
+  die ein internationales Steuerabkommen diesen Austausch vorsieht\nRechtsg
+ rundlage: Art. 129 Abs. 1 Bst. e DBG\nAmtliche Quelle: https://www.vd.ch/e
+ tat-droit-finances/impots/impot-a-la-source-pour-les-employeurs-et-les-per
+ sonnes-imposees-a-la-source/attestation-de-lemployeur-/-donnees-salariales
+ -destinees-a-lear
+URL:https://www.vd.ch/etat-droit-finances/impots/impot-a-la-source-pour-les
+ -employeurs-et-les-personnes-imposees-a-la-source/attestation-de-lemployeu
+ r-/-donnees-salariales-destinees-a-lear
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ifd-echeance-20270301@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Direkte Bundessteuer 2026: allgemeiner Fälligkeitstermin\; die Ste
+ uer ist innert 30 Tagen danach zu zahlen
+DESCRIPTION:Betroffene: Steuerpflichtige\, deren Steuerjahr 2026 dem Kalend
+ erjahr entspricht\nRechtsgrundlage: Art. 1 Abs. 1 der Verordnung des EFD (
+ SR 642.124)\; Art. 163 Abs. 1 DBG\nAmtliche Quelle: https://www.fedlex.adm
+ in.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/717_717_717/20220101/fr/h
+ tml/fedlex-data-admin-ch-eli-cc-1993-717_717_717-20220101-fr-html-6.html
+URL:https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/
+ 717_717_717/20220101/fr/html/fedlex-data-admin-ch-eli-cc-1993-717_717_717-
+ 20220101-fr-html-6.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vd-declaration-pp-20270315@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Steuererklärung 2026 der natürlichen Personen: gesetzliche Einrei
+ chungsfrist\; eine Toleranzfrist läuft bis zum 30. Juni
+DESCRIPTION:Betroffene: Im Kanton Waadt steuerpflichtige natürliche Person
+ en\nRechtsgrundlage: Art. 173 bis 175 LI (BLV 642.11)\nAmtliche Quelle: ht
+ tps://www.vd.ch/etat-droit-finances/impots/impots-pour-les-individus/deman
+ der-un-delai-pour-deposer-ma-declaration-dimpot
+URL:https://www.vd.ch/etat-droit-finances/impots/impots-pour-les-individus/
+ demander-un-delai-pour-deposer-ma-declaration-dimpot
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ge-declaration-pp-20270331@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Steuererklärung 2026 der natürlichen Personen: ordentliche Einrei
+ chungsfrist
+DESCRIPTION:Betroffene: In Genf steuerpflichtige natürliche Personen\nRech
+ tsgrundlage: Art. 27 LPFisc (rsGE D 3 17)\nAmtliche Quelle: https://www.ge
+ .ch/remplir-ma-declaration-impot-tant-que-particulier/demander-delai-ma-de
+ claration-impot
+URL:https://www.ge.ch/remplir-ma-declaration-impot-tant-que-particulier/dem
+ ander-delai-ma-declaration-impot
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ge-terme-general-20270331@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Kantons- und Gemeindesteuern 2026 der natürlichen Personen: allgem
+ einer Fälligkeitstermin
+DESCRIPTION:Betroffene: In Genf steuerpflichtige natürliche Personen\nRech
+ tsgrundlage: Art. 12 Abs. 1 LPGIP (rsGE D 3 18)\nAmtliche Quelle: https://
+ silgeneve.ch/legis/program/books/rsg/htm/rsg_d3_18.htm
+URL:https://silgeneve.ch/legis/program/books/rsg/htm/rsg_d3_18.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vd-terme-general-20270331@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Steuern 2026 der natürlichen Personen: allgemeiner Fälligkeitster
+ min\; ein Ausgleichszins ist geschuldet\, wenn die bezahlten Raten die Ste
+ uer nicht decken
+DESCRIPTION:Betroffene: Im Kanton Waadt steuerpflichtige natürliche Person
+ en\nRechtsgrundlage: Kantonale Steuerverwaltung Waadt\, Seite «Payer mes 
+ impôts»\nAmtliche Quelle: https://www.vd.ch/etat-droit-finances/impots/i
+ mpots-pour-les-individus/payer-mes-impots
+URL:https://www.vd.ch/etat-droit-finances/impots/impots-pour-les-individus/
+ payer-mes-impots
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:avs-acomptes-04-20270410@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:AHV/IV/EO/ALV: Zahlung der Akontobeiträge für das 1. Quartal 2027
+  (Arbeitgeber mit vierteljährlicher Zahlung)\; bei monatlicher Zahlung je
+ weils am 10. des Monats
+DESCRIPTION:Betroffene: Arbeitgeber\; vierteljährlich bei einer jährliche
+ n Lohnsumme bis CHF 200 000\, darüber monatlich\nRechtsgrundlage: Art. 34
+  Abs. 1 Bst. a und Abs. 3 AHVV\nAmtliche Quelle: https://www.ahv-iv.ch/p/2
+ .01.f
+URL:https://www.ahv-iv.ch/p/2.01.f
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ge-declaration-pm-20270430@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Steuererklärung 2026 der Unternehmen mit Abschluss per 31. Dezembe
+ r
+DESCRIPTION:Betroffene: In Genf steuerpflichtige Gesellschaften\, Vereine u
+ nd Stiftungen\nRechtsgrundlage: Art. 27 LPFisc (rsGE D 3 17)\nAmtliche Que
+ lle: https://www.ge.ch/remplir-declaration-fiscale-mon-entreprise/demander
+ -delai-declaration-mon-entreprise
+URL:https://www.ge.ch/remplir-declaration-fiscale-mon-entreprise/demander-d
+ elai-declaration-mon-entreprise
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tva-acompte-1-20270530@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:MWST: erste Rate 2027 bei jährlicher Abrechnung (effektive Methode
+  und Pauschalsteuersätze)
+DESCRIPTION:Betroffene: Steuerpflichtige mit jährlicher Abrechnung\nRechts
+ grundlage: Art. 86a MWSTG\nAmtliche Quelle: https://www.estv.admin.ch/estv
+ /fr/accueil/taxe-sur-la-valeur-ajoutee/decompter-tva/modifications-tva-202
+ 5/decompte-annuel.html
+URL:https://www.estv.admin.ch/estv/fr/accueil/taxe-sur-la-valeur-ajoutee/de
+ compter-tva/modifications-tva-2025/decompte-annuel.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tva-t1-2027-20270531@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:MWST: Abrechnung und Zahlung für das 1. Quartal 2027
+DESCRIPTION:Betroffene: Steuerpflichtige mit vierteljährlicher Abrechnung\
+ nRechtsgrundlage: Art. 71 Abs. 1 und Art. 86 Abs. 1 MWSTG\nAmtliche Quelle
+ : https://www.estv.admin.ch/fr/payer-la-tva
+URL:https://www.estv.admin.ch/fr/payer-la-tva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:co-assemblee-generale-20270630@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Ordentliche Generalversammlung zur Genehmigung der Jahresrechnung 2
+ 026\, bei Abschluss per 31. Dezember 2026
+DESCRIPTION:Betroffene: Aktiengesellschaften\nRechtsgrundlage: Art. 699 Abs
+ . 2 OR\nAmtliche Quelle: https://www.fedlex.admin.ch/filestore/fedlex.data
+ .admin.ch/eli/cc/27/317_321_377/20261001/fr/html/fedlex-data-admin-ch-eli-
+ cc-27-317_321_377-20261001-fr-html-5.html
+URL:https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/27/31
+ 7_321_377/20261001/fr/html/fedlex-data-admin-ch-eli-cc-27-317_321_377-2026
+ 1001-fr-html-5.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vd-declaration-pp-tolerance-20270630@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Steuererklärung 2026 der natürlichen Personen: Ende der Toleranzf
+ rist
+DESCRIPTION:Betroffene: Im Kanton Waadt steuerpflichtige natürliche Person
+ en\nRechtsgrundlage: Art. 173 bis 175 LI (BLV 642.11)\nAmtliche Quelle: ht
+ tps://www.vd.ch/etat-droit-finances/impots/impots-pour-les-individus/deman
+ der-un-delai-pour-deposer-ma-declaration-dimpot
+URL:https://www.vd.ch/etat-droit-finances/impots/impots-pour-les-individus/
+ demander-un-delai-pour-deposer-ma-declaration-dimpot
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:avs-acomptes-07-20270710@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+SUMMARY:AHV/IV/EO/ALV: Zahlung der Akontobeiträge für das 2. Quartal 2027
+  (Arbeitgeber mit vierteljährlicher Zahlung)\; bei monatlicher Zahlung je
+ weils am 10. des Monats
+DESCRIPTION:Betroffene: Arbeitgeber\; vierteljährlich bei einer jährliche
+ n Lohnsumme bis CHF 200 000\, darüber monatlich\nRechtsgrundlage: Art. 34
+  Abs. 1 Bst. a und Abs. 3 AHVV\nAmtliche Quelle: https://www.ahv-iv.ch/p/2
+ .01.f
+URL:https://www.ahv-iv.ch/p/2.01.f
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tva-t2-2027-20270829@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+SUMMARY:MWST: Abrechnung und Zahlung für das 2. Quartal 2027 (berechnetes 
+ Datum: 60 Tage nach dem 30. Juni 2027)
+DESCRIPTION:Betroffene: Steuerpflichtige mit vierteljährlicher Abrechnung\
+ nRechtsgrundlage: Art. 71 Abs. 1 und Art. 86 Abs. 1 MWSTG\nAmtliche Quelle
+ : https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/6
+ 15/20250331/fr/html/fedlex-data-admin-ch-eli-cc-2009-615-20250331-fr-html-
+ 7.html
+URL:https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/
+ 615/20250331/fr/html/fedlex-data-admin-ch-eli-cc-2009-615-20250331-fr-html
+ -7.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tva-acompte-2-20270830@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270830
+DTEND;VALUE=DATE:20270831
+SUMMARY:MWST: zweite Rate 2027 bei jährlicher Abrechnung (einzige Rate bei
+  der Saldosteuersatzmethode)
+DESCRIPTION:Betroffene: Steuerpflichtige mit jährlicher Abrechnung\nRechts
+ grundlage: Art. 86a MWSTG\nAmtliche Quelle: https://www.estv.admin.ch/estv
+ /fr/accueil/taxe-sur-la-valeur-ajoutee/decompter-tva/modifications-tva-202
+ 5/decompte-annuel.html
+URL:https://www.estv.admin.ch/estv/fr/accueil/taxe-sur-la-valeur-ajoutee/de
+ compter-tva/modifications-tva-2025/decompte-annuel.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:avs-acomptes-10-20271010@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20271010
+DTEND;VALUE=DATE:20271011
+SUMMARY:AHV/IV/EO/ALV: Zahlung der Akontobeiträge für das 3. Quartal 2027
+  (Arbeitgeber mit vierteljährlicher Zahlung)\; bei monatlicher Zahlung je
+ weils am 10. des Monats
+DESCRIPTION:Betroffene: Arbeitgeber\; vierteljährlich bei einer jährliche
+ n Lohnsumme bis CHF 200 000\, darüber monatlich\nRechtsgrundlage: Art. 34
+  Abs. 1 Bst. a und Abs. 3 AHVV\nAmtliche Quelle: https://www.ahv-iv.ch/p/2
+ .01.f
+URL:https://www.ahv-iv.ch/p/2.01.f
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tva-t3-2027-20271129@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20271129
+DTEND;VALUE=DATE:20271130
+SUMMARY:MWST: Abrechnung und Zahlung für das 3. Quartal 2027 (berechnetes 
+ Datum: 60 Tage nach dem 30. September 2027)
+DESCRIPTION:Betroffene: Steuerpflichtige mit vierteljährlicher Abrechnung\
+ nRechtsgrundlage: Art. 71 Abs. 1 und Art. 86 Abs. 1 MWSTG\nAmtliche Quelle
+ : https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/6
+ 15/20250331/fr/html/fedlex-data-admin-ch-eli-cc-2009-615-20250331-fr-html-
+ 7.html
+URL:https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/
+ 615/20250331/fr/html/fedlex-data-admin-ch-eli-cc-2009-615-20250331-fr-html
+ -7.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tva-acompte-3-20271130@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+SUMMARY:MWST: dritte Rate 2027 bei jährlicher Abrechnung (effektive Method
+ e und Pauschalsteuersätze)
+DESCRIPTION:Betroffene: Steuerpflichtige mit jährlicher Abrechnung\nRechts
+ grundlage: Art. 86a MWSTG\nAmtliche Quelle: https://www.estv.admin.ch/estv
+ /fr/accueil/taxe-sur-la-valeur-ajoutee/decompter-tva/modifications-tva-202
+ 5/decompte-annuel.html
+URL:https://www.estv.admin.ch/estv/fr/accueil/taxe-sur-la-valeur-ajoutee/de
+ compter-tva/modifications-tva-2025/decompte-annuel.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pilier-3a-20271231@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:Säule 3a: letzter Tag\, an dem der Beitrag 2027 dem Vorsorgekonto 
+ gutgeschrieben sein muss\, um 2027 abziehbar zu sein
+DESCRIPTION:Betroffene: Arbeitnehmende und Selbstständigerwerbende mit Sä
+ ule 3a\nRechtsgrundlage: Art. 7 Abs. 1 BVV 3\nAmtliche Quelle: https://www
+ .bsv.admin.ch/fr/votre-cotisation-au-3e-pilier
+URL:https://www.bsv.admin.ch/fr/votre-cotisation-au-3e-pilier
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

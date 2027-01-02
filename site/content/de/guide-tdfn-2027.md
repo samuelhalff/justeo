@@ -16,6 +16,7 @@ secondary_queries:
 internal_links:
   - { href: "/de/dienstleistungen/mehrwertsteuer/", anchor: "MWST-Abrechnungen" }
   - { href: "/de/ratgeber/mwst-anmeldung/", anchor: "Anmeldung bei der MWST" }
+  - { href: "/de/ratgeber/steuerkalender-sozialversicherungen-2027-genf-waadt/", anchor: "MWST-Fristen 2027" }
   - { href: "/de/ratgeber/sozialversicherungen-betraege-2027-selbststaendige-kmu/", anchor: "Kennzahlen KMU 2027" }
   - { href: "/de/kontakt/", anchor: "Ihre Situation schildern" }
 faq:
@@ -70,4 +71,4 @@ Ein Unternehmen mit mehreren Tätigkeiten erhält einen Satz für jede Tätigkei
 
 ## MWST-Abrechnungen durch Justeo
 
-Wir erstellen die [MWST-Abrechnungen](/de/dienstleistungen/mehrwertsteuer/) nach der effektiven Abrechnungsmethode oder mit Saldosteuersätzen.
+Wir erstellen die [MWST-Abrechnungen](/de/dienstleistungen/mehrwertsteuer/) nach der effektiven Abrechnungsmethode oder mit Saldosteuersätzen. Die Einreichungsdaten stehen im [Steuer- und Sozialversicherungskalender 2027](/de/ratgeber/steuerkalender-sozialversicherungen-2027-genf-waadt/).

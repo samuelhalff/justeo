@@ -8,6 +8,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { resoudre } from "../src/lib/jetons.ts";
 import { cellule, lignesDe, TABLEAUX, type Langue, type Ligne, type Tableau } from "../src/lib/tableaux.ts";
+import { versIcs, ICS_LANGUES, icsChemin } from "../src/lib/calendrier.ts";
 
 const PUBLIC = join(fileURLToPath(new URL(".", import.meta.url)), "..", "public");
 const LANGUES: Langue[] = ["fr", "en", "de"];
@@ -48,6 +49,7 @@ export function versCsv(t: Tableau): string {
 export function fichiers(): Map<string, string> {
   const out = new Map<string, string>();
   for (const t of Object.values(TABLEAUX)) if (t.fichier) out.set(`donnees/${t.fichier}`, versCsv(t));
+  for (const l of ICS_LANGUES) out.set(icsChemin(l).replace(/^\//, ""), versIcs(lignesDe(TABLEAUX["calendrier-2027"]!, l), l));
   return out;
 }
 
