@@ -57,6 +57,7 @@ sources:
   - { titre: "Canton de Vaud, retenue d'impôt à la source", url: "https://www.vd.ch/etat-droit-finances/impots/pour-les-employeurs/impot-a-la-source/retenue-dimpot-a-la-source", consulte_le: "2027-01-02" }
   - { titre: "Conseil d'État vaudois, modification des règlements en matière fiscale au 1er janvier 2027, séance du 4 novembre 2026", url: "https://www.vd.ch/actualites/decisions-du-conseil-detat/seance-du-conseil-detat/decision/id/ea73398e-f8d2-4d3a-9fe6-3fb722cfab68", consulte_le: "2027-01-02" }
   - { titre: "Office fédéral des assurances sociales, directives sur la perception des cotisations dans l'AVS, AI et APG (DP), état au 1er janvier 2027", url: "https://sozialversicherungen.admin.ch/fr/d/6923/download", consulte_le: "2027-01-02" }
+  - { titre: "Administration fédérale des contributions, prolongation du délai de remise du décompte TVA (délais de remise par période)", url: "https://www.estv.admin.ch/fr/tva-prolongation-du-delai-remise-du-decompte", consulte_le: "2027-01-02" }
 ---
 
 En 2027, une PME établie à Genève ou dans le canton de Vaud remet sa déclaration des salaires AVS le 1er février au plus tard, son décompte TVA du 4e trimestre 2026 le 28 février et, à Genève, la déclaration fiscale de la société le 30 avril si ses comptes sont bouclés au 31 décembre. Le tableau classe 28 échéances fédérales, genevoises et vaudoises par date, chacune avec sa base légale ou la publication officielle qui la fixe, et l'adresse de la source lue le 2 janvier 2027.
@@ -67,7 +68,7 @@ Les dates valent pour une entreprise dont l'exercice correspond à l'année civi
 
 {{tableau:calendrier-2027}}
 
-Sur les pages lues le 2 janvier 2027, l'Administration fédérale des contributions ne cite une date que pour le 1er trimestre : le 31 mai. Pour les 2e et 3e trimestres, le tableau donne le soixantième jour après la fin du trimestre, selon la loi.
+L'Administration fédérale des contributions fixe la remise du décompte trimestriel au 31 mai, au 31 août, au 30 novembre et à la fin février. Le tableau reprend ces dates.
 
 ## Calendrier à importer et données à télécharger
 
@@ -87,7 +88,7 @@ L'impôt anticipé sur un dividende n'a pas de date fixe : il échoit trente jou
 
 ## Dates qui tombent un samedi ou un dimanche
 
-En 2027, le 10 janvier, le 31 janvier, le 28 février, le 30 mai, le 29 août et le 10 octobre sont des dimanches ; le 30 janvier, le 10 avril et le 10 juillet sont des samedis. Pour la déclaration des salaires AVS, les directives fédérales reportent le délai au premier jour ouvrable qui suit (DP no 2077, art. 38 al. 3 LPGA) : le tableau l'inscrit au lundi 1er février. Pour le paiement des acomptes AVS, ces directives ne prévoient pas de report : le paiement doit parvenir à la caisse de compensation le 10 au plus tard. Pour les autres échéances, les sources lues ne précisent pas de report, et le tableau garde la date de la règle.
+En 2027, le 10 janvier, le 31 janvier, le 28 février, le 30 mai et le 10 octobre sont des dimanches ; le 30 janvier, le 10 avril et le 10 juillet sont des samedis. Pour la déclaration des salaires AVS, les directives fédérales reportent le délai au premier jour ouvrable qui suit (DP no 2077, art. 38 al. 3 LPGA) : le tableau l'inscrit au lundi 1er février. Pour le paiement des acomptes AVS, ces directives donnent le 10 comme dernier jour et ne traitent pas du cas où il tombe un samedi ou un dimanche. Pour les autres échéances, le tableau garde la date de la règle. Pour les délais de procédure fédéraux, la loi reporte le terme au premier jour ouvrable qui suit un samedi, un dimanche ou un jour férié (art. 20 al. 3 PA).
 
 ## Intérêts de retard en 2027
 

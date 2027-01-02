@@ -57,6 +57,7 @@ sources:
   - { titre: "Canton of Vaud, deduction of tax at source", url: "https://www.vd.ch/etat-droit-finances/impots/pour-les-employeurs/impot-a-la-source/retenue-dimpot-a-la-source", consulte_le: "2027-01-02" }
   - { titre: "Vaud Council of State, amendment of the tax regulations as of 1 January 2027, meeting of 4 November 2026", url: "https://www.vd.ch/actualites/decisions-du-conseil-detat/seance-du-conseil-detat/decision/id/ea73398e-f8d2-4d3a-9fe6-3fb722cfab68", consulte_le: "2027-01-02" }
   - { titre: "Federal Social Insurance Office, directives on the collection of AVS, AI and APG contributions (DP), as at 1 January 2027", url: "https://sozialversicherungen.admin.ch/fr/d/6923/download", consulte_le: "2027-01-02" }
+  - { titre: "Federal Tax Administration, extension of the deadline for filing the VAT return (filing deadlines by period)", url: "https://www.estv.admin.ch/fr/tva-prolongation-du-delai-remise-du-decompte", consulte_le: "2027-01-02" }
 ---
 
 In 2027, an SME based in Geneva or the canton of Vaud files its AVS salary declaration by 1 February at the latest, its VAT return for the 4th quarter of 2026 on 28 February and, in Geneva, the company tax return on 30 April if its accounts close on 31 December. The table lists 28 federal, Geneva and Vaud deadlines by date, each with its legal basis or the official publication that sets it, and the address of the source read on 2 January 2027.
@@ -67,7 +68,7 @@ The dates apply to a business whose financial year matches the calendar year. Th
 
 {{tableau:calendrier-2027}}
 
-On the pages read on 2 January 2027, the Federal Tax Administration (FTA) gives a date only for the 1st quarter: 31 May. For the 2nd and 3rd quarters, the table gives the sixtieth day after the end of the quarter, as the law provides.
+The Federal Tax Administration (FTA) sets the filing of the quarterly return at 31 May, 31 August, 30 November and the end of February. The table uses these dates.
 
 ## Calendar to import and data to download
 
@@ -87,7 +88,7 @@ Withholding tax on a dividend has no fixed date: it falls due thirty days after 
 
 ## Dates that fall on a Saturday or a Sunday
 
-In 2027, 10 January, 31 January, 28 February, 30 May, 29 August and 10 October are Sundays; 30 January, 10 April and 10 July are Saturdays. For the AVS salary declaration, the federal directives move the deadline to the next working day (DP no. 2077, Art. 38 para. 3 LPGA): the table shows it on Monday 1 February. For the payment of AVS instalments, these directives provide no such move: the payment must reach the compensation office by the 10th at the latest. For the other deadlines, the sources read do not mention a move, and the table keeps the date given by the rule.
+In 2027, 10 January, 31 January, 28 February, 30 May and 10 October are Sundays; 30 January, 10 April and 10 July are Saturdays. For the AVS salary declaration, the federal directives move the deadline to the next working day (DP no. 2077, Art. 38 para. 3 LPGA): the table shows it on Monday 1 February. For the payment of AVS instalments, these directives give the 10th as the last day and do not deal with the case where it falls on a Saturday or a Sunday. For the other deadlines, the table keeps the date given by the rule. For federal procedural time limits, the law moves the end of the period to the first working day after a Saturday, a Sunday or a public holiday (Art. 20 para. 3 PA).
 
 ## Late-payment interest in 2027
 

@@ -334,23 +334,6 @@ URL:https://www.ahv-iv.ch/p/2.01.f
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tva-t2-2027-20270829@justeo.ch
-DTSTAMP:20270102T000000Z
-DTSTART;VALUE=DATE:20270829
-DTEND;VALUE=DATE:20270830
-SUMMARY:MWST: Abrechnung und Zahlung für das 2. Quartal 2027 (berechnetes 
- Datum: 60 Tage nach dem 30. Juni 2027)
-DESCRIPTION:Betroffene: Steuerpflichtige mit vierteljährlicher Abrechnung\
- nRechtsgrundlage: Art. 71 Abs. 1 und Art. 86 Abs. 1 MWSTG\nAmtliche Quelle
- : https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/6
- 15/20250331/fr/html/fedlex-data-admin-ch-eli-cc-2009-615-20250331-fr-html-
- 7.html
-URL:https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/
- 615/20250331/fr/html/fedlex-data-admin-ch-eli-cc-2009-615-20250331-fr-html
- -7.html
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:tva-acompte-2-20270830@justeo.ch
 DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270830
@@ -363,6 +346,20 @@ DESCRIPTION:Betroffene: Steuerpflichtige mit jährlicher Abrechnung\nRechts
  5/decompte-annuel.html
 URL:https://www.estv.admin.ch/estv/fr/accueil/taxe-sur-la-valeur-ajoutee/de
  compter-tva/modifications-tva-2025/decompte-annuel.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tva-t2-2027-20270831@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:MWST: Abrechnung und Zahlung für das 2. Quartal 2027
+DESCRIPTION:Betroffene: Steuerpflichtige mit vierteljährlicher Abrechnung\
+ nRechtsgrundlage: Art. 71 Abs. 1 und Art. 86 Abs. 1 MWSTG\nAmtliche Quelle
+ : https://www.estv.admin.ch/fr/tva-prolongation-du-delai-remise-du-decompt
+ e
+URL:https://www.estv.admin.ch/fr/tva-prolongation-du-delai-remise-du-decomp
+ te
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -381,20 +378,17 @@ URL:https://www.ahv-iv.ch/p/2.01.f
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tva-t3-2027-20271129@justeo.ch
+UID:tva-t3-2027-20271130@justeo.ch
 DTSTAMP:20270102T000000Z
-DTSTART;VALUE=DATE:20271129
-DTEND;VALUE=DATE:20271130
-SUMMARY:MWST: Abrechnung und Zahlung für das 3. Quartal 2027 (berechnetes 
- Datum: 60 Tage nach dem 30. September 2027)
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+SUMMARY:MWST: Abrechnung und Zahlung für das 3. Quartal 2027
 DESCRIPTION:Betroffene: Steuerpflichtige mit vierteljährlicher Abrechnung\
  nRechtsgrundlage: Art. 71 Abs. 1 und Art. 86 Abs. 1 MWSTG\nAmtliche Quelle
- : https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/6
- 15/20250331/fr/html/fedlex-data-admin-ch-eli-cc-2009-615-20250331-fr-html-
- 7.html
-URL:https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/
- 615/20250331/fr/html/fedlex-data-admin-ch-eli-cc-2009-615-20250331-fr-html
- -7.html
+ : https://www.estv.admin.ch/fr/tva-prolongation-du-delai-remise-du-decompt
+ e
+URL:https://www.estv.admin.ch/fr/tva-prolongation-du-delai-remise-du-decomp
+ te
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

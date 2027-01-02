@@ -57,6 +57,7 @@ sources:
   - { titre: "Kanton Waadt, Abzug der Quellensteuer", url: "https://www.vd.ch/etat-droit-finances/impots/pour-les-employeurs/impot-a-la-source/retenue-dimpot-a-la-source", consulte_le: "2027-01-02" }
   - { titre: "Staatsrat des Kantons Waadt, Änderung der Steuerreglemente auf den 1. Januar 2027, Sitzung vom 4. November 2026", url: "https://www.vd.ch/actualites/decisions-du-conseil-detat/seance-du-conseil-detat/decision/id/ea73398e-f8d2-4d3a-9fe6-3fb722cfab68", consulte_le: "2027-01-02" }
   - { titre: "Bundesamt für Sozialversicherungen, Wegleitung über den Bezug der Beiträge in der AHV, IV und EO (WBB), Stand am 1. Januar 2027", url: "https://sozialversicherungen.admin.ch/fr/d/6923/download", consulte_le: "2027-01-02" }
+  - { titre: "Eidgenössische Steuerverwaltung, Fristverlängerung für die Einreichung der MWST-Abrechnung (Einreichefristen je Periode)", url: "https://www.estv.admin.ch/de/mwst-fristverlaengerung-einreichung-abrechnung", consulte_le: "2027-01-02" }
 ---
 
 Im Jahr 2027 reicht ein KMU mit Sitz in Genf oder im Kanton Waadt seine AHV-Lohnmeldung spätestens am 1. Februar ein, seine MWST-Abrechnung für das 4. Quartal 2026 am 28. Februar und, in Genf, die Steuererklärung der Gesellschaft am 30. April, wenn der Abschluss auf den 31. Dezember erfolgt. Die Tabelle ordnet 28 Fristen des Bundes, des Kantons Genf und des Kantons Waadt nach Datum, jede mit ihrer Rechtsgrundlage oder der amtlichen Veröffentlichung, die sie festlegt, und der Adresse der am 2. Januar 2027 gelesenen Quelle.
@@ -67,7 +68,7 @@ Die Daten gelten für ein Unternehmen, dessen Geschäftsjahr dem Kalenderjahr en
 
 {{tableau:calendrier-2027}}
 
-Auf den am 2. Januar 2027 gelesenen Seiten nennt die Eidgenössische Steuerverwaltung nur für das 1. Quartal ein Datum: den 31. Mai. Für das 2. und das 3. Quartal nennt die Tabelle den sechzigsten Tag nach Quartalsende, gemäss Gesetz.
+Die Eidgenössische Steuerverwaltung setzt die Einreichung der Quartalsabrechnung auf den 31. Mai, den 31. August, den 30. November und Ende Februar fest. Die Tabelle übernimmt diese Daten.
 
 ## Kalender zum Importieren und Daten zum Herunterladen
 
@@ -87,7 +88,7 @@ Die Verrechnungssteuer auf einer Dividende hat kein festes Datum: Sie wird dreis
 
 ## Daten, die auf einen Samstag oder Sonntag fallen
 
-Im Jahr 2027 sind der 10. Januar, der 31. Januar, der 28. Februar, der 30. Mai, der 29. August und der 10. Oktober Sonntage; der 30. Januar, der 10. April und der 10. Juli sind Samstage. Für die AHV-Lohnmeldung verschiebt die Wegleitung des Bundes die Frist auf den nächsten Werktag (WBB Rz. 2077, Art. 38 Abs. 3 ATSG): Die Tabelle führt sie am Montag, 1. Februar. Für die Zahlung der AHV-Akontobeiträge sieht die Wegleitung keine Verschiebung vor: Die Zahlung muss spätestens am 10. bei der Ausgleichskasse eintreffen. Für die übrigen Fristen nennen die gelesenen Quellen keine Verschiebung, und die Tabelle behält das Datum der Regel bei.
+Im Jahr 2027 sind der 10. Januar, der 31. Januar, der 28. Februar, der 30. Mai und der 10. Oktober Sonntage; der 30. Januar, der 10. April und der 10. Juli sind Samstage. Für die AHV-Lohnmeldung verschiebt die Wegleitung des Bundes die Frist auf den nächsten Werktag (WBB Rz. 2077, Art. 38 Abs. 3 ATSG): Die Tabelle führt sie am Montag, 1. Februar. Für die Zahlung der AHV-Akontobeiträge nennt die Wegleitung den 10. als letzten Tag und behandelt den Fall nicht, dass er auf einen Samstag oder Sonntag fällt. Für die übrigen Fristen behält die Tabelle das Datum der Regel bei. Für die Verfahrensfristen des Bundes verschiebt das Gesetz das Fristende auf den ersten Werktag nach einem Samstag, Sonntag oder Feiertag (Art. 20 Abs. 3 VwVG).
 
 ## Verzugszinsen 2027
 

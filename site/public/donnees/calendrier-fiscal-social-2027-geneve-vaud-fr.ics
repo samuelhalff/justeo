@@ -334,22 +334,6 @@ URL:https://www.ahv-iv.ch/p/2.01.f
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tva-t2-2027-20270829@justeo.ch
-DTSTAMP:20270102T000000Z
-DTSTART;VALUE=DATE:20270829
-DTEND;VALUE=DATE:20270830
-SUMMARY:TVA : décompte et paiement du 2e trimestre 2027 (date calculée : 
- 60 jours après le 30 juin 2027)
-DESCRIPTION:Concernés : Assujettis à la TVA au décompte trimestriel\nBas
- e légale : art. 71 al. 1 et art. 86 al. 1 LTVA\nSource officielle : https
- ://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/615/2025
- 0331/fr/html/fedlex-data-admin-ch-eli-cc-2009-615-20250331-fr-html-7.html
-URL:https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/
- 615/20250331/fr/html/fedlex-data-admin-ch-eli-cc-2009-615-20250331-fr-html
- -7.html
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:tva-acompte-2-20270830@justeo.ch
 DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270830
@@ -362,6 +346,19 @@ DESCRIPTION:Concernés : Assujettis à la TVA au décompte annuel\nBase lé
  decompte-annuel.html
 URL:https://www.estv.admin.ch/estv/fr/accueil/taxe-sur-la-valeur-ajoutee/de
  compter-tva/modifications-tva-2025/decompte-annuel.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tva-t2-2027-20270831@justeo.ch
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:TVA : décompte et paiement du 2e trimestre 2027
+DESCRIPTION:Concernés : Assujettis à la TVA au décompte trimestriel\nBas
+ e légale : art. 71 al. 1 et art. 86 al. 1 LTVA\nSource officielle : https
+ ://www.estv.admin.ch/fr/tva-prolongation-du-delai-remise-du-decompte
+URL:https://www.estv.admin.ch/fr/tva-prolongation-du-delai-remise-du-decomp
+ te
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -380,19 +377,16 @@ URL:https://www.ahv-iv.ch/p/2.01.f
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tva-t3-2027-20271129@justeo.ch
+UID:tva-t3-2027-20271130@justeo.ch
 DTSTAMP:20270102T000000Z
-DTSTART;VALUE=DATE:20271129
-DTEND;VALUE=DATE:20271130
-SUMMARY:TVA : décompte et paiement du 3e trimestre 2027 (date calculée : 
- 60 jours après le 30 septembre 2027)
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+SUMMARY:TVA : décompte et paiement du 3e trimestre 2027
 DESCRIPTION:Concernés : Assujettis à la TVA au décompte trimestriel\nBas
  e légale : art. 71 al. 1 et art. 86 al. 1 LTVA\nSource officielle : https
- ://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/615/2025
- 0331/fr/html/fedlex-data-admin-ch-eli-cc-2009-615-20250331-fr-html-7.html
-URL:https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/
- 615/20250331/fr/html/fedlex-data-admin-ch-eli-cc-2009-615-20250331-fr-html
- -7.html
+ ://www.estv.admin.ch/fr/tva-prolongation-du-delai-remise-du-decompte
+URL:https://www.estv.admin.ch/fr/tva-prolongation-du-delai-remise-du-decomp
+ te
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

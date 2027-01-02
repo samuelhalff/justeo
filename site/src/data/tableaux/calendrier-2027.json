@@ -669,34 +669,6 @@
       "preuve": "avs-cotisations-trimestrielles-2027"
     },
     {
-      "id": "tva-t2-2027",
-      "date": "2027-08-29",
-      "zone": {
-        "fr": "Suisse",
-        "en": "Switzerland",
-        "de": "Schweiz"
-      },
-      "echeance": {
-        "fr": "TVA : décompte et paiement du 2e trimestre 2027 (date calculée : 60 jours après le 30 juin 2027)",
-        "en": "VAT: return and payment for the 2nd quarter of 2027 (calculated date: 60 days after 30 June 2027)",
-        "de": "MWST: Abrechnung und Zahlung für das 2. Quartal 2027 (berechnetes Datum: 60 Tage nach dem 30. Juni 2027)"
-      },
-      "qui": {
-        "fr": "Assujettis à la TVA au décompte trimestriel",
-        "en": "VAT-registered businesses filing quarterly",
-        "de": "Steuerpflichtige mit vierteljährlicher Abrechnung"
-      },
-      "base": {
-        "fr": "art. 71 al. 1 et art. 86 al. 1 LTVA",
-        "en": "Art. 71 para. 1 and Art. 86 para. 1 LTVA",
-        "de": "Art. 71 Abs. 1 und Art. 86 Abs. 1 MWSTG"
-      },
-      "source_url": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/615/20250331/fr/html/fedlex-data-admin-ch-eli-cc-2009-615-20250331-fr-html-7.html",
-      "quote": "L’assujetti est tenu de remettre spontanément le décompte de la créance fiscale à l’AFC, en la forme prescrite, dans les 60 jours qui suivent l’expiration de la période de décompte.",
-      "date_checked": "2027-01-02",
-      "preuve": "tva-t2-2027"
-    },
-    {
       "id": "tva-acompte-2",
       "date": "2027-08-30",
       "zone": {
@@ -723,6 +695,34 @@
       "quote": "L’échéance des acomptes à la méthode effective et aux taux forfaitaires est fixée au 30 mai, au 30 août et au 30 novembre. L’échéance de l’acompte à la méthode des taux de la dette fiscale nette est fixée au 30 août.",
       "date_checked": "2027-01-02",
       "preuve": "tva-acomptes-decompte-annuel-2027"
+    },
+    {
+      "id": "tva-t2-2027",
+      "date": "2027-08-31",
+      "zone": {
+        "fr": "Suisse",
+        "en": "Switzerland",
+        "de": "Schweiz"
+      },
+      "echeance": {
+        "fr": "TVA : décompte et paiement du 2e trimestre 2027",
+        "en": "VAT: return and payment for the 2nd quarter of 2027",
+        "de": "MWST: Abrechnung und Zahlung für das 2. Quartal 2027"
+      },
+      "qui": {
+        "fr": "Assujettis à la TVA au décompte trimestriel",
+        "en": "VAT-registered businesses filing quarterly",
+        "de": "Steuerpflichtige mit vierteljährlicher Abrechnung"
+      },
+      "base": {
+        "fr": "art. 71 al. 1 et art. 86 al. 1 LTVA",
+        "en": "Art. 71 para. 1 and Art. 86 para. 1 LTVA",
+        "de": "Art. 71 Abs. 1 und Art. 86 Abs. 1 MWSTG"
+      },
+      "source_url": "https://www.estv.admin.ch/fr/tva-prolongation-du-delai-remise-du-decompte",
+      "quote": "2e trimestre | 1er avril au 30 juin | 31 août",
+      "date_checked": "2027-01-02",
+      "preuve": "tva-t2-2027"
     },
     {
       "id": "avs-acomptes-10",
@@ -754,16 +754,16 @@
     },
     {
       "id": "tva-t3-2027",
-      "date": "2027-11-29",
+      "date": "2027-11-30",
       "zone": {
         "fr": "Suisse",
         "en": "Switzerland",
         "de": "Schweiz"
       },
       "echeance": {
-        "fr": "TVA : décompte et paiement du 3e trimestre 2027 (date calculée : 60 jours après le 30 septembre 2027)",
-        "en": "VAT: return and payment for the 3rd quarter of 2027 (calculated date: 60 days after 30 September 2027)",
-        "de": "MWST: Abrechnung und Zahlung für das 3. Quartal 2027 (berechnetes Datum: 60 Tage nach dem 30. September 2027)"
+        "fr": "TVA : décompte et paiement du 3e trimestre 2027",
+        "en": "VAT: return and payment for the 3rd quarter of 2027",
+        "de": "MWST: Abrechnung und Zahlung für das 3. Quartal 2027"
       },
       "qui": {
         "fr": "Assujettis à la TVA au décompte trimestriel",
@@ -775,8 +775,8 @@
         "en": "Art. 71 para. 1 and Art. 86 para. 1 LTVA",
         "de": "Art. 71 Abs. 1 und Art. 86 Abs. 1 MWSTG"
       },
-      "source_url": "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/615/20250331/fr/html/fedlex-data-admin-ch-eli-cc-2009-615-20250331-fr-html-7.html",
-      "quote": "L’assujetti doit acquitter la créance fiscale née pendant une période de décompte dans les 60 jours qui suivent la fin de cette période.",
+      "source_url": "https://www.estv.admin.ch/fr/tva-prolongation-du-delai-remise-du-decompte",
+      "quote": "3e trimestre | 1er juillet au 30 septembre | 30 novembre",
       "date_checked": "2027-01-02",
       "preuve": "tva-t3-2027"
     },
