@@ -2,11 +2,11 @@
 slug: "guides/montants-sociaux-2027-independants-pme"
 lang: fr
 page_type: guide
-title: "Indépendants et PME : les montants sociaux 2027"
-description: "Cotisation minimale AVS, pilier 3a, seuil LPP, taux minimal : les montants qui changent au 1er janvier 2027, profil par profil, avec leurs sources."
-h1: "Indépendants et employeurs face aux montants 2027"
+title: "Chiffres clés PME 2027 : AVS, LPP, TVA et seuils"
+description: "Taux AVS, AC et LPP, plafonds du pilier 3a, taux et seuils de TVA, seuils du code des obligations : les chiffres 2027 d'une PME suisse, avec leurs sources."
+h1: "Chiffres clés des PME suisses en 2027"
 intent: "informationnelle : savoir quels montants AVS, LPP et 3a changent au 1er janvier 2027 pour un indépendant, un dirigeant salarié ou un employeur"
-primary_query: "montants avs lpp 2027"
+primary_query: "chiffres clés pme 2027"
 secondary_queries:
   - "cotisation minimale avs indépendant 2027"
   - "pilier 3a 2027 montant maximum"
@@ -24,9 +24,9 @@ faq:
   - q: "Quelle est la cotisation AVS minimale d'un indépendant en 2027 ?"
     a: "{{fact:avs.ind_cotisation_min_2027}} par an pour l'AVS, l'AI et les APG, contre {{fact:avs.ind_cotisation_min@2026}} en {{fact:annee.reference@2026}} ({{fact:avs.ind_cotisation_min_2027|ref}})."
   - q: "Le taux d'intérêt minimal LPP change-t-il les cotisations sur les salaires ?"
-    a: "Non. Il fixe l'intérêt minimal que la caisse de pension crédite sur l'avoir de vieillesse obligatoire : {{fact:lpp.taux_interet_minimal_2027}} en {{fact:annee.reference@2027}}, contre {{fact:lpp.taux_interet_minimal@2026}} en {{fact:annee.reference@2026}}. Les bonifications prélevées sur les salaires dépendent de l'âge et du salaire coordonné."
+    a: "Non. Il fixe l'intérêt minimal que la caisse de pension crédite sur l'avoir de vieillesse obligatoire : {{fact:lpp.taux_interet_minimal_2027}} en {{fact:annee.reference@2027}}, contre {{fact:lpp.taux_interet_minimal@2026}} en {{fact:annee.reference@2026}}. Les bonifications de vieillesse créditées sur cet avoir dépendent de l'âge et du salaire coordonné."
 date_published: "2026-12-25"
-date_modified: "2026-12-25"
+date_modified: "2027-01-02"
 date_verification: "2026-12-25"
 sources:
   - { titre: "Conseil fédéral, la rente minimale AVS/AI augmentera de 20 francs, communiqué du 2 octobre 2026", url: "https://www.admin.ch/fr/newnsb/BqB41FVYi5FB", consulte_le: "2026-12-25" }
@@ -35,11 +35,22 @@ sources:
   - { titre: "Commission LPP, recommandation d'un taux minimal de 1,75 %, communiqué du 31 août 2026", url: "https://www.admin.ch/fr/newnsb/0OLsO33MmzIC", consulte_le: "2026-12-25" }
   - { titre: "Ordonnance sur la prévoyance individuelle liée (OPP 3), RS 831.461.3", url: "https://www.fedlex.admin.ch/eli/cc/1985/1778_1778_1778/fr#art_7", consulte_le: "2026-12-25" }
   - { titre: "Centre d'information AVS/AI, mémento 2.02 Cotisations des indépendants", url: "https://www.ahv-iv.ch/p/2.02.f", consulte_le: "2026-12-25" }
+  - { titre: "Office cantonal des assurances sociales de Genève, cotisations appliquées en 2027", url: "https://www.ocas.ch/avs/cotisations", consulte_le: "2027-01-02" }
+  - { titre: "Loi sur la TVA (LTVA, RS 641.20)", url: "https://www.fedlex.admin.ch/eli/cc/2009/615/fr", consulte_le: "2027-01-02" }
+  - { titre: "Code des obligations (RS 220)", url: "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/fr", consulte_le: "2027-01-02" }
 ---
 
 Le Conseil fédéral relève les rentes AVS et AI de {{fact:avs.adaptation_rentes_2027}} au 1er janvier 2027 ({{fact:avs.adaptation_rentes_2027|ref}}). Cette décision du 2 octobre 2026 entraîne d'autres montants : cotisation minimale des indépendants, plafonds du pilier 3a et limites de la prévoyance professionnelle. Le taux d'intérêt minimal LPP, fixé séparément le 4 novembre 2026, remonte lui aussi.
 
 Vous trouverez d'abord le tableau des chiffres, puis leur effet selon votre situation.
+
+## Chiffres clés 2027 d'une PME suisse
+
+Le tableau réunit les taux, les plafonds et les seuils qu'une PME suisse applique en 2027 : assurances sociales, prévoyance, TVA, impôts et code des obligations. Chaque ligne donne la valeur, sa base légale ou la notice officielle qui la fixe, et la source. Les taux cantonaux sont ceux de Genève et de la caisse cantonale vaudoise ; les 24 autres cantons figurent dans les [charges patronales 2027 par canton](/fr/guides/charges-patronales-cantons-2027/).
+
+{{tableau:chiffres-cles-2027}}
+
+Le fichier [chiffres clés PME 2027 (CSV)](/donnees/chiffres-cles-pme-2027.csv) reprend ces lignes en français, en anglais et en allemand, avec l'adresse de chaque source.
 
 ## Les chiffres 2026 et 2027 côte à côte
 

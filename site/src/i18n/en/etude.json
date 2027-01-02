@@ -35,5 +35,9 @@
     "integrerAide": "HTML code to paste into your page: the chart image, with the source and a link to this page.",
     "alt": "Share of sole proprietorships, GmbH/Sàrl and AG/SA among new Swiss businesses, by quarter",
     "credit": "Justeo, based on the SOGC (amtsblattportal.ch)"
+  },
+  "filtre": {
+    "label": "Filter the table by branch or activity",
+    "compte": "{n} rows shown"
   }
 }

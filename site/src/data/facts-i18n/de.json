@@ -103,10 +103,12 @@
     "ref": "Art. 5 Abs. 1 und 13 AHVG (SR 831.10); Art. 3 Abs. 1 IVG; Art. 36 Abs. 1 EOV"
   },
   "ch.af_min_enfant": {
-    "display": "CHF 215 pro Monat"
+    "display": "CHF 215 pro Monat",
+    "ref": "Art. 5 Abs. 1 und 2 FamZG (SR 836.2)"
   },
   "ch.af_min_formation": {
-    "display": "CHF 268 pro Monat"
+    "display": "CHF 268 pro Monat",
+    "ref": "Art. 5 Abs. 1 und 2 FamZG (SR 836.2)"
   },
   "ch.af_minimum": {
     "ref": "Art. 5 Abs. 1 und 2 FamZG (SR 836.2)"
@@ -168,7 +170,7 @@
     "ref": "Art. 961 OR (SR 220)"
   },
   "co.grandes_entreprises_dispense": {
-    "display": "wenn das Unternehmen oder die es kontrollierende juristische Person einen Abschluss nach einem anerkannten Standard zur Rechnungslegung erstellt",
+    "display": "wenn das Unternehmen einen Abschluss oder eine Konzernrechnung nach einem anerkannten Standard zur Rechnungslegung erstellt oder die es kontrollierende juristische Person eine solche Konzernrechnung erstellt",
     "ref": "Art. 961d Abs. 1 OR (SR 220)"
   },
   "co.liquidation_appel_creanciers": {
@@ -187,7 +189,8 @@
     "ref": "Art. 727a Abs. 2 OR"
   },
   "co.opting_out_emplois": {
-    "display": "10 Vollzeitstellen"
+    "display": "10 Vollzeitstellen",
+    "ref": "Art. 727a Abs. 2 OR"
   },
   "co.opting_out_requisition": {
     "display": "eine vor Beginn des Geschäftsjahres eingereichte Anmeldung zur Eintragung, zusammen mit der Jahresrechnung des letzten Geschäftsjahres",
@@ -213,7 +216,8 @@
     "display": "CHF 40 Millionen"
   },
   "co.revision_condition": {
-    "display": "zwei der drei folgenden Grössen in zwei aufeinanderfolgenden Geschäftsjahren"
+    "display": "zwei der drei folgenden Grössen in zwei aufeinanderfolgenden Geschäftsjahren",
+    "ref": "Art. 727 Abs. 1 Ziff. 2 OR (SR 220)"
   },
   "co.revision_emplois": {
     "display": "250 Vollzeitstellen"
@@ -572,7 +576,8 @@
     "display": "CHF 26’460"
   },
   "lpp.deduction_coordination_2027": {
-    "display": "CHF 26’880"
+    "display": "CHF 26’880",
+    "ref": "Art. 8 Abs. 1 BVG; Art. 5 BVV 2"
   },
   "lpp.exceptions_opp2": {
     "display": "Arbeitnehmende mit einem auf höchstens drei Monate befristeten Arbeitsvertrag, vorbehaltlich Art. 1k BVV 2, sowie Arbeitnehmende mit einer Nebenerwerbstätigkeit, die bereits für eine Haupterwerbstätigkeit versichert sind oder im Hauptberuf eine selbstständige Erwerbstätigkeit ausüben",
@@ -586,13 +591,15 @@
     "display": "CHF 3’780"
   },
   "lpp.salaire_coordonne_min_2027": {
-    "display": "CHF 3’840"
+    "display": "CHF 3’840",
+    "ref": "Art. 8 Abs. 2 BVG; Art. 5 BVV 2"
   },
   "lpp.salaire_max": {
     "display": "CHF 90’720"
   },
   "lpp.salaire_max_2027": {
-    "display": "CHF 92’160"
+    "display": "CHF 92’160",
+    "ref": "Art. 8 Abs. 1 BVG; Art. 5 BVV 2"
   },
   "lpp.seuil_entree": {
     "display": "CHF 22’680",
@@ -785,7 +792,8 @@
     "ref": "Art. 76a Abs. 2 MWSTV (SR 641.201)"
   },
   "tva.decompte_annuel_plafond": {
-    "display": "CHF 5’005’000"
+    "display": "CHF 5’005’000",
+    "ref": "Art. 35 Abs. 1bis Bst. b und Art. 35a MWSTG; Art. 76a-76c MWSTV (SR 641.201)"
   },
   "tva.decompte_annuel_regularite": {
     "display": "drei vorangegangenen Steuerperioden",
@@ -880,17 +888,20 @@
     "ref": "Art. 25 Abs. 1 MWSTG (SR 641.20)"
   },
   "tva.taux_reduit": {
-    "display": "2.6 %"
+    "display": "2.6 %",
+    "ref": "Art. 25 Abs. 2 MWSTG (SR 641.20)"
   },
   "tva.tdfn_duree_min": {
     "display": "mindestens eine Steuerperiode",
     "ref": "Art. 37 Abs. 4 MWSTG (SR 641.20)"
   },
   "tva.tdfn_plafond_ca": {
-    "display": "CHF 5’024’000"
+    "display": "CHF 5’024’000",
+    "ref": "Art. 37 Abs. 1 MWSTG (SR 641.20)"
   },
   "tva.tdfn_plafond_impot": {
-    "display": "CHF 108’000"
+    "display": "CHF 108’000",
+    "ref": "Art. 37 Abs. 1 MWSTG (SR 641.20)"
   },
   "tva.tdfn_plafonds": {
     "ref": "Art. 37 Abs. 1 MWSTG (SR 641.20)"
@@ -1007,7 +1018,8 @@
     "ref": ""
   },
   "ac.plafond_2027": {
-    "display": "CHF 148’200"
+    "display": "CHF 148’200",
+    "ref": "Art. 3 Abs. 2 AVIG mit Verweis auf Art. 22 Abs. 1 UVV"
   },
   "laa.gain_max_2027": {
     "display": "CHF 148’200",
@@ -1037,7 +1049,8 @@
     "display": "4.35 %"
   },
   "avs.taux_part_salarie_2027": {
-    "display": "5.3 %"
+    "display": "5.3 %",
+    "ref": "Art. 5 Abs. 1 AHVG; Art. 3 IVG; Art. 27 EOG"
   },
   "avs.taux_total_salaire_2027": {
     "display": "10.6 %",
@@ -1063,7 +1076,8 @@
     "ref": "Art. 8 Abs. 1 AHVG; Art. 21 AHVV"
   },
   "avs.ind_bareme_max_2027": {
-    "display": "CHF 61’500"
+    "display": "CHF 61’500",
+    "ref": "Art. 8 Abs. 1 AHVG; Art. 21 AHVV"
   },
   "p3a.max_sans_lpp_2027": {
     "ref": "Art. 7 Abs. 1 Bst. b BVV 3"
@@ -1092,7 +1106,8 @@
     "ref": "Art. 3 Abs. 2 und 3 LAMat-GE (rsGE J 5 07)"
   },
   "ge.amat_taux_part_2027": {
-    "display": "0.029 %"
+    "display": "0.029 %",
+    "ref": "Art. 3 Abs. 2 und 3 LAMat-GE (rsGE J 5 07)"
   },
   "ge.amat_taux_total_2027": {
     "display": "0.058 %",

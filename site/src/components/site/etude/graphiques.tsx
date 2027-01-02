@@ -15,6 +15,7 @@ import type { Locale } from "@/lib/site";
 import { typo } from "@/lib/typo";
 import { formatDate } from "../blocks";
 import "./etude.css";
+import { FiltreTableau } from "./filtre-tableau";
 import { FORMES_BLOCS, FormesBlocRendu, type FormesBloc } from "./formes";
 
 type Serie = { zone: string; unite: string; source: keyof typeof jeu.sources; points: [number, number][] };
@@ -98,6 +99,7 @@ export function ProseGraphiques({ locale, html: brut, rendre, offre }: { locale:
           if (!bloc) throw new Error(`offre inconnue : ${m}`);
           return <Fragment key={i}>{bloc}</Fragment>;
         }
+        if (m === "filtre-tableau") { const t = getT(locale); return <FiltreTableau key={i} label={t("etude:filtre.label")} compte={t("etude:filtre.compte")} />; }
         if ((FORMES_BLOCS as readonly string[]).includes(m)) return <FormesBlocRendu key={i} id={m as FormesBloc} locale={locale} />;
         if (!Object.hasOwn(GRAPHIQUES, m)) throw new Error(`graphique inconnu : ${m}`);
         return <Graphique key={i} id={m as GraphiqueId} locale={locale} />;

@@ -2,9 +2,9 @@
 slug: "guides/obligations-comptables-pme"
 lang: fr
 page_type: guide
-title: "Obligations comptables des PME suisses (CO 957 ss)"
+title: "Obligations comptables en Suisse : checklist des PME"
 description: "Sàrl et SA tiennent une comptabilité complète. Une entreprise individuelle y est tenue si son chiffre d’affaires du dernier exercice atteint {{fact:co.compta_seuil}}."
-h1: "Obligations comptables d'une PME"
+h1: "Obligations comptables d'une PME suisse : liste de contrôle"
 intent: "informationnelle : connaître les obligations comptables d'une entreprise suisse selon le Code des obligations"
 primary_query: "obligation comptable suisse"
 secondary_queries:
@@ -26,9 +26,9 @@ faq:
   - q: "Une Sàrl sans activité doit-elle quand même tenir une comptabilité ?"
     a: "Une Sàrl reste tenue à une comptabilité complète et à des comptes annuels même sans chiffre d'affaires, car l'obligation découle de sa forme de personne morale et non du montant de ses ventes ({{fact:co.compta_obligation|ref}})."
   - q: "Le rapport de gestion peut-il être archivé uniquement sous forme électronique ?"
-    a: "Le rapport de gestion et le rapport de révision se conservent en exemplaire imprimé et signé ({{fact:co.conservation|ref}}). La forme électronique est réservée aux livres et aux pièces comptables, dans les conditions fixées par l'Olico."
+    a: "Le rapport de gestion et le rapport de révision se conservent en exemplaire imprimé et signé (art. 958f al. 2 CO). La forme électronique est réservée aux livres et aux pièces comptables, dans les conditions fixées par l'Olico."
 date_published: "2026-12-21"
-date_modified: "2026-12-22"
+date_modified: "2027-01-02"
 date_verification: "2026-12-21"
 sources:
   - { titre: "Code des obligations (RS 220), art. 957 : obligation de tenir une comptabilité", url: "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/fr#art_957", consulte_le: "2026-12-21" }
@@ -42,6 +42,14 @@ sources:
 ---
 
 Conservez les livres et les pièces comptables pendant {{fact:co.conservation}}.
+
+## Liste de contrôle des obligations comptables, avec l'article de loi
+
+Chaque ligne indique l'obligation, les entreprises concernées, le délai et l'article du code des obligations ou de l'ordonnance qui la fonde. Les sections qui suivent détaillent chaque point.
+
+{{tableau:checklist-comptable}}
+
+Le fichier [liste de contrôle des obligations comptables (CSV)](/donnees/obligations-comptables-suisse-checklist.csv) contient les mêmes lignes en français, en anglais et en allemand. Les termes sont définis dans le [glossaire comptable et fiscal suisse](/fr/guides/glossaire-comptable-fiscal-suisse/).
 
 ## Comptabilité complète ou comptabilité des recettes et des dépenses
 
@@ -65,7 +73,7 @@ La comptabilité se tient dans une langue nationale ou en anglais. Ces principes
 
 Les comptes annuels comprennent le bilan, le compte de résultat et l'annexe ({{fact:co.comptes_annuels_contenu|ref}}). Ils font partie du rapport de gestion. Toutefois, {{fact:co.annexe_dispense}} ({{fact:co.annexe_dispense|ref}}).
 
-Le rapport de gestion est établi et soumis dans les {{fact:co.comptes_delai}} qui suivent la fin de l'exercice à l'organe qui doit l'approuver. Il est signé par le président de l'organe supérieur de direction ou d'administration et par la personne qui répond de son établissement ({{fact:co.comptes_signature|ref}}).
+Le rapport de gestion est établi et soumis dans les {{fact:co.comptes_delai}} qui suivent la fin de l'exercice à l'organe qui doit l'approuver. Il est signé par le président de l'organe supérieur de direction ou d'administration et par la personne qui répond de l'établissement des comptes au sein de l'entreprise ({{fact:co.comptes_signature|ref}}).
 
 Dans une SA ou une Sàrl, l'assemblée générale ordinaire, qui approuve les comptes, se réunit dans les {{fact:co.ag_delai}} qui suivent la clôture ({{fact:co.ag_delai|ref}}). Le calendrier se construit donc à rebours depuis cette assemblée : clôture, bouclement, révision éventuelle, puis convocation.
 

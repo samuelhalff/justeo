@@ -103,10 +103,12 @@
     "ref": "Art. 5 para. 1 and 13 LAVS (RS 831.10); Art. 3 para. 1 LAI; Art. 36 para. 1 OAPG"
   },
   "ch.af_min_enfant": {
-    "display": "CHF 215 per month"
+    "display": "CHF 215 per month",
+    "ref": "Art. 5 para. 1 and 2 LAFam (RS 836.2)"
   },
   "ch.af_min_formation": {
-    "display": "CHF 268 per month"
+    "display": "CHF 268 per month",
+    "ref": "Art. 5 para. 1 and 2 LAFam (RS 836.2)"
   },
   "ch.af_minimum": {
     "ref": "Art. 5 para. 1 and 2 LAFam (RS 836.2)"
@@ -168,7 +170,7 @@
     "ref": "Art. 961 CO (RS 220)"
   },
   "co.grandes_entreprises_dispense": {
-    "display": "where the company or the legal entity controlling it prepares accounts under a recognised accounting standard",
+    "display": "where the company prepares financial statements or consolidated accounts under a recognised accounting standard, or where the legal entity controlling it prepares such consolidated accounts",
     "ref": "Art. 961d para. 1 CO (RS 220)"
   },
   "co.liquidation_appel_creanciers": {
@@ -187,7 +189,8 @@
     "ref": "Art. 727a para. 2 CO"
   },
   "co.opting_out_emplois": {
-    "display": "10 full-time positions"
+    "display": "10 full-time positions",
+    "ref": "Art. 727a para. 2 CO"
   },
   "co.opting_out_requisition": {
     "display": "an application for registration filed before the start of the financial year, together with the accounts for the last financial year",
@@ -213,7 +216,8 @@
     "display": "CHF 40 million"
   },
   "co.revision_condition": {
-    "display": "two of the following three thresholds in two successive financial years"
+    "display": "two of the following three thresholds in two successive financial years",
+    "ref": "Art. 727 para. 1 no. 2 CO (RS 220)"
   },
   "co.revision_emplois": {
     "display": "250 full-time positions"
@@ -572,7 +576,8 @@
     "display": "CHF 26’460"
   },
   "lpp.deduction_coordination_2027": {
-    "display": "CHF 26’880"
+    "display": "CHF 26’880",
+    "ref": "Art. 8 para. 1 LPP; Art. 5 OPP 2"
   },
   "lpp.exceptions_opp2": {
     "display": "employees hired for a limited period not exceeding three months, subject to Art. 1k OPP 2, and those with a secondary activity who are already insured for their main activity or are self-employed in their main activity",
@@ -586,13 +591,15 @@
     "display": "CHF 3’780"
   },
   "lpp.salaire_coordonne_min_2027": {
-    "display": "CHF 3’840"
+    "display": "CHF 3’840",
+    "ref": "Art. 8 para. 2 LPP; Art. 5 OPP 2"
   },
   "lpp.salaire_max": {
     "display": "CHF 90’720"
   },
   "lpp.salaire_max_2027": {
-    "display": "CHF 92’160"
+    "display": "CHF 92’160",
+    "ref": "Art. 8 para. 1 LPP; Art. 5 OPP 2"
   },
   "lpp.seuil_entree": {
     "display": "CHF 22’680",
@@ -785,7 +792,8 @@
     "ref": "Art. 76a para. 2 OTVA (RS 641.201)"
   },
   "tva.decompte_annuel_plafond": {
-    "display": "CHF 5’005’000"
+    "display": "CHF 5’005’000",
+    "ref": "Art. 35 para. 1bis let. b and Art. 35a LTVA; Art. 76a-76c OTVA (RS 641.201)"
   },
   "tva.decompte_annuel_regularite": {
     "display": "three previous tax periods",
@@ -880,17 +888,20 @@
     "ref": "Art. 25 para. 1 LTVA (RS 641.20)"
   },
   "tva.taux_reduit": {
-    "display": "2.6 %"
+    "display": "2.6 %",
+    "ref": "Art. 25 para. 2 LTVA (RS 641.20)"
   },
   "tva.tdfn_duree_min": {
     "display": "at least one tax period",
     "ref": "Art. 37 para. 4 LTVA (RS 641.20)"
   },
   "tva.tdfn_plafond_ca": {
-    "display": "CHF 5’024’000"
+    "display": "CHF 5’024’000",
+    "ref": "Art. 37 para. 1 LTVA (RS 641.20)"
   },
   "tva.tdfn_plafond_impot": {
-    "display": "CHF 108’000"
+    "display": "CHF 108’000",
+    "ref": "Art. 37 para. 1 LTVA (RS 641.20)"
   },
   "tva.tdfn_plafonds": {
     "ref": "Art. 37 para. 1 LTVA (RS 641.20)"
@@ -1007,7 +1018,8 @@
     "ref": ""
   },
   "ac.plafond_2027": {
-    "display": "CHF 148’200"
+    "display": "CHF 148’200",
+    "ref": "Art. 3 para. 2 LACI, referring to Art. 22 para. 1 OLAA"
   },
   "laa.gain_max_2027": {
     "display": "CHF 148’200",
@@ -1037,7 +1049,8 @@
     "display": "4.35 %"
   },
   "avs.taux_part_salarie_2027": {
-    "display": "5.3 %"
+    "display": "5.3 %",
+    "ref": "Art. 5 para. 1 LAVS; Art. 3 LAI; Art. 27 LAPG"
   },
   "avs.taux_total_salaire_2027": {
     "display": "10.6 %",
@@ -1063,7 +1076,8 @@
     "ref": "Art. 8 para. 1 LAVS; Art. 21 RAVS"
   },
   "avs.ind_bareme_max_2027": {
-    "display": "CHF 61’500"
+    "display": "CHF 61’500",
+    "ref": "Art. 8 para. 1 LAVS; Art. 21 RAVS"
   },
   "p3a.max_sans_lpp_2027": {
     "ref": "Art. 7 para. 1 let. b OPP 3"
@@ -1092,7 +1106,8 @@
     "ref": "Art. 3 para. 2 and 3 LAMat-GE (rsGE J 5 07)"
   },
   "ge.amat_taux_part_2027": {
-    "display": "0.029 %"
+    "display": "0.029 %",
+    "ref": "Art. 3 para. 2 and 3 LAMat-GE (rsGE J 5 07)"
   },
   "ge.amat_taux_total_2027": {
     "display": "0.058 %",

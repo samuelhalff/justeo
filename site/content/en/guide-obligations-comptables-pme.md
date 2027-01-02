@@ -2,9 +2,9 @@
 slug: "guides/sme-accounting-obligations"
 lang: "en"
 page_type: "guide"
-title: "Accounting obligations of Swiss SMEs (CO 957 et seq.)"
+title: "Bookkeeping in Switzerland: legal checklist for SMEs"
 description: "A Sàrl or SA must keep full accounts. The same applies to a sole trader whose turnover was at least {{fact:co.compta_seuil}} in the previous financial year."
-h1: "Accounting obligations of an SME"
+h1: "Bookkeeping obligations of a Swiss SME: legal checklist"
 intent: "informational: know the accounting obligations of a Swiss business under the Code of Obligations"
 primary_query: "swiss accounting requirements"
 secondary_queries:
@@ -32,9 +32,9 @@ faq:
   - q: "Does a Sàrl with no activity still have to keep accounts?"
     a: "A Sàrl remains bound to keep full accounts and prepare annual accounts even without turnover, because the obligation stems from its form as a legal entity and not from the amount of its sales ({{fact:co.compta_obligation|ref}})."
   - q: "Can the annual report be archived in electronic form only?"
-    a: "The annual report and the audit report are retained as printed and signed copies ({{fact:co.conservation|ref}}). Electronic form is reserved for the books and accounting vouchers, under the conditions set by the Olico."
+    a: "The annual report and the audit report are retained as printed and signed copies (Art. 958f para. 2 CO). Electronic form is reserved for the books and accounting vouchers, under the conditions set by the Olico."
 date_published: "2026-12-21"
-date_modified: "2026-12-22"
+date_modified: "2027-01-02"
 date_verification: "2026-12-21"
 sources:
   - titre: "Code of Obligations (SR 220), Art. 957: duty to keep accounts"
@@ -65,6 +65,14 @@ sources:
 
 Keep your books and supporting documents for {{fact:co.conservation}}.
 
+## Checklist of bookkeeping obligations, with the article of law
+
+Each row gives the obligation, the businesses concerned, the deadline and the article of the Code of Obligations or of the ordinance behind it. The sections that follow explain each point.
+
+{{tableau:checklist-comptable}}
+
+The file [Swiss bookkeeping obligations checklist (CSV)](/donnees/obligations-comptables-suisse-checklist.csv) contains the same rows in French, English and German. The terms are defined in the [Swiss accounting and tax glossary](/en/guides/swiss-accounting-tax-glossary/).
+
 ## Full accounts or accounts of receipts and expenditure
 
 A Sàrl, an SA or a cooperative must keep full books and prepare annual accounts. Sole traders and partnerships must do the same if turnover in the previous financial year was at least {{fact:co.compta_seuil}} ({{fact:co.compta_obligation|ref}}).
@@ -87,7 +95,7 @@ The accounts are kept in a national language or in English. In practice, these p
 
 The annual accounts comprise the balance sheet, the income statement and the notes ({{fact:co.comptes_annuels_contenu|ref}}). They form part of the annual report. However, {{fact:co.annexe_dispense}} ({{fact:co.annexe_dispense|ref}}).
 
-The annual report is prepared and submitted to the body responsible for approving it within {{fact:co.comptes_delai}} of the end of the financial year. It is signed by the chair of the highest management or administrative body and by the person responsible for preparing it ({{fact:co.comptes_signature|ref}}).
+The annual report is prepared and submitted to the body responsible for approving it within {{fact:co.comptes_delai}} of the end of the financial year. It is signed by the chair of the highest management or administrative body and by the person responsible for financial reporting within the company ({{fact:co.comptes_signature|ref}}).
 
 In an SA or a Sàrl, the ordinary general meeting, which approves the accounts, takes place within {{fact:co.ag_delai}} of the year end ({{fact:co.ag_delai|ref}}). The timetable is therefore built backwards from that meeting: year end, closing, audit if any, then notice of the meeting.
 

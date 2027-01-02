@@ -1232,7 +1232,7 @@
       "id": "co.grandes_entreprises_dispense",
       "value": "renonciation possible aux mentions supplémentaires, flux de trésorerie et rapport annuel si états financiers selon une norme reconnue ou consolidation par une personne morale qui contrôle",
       "unit": "texte",
-      "display": "lorsque l'entreprise ou la personne morale qui la contrôle établit des comptes selon une norme comptable reconnue",
+      "display": "lorsque l'entreprise établit des états financiers ou des comptes consolidés selon une norme comptable reconnue, ou lorsque la personne morale qui la contrôle établit de tels comptes consolidés",
       "valid_for": "en vigueur",
       "canton": "CH",
       "law_ref": "art. 961d al. 1 CO (RS 220)",

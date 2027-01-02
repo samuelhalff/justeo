@@ -35,5 +35,9 @@
     "integrerAide": "Code HTML à coller dans votre page : l’image du graphique, avec la source et un lien vers cette page.",
     "alt": "Part de la raison individuelle, de la Sàrl et de la SA parmi les nouvelles entreprises suisses, par trimestre",
     "credit": "Justeo, d’après la FOSC (amtsblattportal.ch)"
+  },
+  "filtre": {
+    "label": "Filtrer le tableau par branche ou activité",
+    "compte": "{n} lignes affichées"
   }
 }

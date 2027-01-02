@@ -1,0 +1,466 @@
+{
+  "id": "glossaire",
+  "fichier": "glossaire-comptable-fiscal-suisse-fr-en-de.csv",
+  "colonnes": [
+    {
+      "cle": "terme_fr",
+      "titre": {
+        "fr": "Français",
+        "en": "French",
+        "de": "Französisch"
+      }
+    },
+    {
+      "cle": "terme_en",
+      "titre": {
+        "fr": "Anglais",
+        "en": "English",
+        "de": "Englisch"
+      }
+    },
+    {
+      "cle": "terme_de",
+      "titre": {
+        "fr": "Allemand",
+        "en": "German",
+        "de": "Deutsch"
+      }
+    },
+    {
+      "cle": "definition",
+      "titre": {
+        "fr": "Définition",
+        "en": "Definition",
+        "de": "Definition"
+      }
+    },
+    {
+      "cle": "base_liee",
+      "titre": {
+        "fr": "Base légale et source",
+        "en": "Legal basis and source",
+        "de": "Rechtsgrundlage und Quelle"
+      }
+    }
+  ],
+  "lignes": [
+    {
+      "fait": "co.compta_seuil",
+      "terme_fr": "Comptabilité commerciale",
+      "terme_en": "Double-entry bookkeeping and financial reporting",
+      "terme_de": "Kaufmännische Buchführung und Rechnungslegung",
+      "definition": {
+        "fr": "Tenue des comptes et présentation des comptes selon le code des obligations. Elle s'impose aux entreprises individuelles et aux sociétés de personnes qui ont réalisé un chiffre d'affaires d'au moins {{fact:co.compta_seuil}} lors du dernier exercice, ainsi qu'aux personnes morales.",
+        "en": "Keeping accounts and preparing financial statements under the Code of Obligations. It is required of sole proprietorships and partnerships with sales revenue of at least {{fact:co.compta_seuil}} in the last financial year, and of legal entities.",
+        "de": "Buchführung und Rechnungslegung nach dem Obligationenrecht. Pflicht für Einzelunternehmen und Personengesellschaften mit einem Umsatzerlös von mindestens {{fact:co.compta_seuil}} im letzten Geschäftsjahr sowie für juristische Personen."
+      }
+    },
+    {
+      "fait": "co.compta_simplifiee",
+      "terme_fr": "Comptabilité simplifiée (recettes, dépenses, patrimoine)",
+      "terme_en": "Simplified bookkeeping (income, expenditure, assets)",
+      "terme_de": "Vereinfachte Buchführung (Einnahmen, Ausgaben, Vermögenslage)",
+      "definition": {
+        "fr": "Comptabilité limitée aux recettes, aux dépenses et au patrimoine. Elle suffit aux entreprises individuelles et aux sociétés de personnes dont le chiffre d'affaires du dernier exercice est inférieur à {{fact:co.compta_seuil}}.",
+        "en": "Accounts limited to income, expenditure and assets. They are sufficient for sole proprietorships and partnerships whose sales revenue in the last financial year was below {{fact:co.compta_seuil}}.",
+        "de": "Buchführung nur über Einnahmen, Ausgaben und Vermögenslage. Sie genügt für Einzelunternehmen und Personengesellschaften mit weniger als {{fact:co.compta_seuil}} Umsatzerlös im letzten Geschäftsjahr."
+      }
+    },
+    {
+      "fait": "co.compta_principes",
+      "terme_fr": "Principe de régularité",
+      "terme_en": "Principles of proper bookkeeping",
+      "terme_de": "Grundsätze ordnungsmässiger Buchführung",
+      "definition": {
+        "fr": "Règles que toute comptabilité respecte : enregistrement intégral, fidèle et systématique des opérations, une pièce justificative par écriture, clarté, adaptation à la nature et à la taille de l'entreprise, traçabilité.",
+        "en": "The rules all accounts must follow: complete, truthful and systematic recording of transactions, a supporting document for each entry, clarity, fitness for the nature and size of the business, and traceability.",
+        "de": "Regeln, die jede Buchführung einhält: vollständige, wahrheitsgetreue und systematische Erfassung der Geschäftsvorfälle, ein Beleg pro Buchung, Klarheit, Zweckmässigkeit nach Art und Grösse des Unternehmens, Nachprüfbarkeit."
+      }
+    },
+    {
+      "fait": "co.comptes_annuels_contenu",
+      "terme_fr": "Comptes annuels",
+      "terme_en": "Annual accounts",
+      "terme_de": "Jahresrechnung",
+      "definition": {
+        "fr": "Ils se composent du bilan, du compte de résultat et de l'annexe, et sont présentés dans le rapport de gestion.",
+        "en": "They consist of the balance sheet, the income statement and the notes, and are presented in the annual report.",
+        "de": "Sie besteht aus Bilanz, Erfolgsrechnung und Anhang und ist Teil des Geschäftsberichts."
+      }
+    },
+    {
+      "fait": "co.annexe_dispense",
+      "terme_fr": "Annexe",
+      "terme_en": "Notes to the accounts",
+      "terme_de": "Anhang",
+      "definition": {
+        "fr": "Troisième partie des comptes annuels. Les entreprises individuelles et les sociétés de personnes n'ont pas à l'établir si elles ne sont pas soumises aux règles des grandes entreprises.",
+        "en": "The third part of the annual accounts. Sole proprietorships and partnerships need not prepare them unless they are subject to the rules for larger undertakings.",
+        "de": "Dritter Teil der Jahresrechnung. Einzelunternehmen und Personengesellschaften müssen ihn nicht erstellen, wenn sie nicht den Vorschriften für grössere Unternehmen unterstehen."
+      }
+    },
+    {
+      "fait": "co.comptes_delai",
+      "terme_fr": "Rapport de gestion",
+      "terme_en": "Annual report",
+      "terme_de": "Geschäftsbericht",
+      "definition": {
+        "fr": "Document qui contient les comptes annuels. Il est établi et soumis à l'organe compétent pour l'approuver dans les {{fact:co.comptes_delai}} qui suivent la fin de l'exercice.",
+        "en": "The document that contains the annual accounts. It is prepared and submitted to the body responsible for approving it within {{fact:co.comptes_delai}} of the end of the financial year.",
+        "de": "Dokument, das die Jahresrechnung enthält. Er wird innert {{fact:co.comptes_delai}} nach Ablauf des Geschäftsjahres erstellt und dem für die Genehmigung zuständigen Organ vorgelegt."
+      }
+    },
+    {
+      "fait": "co.conservation",
+      "terme_fr": "Conservation des livres et des pièces",
+      "terme_en": "Retention of accounting records",
+      "terme_de": "Aufbewahrung der Geschäftsbücher",
+      "definition": {
+        "fr": "Les livres, les pièces comptables, le rapport de gestion et le rapport de révision sont conservés pendant {{fact:co.conservation}} à compter de la fin de l'exercice.",
+        "en": "The accounting records, supporting documents, annual report and audit report are kept for {{fact:co.conservation}} from the end of the financial year.",
+        "de": "Geschäftsbücher, Buchungsbelege, Geschäftsbericht und Revisionsbericht werden während {{fact:co.conservation}} ab Ablauf des Geschäftsjahres aufbewahrt."
+      }
+    },
+    {
+      "fait": "co.revision_condition",
+      "terme_fr": "Contrôle ordinaire",
+      "terme_en": "Ordinary audit",
+      "terme_de": "Ordentliche Revision",
+      "definition": {
+        "fr": "Révision complète des comptes, imposée notamment aux sociétés qui dépassent, au cours de deux exercices successifs, deux des trois valeurs suivantes : total du bilan de {{fact:co.revision_bilan}}, chiffre d'affaires de {{fact:co.revision_ca}}, {{fact:co.revision_emplois}} en moyenne annuelle.",
+        "en": "A full audit of the accounts, required in particular of companies that exceed two of the following three values in two successive financial years: balance sheet total of {{fact:co.revision_bilan}}, sales revenue of {{fact:co.revision_ca}}, {{fact:co.revision_emplois}} on annual average.",
+        "de": "Umfassende Prüfung der Jahresrechnung. Pflicht namentlich für Gesellschaften, die in zwei aufeinanderfolgenden Geschäftsjahren zwei der drei folgenden Grössen überschreiten: Bilanzsumme von {{fact:co.revision_bilan}}, Umsatzerlös von {{fact:co.revision_ca}}, {{fact:co.revision_emplois}} im Jahresdurchschnitt."
+      }
+    },
+    {
+      "fait": "co.opting_out",
+      "terme_fr": "Renonciation au contrôle restreint (opting-out)",
+      "terme_en": "Waiver of the limited audit (opting-out)",
+      "terme_de": "Verzicht auf die eingeschränkte Revision (Opting-out)",
+      "definition": {
+        "fr": "Une société qui ne compte pas plus de {{fact:co.opting_out_emplois}} en moyenne annuelle peut renoncer au contrôle restreint de ses comptes, avec le consentement de l'ensemble des actionnaires.",
+        "en": "A company with no more than {{fact:co.opting_out_emplois}} on annual average may waive the limited audit of its accounts with the consent of all shareholders.",
+        "de": "Eine Gesellschaft mit nicht mehr als {{fact:co.opting_out_emplois}} im Jahresdurchschnitt kann mit Zustimmung sämtlicher Aktionäre auf die eingeschränkte Revision verzichten."
+      }
+    },
+    {
+      "fait": "co.perte_capital",
+      "terme_fr": "Perte de capital",
+      "terme_en": "Capital loss",
+      "terme_de": "Kapitalverlust",
+      "definition": {
+        "fr": "Situation où, selon les derniers comptes annuels, les actifs après déduction des dettes ne couvrent plus la moitié de la somme du capital-actions et des réserves légales qui ne peuvent pas être remboursées aux actionnaires.",
+        "en": "The situation where, according to the last annual accounts, assets less liabilities no longer cover half of the sum of the share capital and the statutory reserves that may not be repaid to shareholders.",
+        "de": "Lage, in der gemäss der letzten Jahresrechnung die Aktiven abzüglich der Verbindlichkeiten die Hälfte der Summe aus Aktienkapital und nicht an die Aktionäre zurückzahlbaren gesetzlichen Reserven nicht mehr decken."
+      }
+    },
+    {
+      "fait": "co.surendettement",
+      "terme_fr": "Surendettement",
+      "terme_en": "Overindebtedness",
+      "terme_de": "Überschuldung",
+      "definition": {
+        "fr": "Situation où les dettes de la société ne sont plus couvertes par ses actifs. S'il existe des raisons sérieuses de l'admettre, le conseil d'administration établit immédiatement des comptes intermédiaires à la valeur d'exploitation et à la valeur de liquidation.",
+        "en": "The situation where a company's liabilities are no longer covered by its assets. If there is good cause to suspect it, the board of directors immediately prepares interim accounts at going-concern and liquidation values.",
+        "de": "Lage, in der die Verbindlichkeiten der Gesellschaft nicht mehr durch die Aktiven gedeckt sind. Besteht begründete Besorgnis, erstellt der Verwaltungsrat unverzüglich je einen Zwischenabschluss zu Fortführungswerten und zu Veräusserungswerten."
+      }
+    },
+    {
+      "fait": "co.surendettement_postposition",
+      "terme_fr": "Postposition de créances",
+      "terme_en": "Subordination of claims",
+      "terme_de": "Rangrücktritt",
+      "definition": {
+        "fr": "Accord par lequel des créanciers ajournent leurs créances et acceptent de passer après tous les autres créanciers, à hauteur de l'insuffisance d'actif, intérêts compris. Le conseil d'administration n'a alors pas à aviser le tribunal du surendettement.",
+        "en": "An agreement by which creditors defer their claims and accept that they rank behind all other creditors, to the extent of the shortfall in assets, including interest. The board of directors then does not have to notify the court of the overindebtedness.",
+        "de": "Vereinbarung, mit der Gläubiger ihre Forderungen stunden und im Umfang der Unterdeckung, einschliesslich Zinsen, hinter alle anderen Gläubiger zurücktreten. Der Verwaltungsrat muss das Gericht dann nicht über die Überschuldung benachrichtigen."
+      }
+    },
+    {
+      "fait": "co.sa_capital_min",
+      "terme_fr": "Capital-actions",
+      "terme_en": "Share capital",
+      "terme_de": "Aktienkapital",
+      "definition": {
+        "fr": "Capital de la société anonyme. Il ne peut pas être inférieur à {{fact:co.sa_capital_min}}.",
+        "en": "The capital of a company limited by shares (SA). It may not be less than {{fact:co.sa_capital_min}}.",
+        "de": "Kapital der Aktiengesellschaft. Es beträgt mindestens {{fact:co.sa_capital_min}}."
+      }
+    },
+    {
+      "fait": "co.sarl_capital_min",
+      "terme_fr": "Capital social",
+      "terme_en": "Nominal capital",
+      "terme_de": "Stammkapital",
+      "definition": {
+        "fr": "Capital de la société à responsabilité limitée. Il ne peut pas être inférieur à {{fact:co.sarl_capital_min}}.",
+        "en": "The capital of a limited liability company (Sàrl). It may not be less than {{fact:co.sarl_capital_min}}.",
+        "de": "Kapital der Gesellschaft mit beschränkter Haftung. Es beträgt mindestens {{fact:co.sarl_capital_min}}."
+      }
+    },
+    {
+      "fait": "co.acte_authentique",
+      "terme_fr": "Acte authentique",
+      "terme_en": "Public deed",
+      "terme_de": "Öffentliche Urkunde",
+      "definition": {
+        "fr": "Forme exigée pour fonder une société anonyme ou une société à responsabilité limitée : les fondateurs y déclarent fonder la société, arrêtent les statuts et désignent les organes.",
+        "en": "The form required to set up a company limited by shares or a limited liability company: in it the founders declare that they are founding the company, adopt the articles of association and appoint the governing bodies.",
+        "de": "Form, die für die Gründung einer Aktiengesellschaft oder einer GmbH verlangt ist: Die Gründer erklären darin, die Gesellschaft zu gründen, legen die Statuten fest und bestellen die Organe."
+      }
+    },
+    {
+      "fait": "co.apport_nature",
+      "terme_fr": "Apport en nature",
+      "terme_en": "Contribution in kind",
+      "terme_de": "Sacheinlage",
+      "definition": {
+        "fr": "Libération du capital par un bien autre que de l'argent. Les statuts en mentionnent l'objet et l'évaluation, et les fondateurs en rendent compte dans un rapport de fondation vérifié par un réviseur agréé.",
+        "en": "Paying up capital with an asset other than money. The articles of association state its object and valuation, and the founders account for it in a formation report verified by a licensed auditor.",
+        "de": "Liberierung des Kapitals durch einen anderen Vermögenswert als Geld. Die Statuten nennen Gegenstand und Bewertung, und die Gründer legen in einem von einem zugelassenen Revisor geprüften Gründungsbericht Rechenschaft ab."
+      }
+    },
+    {
+      "fait": "co.ri_seuil",
+      "terme_fr": "Inscription au registre du commerce",
+      "terme_en": "Entry in the commercial register",
+      "terme_de": "Eintragung ins Handelsregister",
+      "definition": {
+        "fr": "Une personne physique qui exploite une entreprise et a réalisé un chiffre d'affaires d'au moins {{fact:co.ri_seuil}} au cours du précédent exercice doit faire inscrire son entreprise individuelle au registre du commerce.",
+        "en": "A natural person who runs a business and had sales revenue of at least {{fact:co.ri_seuil}} in the previous financial year must have the sole proprietorship entered in the commercial register.",
+        "de": "Eine natürliche Person, die ein Gewerbe betreibt und im letzten Geschäftsjahr einen Umsatzerlös von mindestens {{fact:co.ri_seuil}} erzielt hat, muss ihr Einzelunternehmen ins Handelsregister eintragen lassen."
+      }
+    },
+    {
+      "fait": "co.ag_delai",
+      "terme_fr": "Assemblée générale ordinaire",
+      "terme_en": "Annual general meeting",
+      "terme_de": "Ordentliche Generalversammlung",
+      "definition": {
+        "fr": "Réunion annuelle des actionnaires (ou des associés d'une Sàrl). Elle a lieu dans les {{fact:co.ag_delai}} qui suivent la clôture de l'exercice.",
+        "en": "The yearly meeting of shareholders (or of the members of a Sàrl). It takes place within {{fact:co.ag_delai}} of the end of the financial year.",
+        "de": "Jährliche Versammlung der Aktionäre (oder der Gesellschafter einer GmbH). Sie findet innert {{fact:co.ag_delai}} nach Schluss des Geschäftsjahres statt."
+      }
+    },
+    {
+      "fait": "lifd.impot_benefice_pm",
+      "terme_fr": "Impôt fédéral direct sur le bénéfice",
+      "terme_en": "Direct federal tax on profit",
+      "terme_de": "Gewinnsteuer des Bundes",
+      "definition": {
+        "fr": "Impôt de la Confédération sur le bénéfice net des sociétés de capitaux et des sociétés coopératives. Son taux est de {{fact:lifd.impot_benefice_pm}}.",
+        "en": "The Confederation's tax on the net profit of companies limited by shares, limited liability companies and cooperatives. The rate is {{fact:lifd.impot_benefice_pm}}.",
+        "de": "Steuer des Bundes auf dem Reingewinn der Kapitalgesellschaften und Genossenschaften. Der Satz beträgt {{fact:lifd.impot_benefice_pm}}."
+      }
+    },
+    {
+      "fait": "lia.impot_anticipe",
+      "terme_fr": "Impôt anticipé",
+      "terme_en": "Withholding tax",
+      "terme_de": "Verrechnungssteuer",
+      "definition": {
+        "fr": "Impôt fédéral prélevé à la source, notamment sur les revenus de capitaux mobiliers comme les dividendes. Sur ces revenus, il s'élève à {{fact:lia.impot_anticipe}} de la prestation imposable.",
+        "en": "A federal tax deducted at source, in particular on income from movable capital such as dividends. On that income it amounts to {{fact:lia.impot_anticipe}} of the taxable payment.",
+        "de": "An der Quelle erhobene Bundessteuer, namentlich auf Kapitalerträgen wie Dividenden. Auf diesen Erträgen beträgt sie {{fact:lia.impot_anticipe}} der steuerbaren Leistung."
+      }
+    },
+    {
+      "fait": "lia.procedure_declaration",
+      "terme_fr": "Procédure de déclaration",
+      "terme_en": "Notification procedure",
+      "terme_de": "Meldeverfahren",
+      "definition": {
+        "fr": "Manière de s'acquitter de l'impôt anticipé en déclarant la prestation au lieu de payer l'impôt. Elle est admise notamment pour les dividendes versés au sein d'un groupe.",
+        "en": "A way of meeting the withholding tax obligation by reporting the payment instead of paying the tax. It is permitted in particular for dividends paid within a group.",
+        "de": "Erfüllung der Verrechnungssteuerpflicht durch Meldung der Leistung statt durch Entrichtung der Steuer. Es ist namentlich für Dividenden innerhalb eines Konzerns zulässig."
+      }
+    },
+    {
+      "fait": "lifd.reclamation_delai",
+      "terme_fr": "Réclamation",
+      "terme_en": "Objection",
+      "terme_de": "Einsprache",
+      "definition": {
+        "fr": "Contestation écrite d'une décision de taxation, adressée à l'autorité de taxation dans les {{fact:lifd.reclamation_delai}}.",
+        "en": "A written challenge to a tax assessment, sent to the assessing authority within {{fact:lifd.reclamation_delai}}.",
+        "de": "Schriftliche Anfechtung einer Veranlagungsverfügung bei der Veranlagungsbehörde innert {{fact:lifd.reclamation_delai}}."
+      }
+    },
+    {
+      "fait": "tva.seuil",
+      "terme_fr": "Libération de l'assujettissement à la TVA",
+      "terme_en": "Exemption from VAT liability",
+      "terme_de": "Befreiung von der Mehrwertsteuerpflicht",
+      "definition": {
+        "fr": "Une entreprise n'est pas assujettie à la TVA tant que son chiffre d'affaires annuel provenant de prestations qui ne sont pas exclues du champ de l'impôt reste inférieur à {{fact:tva.seuil}}.",
+        "en": "A business is not liable for VAT as long as its annual turnover from supplies that are not exempt without credit stays below {{fact:tva.seuil}}.",
+        "de": "Ein Unternehmen ist von der Mehrwertsteuerpflicht befreit, solange sein Jahresumsatz aus Leistungen, die nicht von der Steuer ausgenommen sind, unter {{fact:tva.seuil}} bleibt."
+      }
+    },
+    {
+      "fait": "tva.taux_normal",
+      "terme_fr": "Taux normal de la TVA",
+      "terme_en": "Standard VAT rate",
+      "terme_de": "Normalsatz der Mehrwertsteuer",
+      "definition": {
+        "fr": "Taux qui s'applique aux prestations pour lesquelles la loi ne prévoit ni le taux réduit ni le taux spécial de l'hébergement : {{fact:tva.taux_normal}}.",
+        "en": "The rate that applies to supplies for which the law provides neither the reduced rate nor the special rate for accommodation: {{fact:tva.taux_normal}}.",
+        "de": "Satz für Leistungen, für die das Gesetz weder den reduzierten Satz noch den Sondersatz für Beherbergung vorsieht: {{fact:tva.taux_normal}}."
+      }
+    },
+    {
+      "fait": "tva.tdfn_plafond_ca",
+      "terme_fr": "Méthode des taux de la dette fiscale nette (TDFN)",
+      "terme_en": "Net tax rate method",
+      "terme_de": "Saldosteuersatzmethode",
+      "definition": {
+        "fr": "Décompte simplifié de la TVA : l'impôt dû se calcule en multipliant le chiffre d'affaires, TVA comprise, par le taux fixé pour la branche. Elle est ouverte aux assujettis dont le chiffre d'affaires annuel ne dépasse pas {{fact:tva.tdfn_plafond_ca}} et dont l'impôt dû ne dépasse pas {{fact:tva.tdfn_plafond_impot}}.",
+        "en": "A simplified way of accounting for VAT: the tax due is the turnover including VAT multiplied by the rate set for the branch. It is open to taxable persons whose annual turnover does not exceed {{fact:tva.tdfn_plafond_ca}} and whose tax due does not exceed {{fact:tva.tdfn_plafond_impot}}.",
+        "de": "Vereinfachte Abrechnung der Mehrwertsteuer: Die geschuldete Steuer ergibt sich aus dem Umsatz einschliesslich Steuer, multipliziert mit dem Satz der Branche. Sie steht steuerpflichtigen Personen offen, deren Jahresumsatz {{fact:tva.tdfn_plafond_ca}} und deren geschuldete Steuer {{fact:tva.tdfn_plafond_impot}} nicht übersteigt."
+      }
+    },
+    {
+      "fait": "tva.delai_decompte",
+      "terme_fr": "Décompte TVA",
+      "terme_en": "VAT return",
+      "terme_de": "Mehrwertsteuerabrechnung",
+      "definition": {
+        "fr": "Déclaration de l'impôt dû pour une période de décompte. Elle est remise à l'Administration fédérale des contributions dans les {{fact:tva.delai_decompte}} qui suivent la fin de la période.",
+        "en": "The declaration of the tax due for a reporting period. It is filed with the Federal Tax Administration within {{fact:tva.delai_decompte}} of the end of the period.",
+        "de": "Deklaration der für eine Abrechnungsperiode geschuldeten Steuer. Sie wird innert {{fact:tva.delai_decompte}} nach Ablauf der Periode bei der Eidgenössischen Steuerverwaltung eingereicht."
+      }
+    },
+    {
+      "fait": "avs.taux_total_salaire_2027",
+      "terme_fr": "Cotisations AVS/AI/APG",
+      "terme_en": "AVS/AI/APG contributions",
+      "terme_de": "AHV/IV/EO-Beiträge",
+      "definition": {
+        "fr": "Cotisations à l'assurance-vieillesse et survivants, à l'assurance-invalidité et aux allocations pour perte de gain. En 2027, elles s'élèvent à {{fact:avs.taux_total_salaire_2027}} du salaire, dont {{fact:avs.taux_part_salarie_2027}} à la charge de l'employeur et autant à la charge du salarié.",
+        "en": "Contributions to old-age and survivors' insurance, invalidity insurance and the loss-of-earnings scheme. In 2027 they amount to {{fact:avs.taux_total_salaire_2027}} of salary, of which {{fact:avs.taux_part_salarie_2027}} is paid by the employer and the same by the employee.",
+        "de": "Beiträge an die Alters- und Hinterlassenenversicherung, die Invalidenversicherung und die Erwerbsersatzordnung. 2027 betragen sie {{fact:avs.taux_total_salaire_2027}} des Lohnes, davon {{fact:avs.taux_part_salarie_2027}} zulasten des Arbeitgebers und ebenso viel zulasten der Arbeitnehmenden."
+      }
+    },
+    {
+      "fait": "avs.franchise_retraite_2027",
+      "terme_fr": "Franchise de cotisation après l'âge de référence",
+      "terme_en": "Contribution allowance after reference age",
+      "terme_de": "Freibetrag nach dem Referenzalter",
+      "definition": {
+        "fr": "Part du salaire d'une personne qui a atteint l'âge de référence sur laquelle aucune cotisation AVS/AI/APG n'est perçue : {{fact:avs.franchise_retraite_2027}} par an et par employeur en 2027. Le salarié peut y renoncer.",
+        "en": "The part of the salary of a person who has reached reference age on which no AVS/AI/APG contributions are levied: {{fact:avs.franchise_retraite_2027}} per year and per employer in 2027. The employee may waive it.",
+        "de": "Teil des Lohnes einer Person nach Erreichen des Referenzalters, auf dem keine AHV/IV/EO-Beiträge erhoben werden: 2027 {{fact:avs.franchise_retraite_2027}} pro Jahr und Arbeitgeber. Die versicherte Person kann darauf verzichten."
+      }
+    },
+    {
+      "fait": "avs.franchise_salaire_minime_2027",
+      "terme_fr": "Salaire de minime importance",
+      "terme_en": "Low-value salary",
+      "terme_de": "Geringfügiger Lohn",
+      "definition": {
+        "fr": "Salaire qui ne dépasse pas {{fact:avs.franchise_salaire_minime_2027}} par année civile et par employeur en 2027. Les cotisations ne sont alors perçues qu'à la demande du salarié, sauf exceptions prévues par le règlement.",
+        "en": "A salary of no more than {{fact:avs.franchise_salaire_minime_2027}} per calendar year and per employer in 2027. Contributions are then levied only at the employee's request, subject to the exceptions in the regulation.",
+        "de": "Lohn, der 2027 {{fact:avs.franchise_salaire_minime_2027}} pro Kalenderjahr und Arbeitgeber nicht übersteigt. Beiträge werden dann nur auf Verlangen der Arbeitnehmenden erhoben, unter Vorbehalt der Ausnahmen der Verordnung."
+      }
+    },
+    {
+      "fait": "ac.taux_total_2027",
+      "terme_fr": "Cotisation à l'assurance-chômage (AC)",
+      "terme_en": "Unemployment insurance contribution (AC)",
+      "terme_de": "Beitrag an die Arbeitslosenversicherung (ALV)",
+      "definition": {
+        "fr": "Cotisation de {{fact:ac.taux_total_2027}} du salaire, perçue jusqu'au montant maximal du gain assuré ({{fact:ac.plafond_2027}} par an en 2027) et partagée par moitié entre l'employeur et le salarié.",
+        "en": "A contribution of {{fact:ac.taux_total_2027}} of salary, levied up to the maximum insured earnings ({{fact:ac.plafond_2027}} per year in 2027) and shared equally between employer and employee.",
+        "de": "Beitrag von {{fact:ac.taux_total_2027}} des Lohnes, erhoben bis zum Höchstbetrag des versicherten Verdienstes (2027 {{fact:ac.plafond_2027}} pro Jahr) und je zur Hälfte von Arbeitgeber und Arbeitnehmenden getragen."
+      }
+    },
+    {
+      "fait": "laa.gain_max_2027",
+      "terme_fr": "Gain assuré maximal (LAA)",
+      "terme_en": "Maximum insured earnings (accident insurance)",
+      "terme_de": "Höchstbetrag des versicherten Verdienstes (UVG)",
+      "definition": {
+        "fr": "Plafond du salaire pris en compte par l'assurance-accidents obligatoire : {{fact:laa.gain_max_2027}} par an en 2027.",
+        "en": "The ceiling on salary taken into account by compulsory accident insurance: {{fact:laa.gain_max_2027}} per year in 2027.",
+        "de": "Obergrenze des Lohnes, den die obligatorische Unfallversicherung berücksichtigt: 2027 {{fact:laa.gain_max_2027}} pro Jahr."
+      }
+    },
+    {
+      "fait": "laa.anp_seuil",
+      "terme_fr": "Assurance contre les accidents non professionnels (ANP)",
+      "terme_en": "Non-occupational accident insurance (ANP)",
+      "terme_de": "Nichtberufsunfallversicherung (NBU)",
+      "definition": {
+        "fr": "Couverture des accidents survenus hors du travail. Les travailleurs à temps partiel en bénéficient aussi s'ils sont occupés au moins {{fact:laa.anp_seuil}} chez un employeur.",
+        "en": "Cover for accidents that happen outside work. Part-time employees are also covered if they work at least {{fact:laa.anp_seuil}} for one employer.",
+        "de": "Deckung für Unfälle ausserhalb der Arbeit. Teilzeitbeschäftigte sind ebenfalls versichert, wenn sie bei einem Arbeitgeber mindestens {{fact:laa.anp_seuil}} arbeiten."
+      }
+    },
+    {
+      "fait": "lpp.seuil_entree_2027",
+      "terme_fr": "Seuil d'entrée LPP",
+      "terme_en": "BVG entry threshold",
+      "terme_de": "BVG-Eintrittsschwelle",
+      "definition": {
+        "fr": "Salaire annuel à partir duquel un salarié est soumis à la prévoyance professionnelle obligatoire : plus de {{fact:lpp.seuil_entree_2027}} chez un même employeur en 2027.",
+        "en": "The annual salary above which an employee is subject to compulsory occupational pension cover: more than {{fact:lpp.seuil_entree_2027}} from one employer in 2027.",
+        "de": "Jahreslohn, ab dem Arbeitnehmende der obligatorischen beruflichen Vorsorge unterstehen: 2027 mehr als {{fact:lpp.seuil_entree_2027}} beim selben Arbeitgeber."
+      }
+    },
+    {
+      "fait": "lpp.deduction_coordination_2027",
+      "terme_fr": "Salaire coordonné",
+      "terme_en": "Coordinated salary",
+      "terme_de": "Koordinierter Lohn",
+      "definition": {
+        "fr": "Part du salaire annuel assurée dans la prévoyance professionnelle obligatoire : celle qui se situe entre {{fact:lpp.deduction_coordination_2027}} (déduction de coordination) et {{fact:lpp.salaire_max_2027}} en 2027, avec un minimum de {{fact:lpp.salaire_coordonne_min_2027}}.",
+        "en": "The part of annual salary insured under compulsory occupational pension cover: the part between {{fact:lpp.deduction_coordination_2027}} (coordination deduction) and {{fact:lpp.salaire_max_2027}} in 2027, with a minimum of {{fact:lpp.salaire_coordonne_min_2027}}.",
+        "de": "Teil des Jahreslohnes, der in der obligatorischen beruflichen Vorsorge versichert ist: 2027 der Teil zwischen {{fact:lpp.deduction_coordination_2027}} (Koordinationsabzug) und {{fact:lpp.salaire_max_2027}}, mindestens {{fact:lpp.salaire_coordonne_min_2027}}."
+      }
+    },
+    {
+      "fait": "lpp.bonifications_vieillesse",
+      "terme_fr": "Bonifications de vieillesse",
+      "terme_en": "Retirement credits",
+      "terme_de": "Altersgutschriften",
+      "definition": {
+        "fr": "Montants crédités chaque année sur l'avoir de vieillesse, en pour-cent du salaire coordonné : {{fact:lpp.bonif_25_34}} de 25 à 34 ans, {{fact:lpp.bonif_35_44}} de 35 à 44 ans, {{fact:lpp.bonif_45_54}} de 45 à 54 ans, {{fact:lpp.bonif_55_65}} de 55 à 65 ans.",
+        "en": "Amounts credited each year to the retirement assets, as a percentage of the coordinated salary: {{fact:lpp.bonif_25_34}} from age 25 to 34, {{fact:lpp.bonif_35_44}} from 35 to 44, {{fact:lpp.bonif_45_54}} from 45 to 54, {{fact:lpp.bonif_55_65}} from 55 to 65.",
+        "de": "Beträge, die dem Altersguthaben jedes Jahr gutgeschrieben werden, in Prozenten des koordinierten Lohnes: {{fact:lpp.bonif_25_34}} von 25 bis 34 Jahren, {{fact:lpp.bonif_35_44}} von 35 bis 44, {{fact:lpp.bonif_45_54}} von 45 bis 54, {{fact:lpp.bonif_55_65}} von 55 bis 65."
+      }
+    },
+    {
+      "fait": "p3a.max_avec_lpp_2027",
+      "terme_fr": "Pilier 3a",
+      "terme_en": "Pillar 3a",
+      "terme_de": "Säule 3a",
+      "definition": {
+        "fr": "Prévoyance individuelle liée, dont les cotisations sont déductibles du revenu jusqu'à un plafond annuel ordinaire : {{fact:p3a.max_avec_lpp_2027}} en 2027 pour une personne affiliée à une institution de prévoyance.",
+        "en": "Tied private pension provision, whose contributions are deductible from income up to an ordinary annual ceiling: {{fact:p3a.max_avec_lpp_2027}} in 2027 for a person who belongs to a pension fund.",
+        "de": "Gebundene Selbstvorsorge, deren Beiträge bis zu einem ordentlichen jährlichen Höchstbetrag vom Einkommen abziehbar sind: 2027 {{fact:p3a.max_avec_lpp_2027}} für Personen, die einer Vorsorgeeinrichtung angehören."
+      }
+    },
+    {
+      "fait": "ch.af_minimum",
+      "terme_fr": "Allocations familiales",
+      "terme_en": "Family allowances",
+      "terme_de": "Familienzulagen",
+      "definition": {
+        "fr": "Prestations versées pour les enfants. Le droit fédéral fixe un minimum de {{fact:ch.af_min_enfant}} pour l'allocation pour enfant et de {{fact:ch.af_min_formation}} pour l'allocation de formation ; les cantons peuvent prévoir davantage.",
+        "en": "Benefits paid for children. Federal law sets a minimum of {{fact:ch.af_min_enfant}} for the child allowance and {{fact:ch.af_min_formation}} for the education allowance; cantons may provide more.",
+        "de": "Leistungen für Kinder. Das Bundesrecht legt ein Minimum von {{fact:ch.af_min_enfant}} für die Kinderzulage und von {{fact:ch.af_min_formation}} für die Ausbildungszulage fest; die Kantone können höhere Ansätze vorsehen."
+      }
+    },
+    {
+      "fait": "lp.opposition_delai",
+      "terme_fr": "Opposition au commandement de payer",
+      "terme_en": "Objection to a payment order",
+      "terme_de": "Rechtsvorschlag",
+      "definition": {
+        "fr": "Déclaration par laquelle le débiteur conteste la poursuite. Elle se fait dès la notification du commandement de payer, auprès de celui qui le remet, ou dans les {{fact:lp.opposition_delai}} qui suivent, auprès de l'office des poursuites.",
+        "en": "The debtor's declaration contesting debt enforcement proceedings. It is made on service of the payment order, to the person serving it, or within {{fact:lp.opposition_delai}} afterwards, to the debt enforcement office.",
+        "de": "Erklärung, mit der der Schuldner die Betreibung bestreitet. Sie erfolgt sofort bei der Zustellung des Zahlungsbefehls gegenüber dem Überbringer oder innert {{fact:lp.opposition_delai}} danach beim Betreibungsamt."
+      }
+    }
+  ]
+}

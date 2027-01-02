@@ -49,6 +49,11 @@ export const ROUTES = {
   "guide-formes-juridiques": { type: "guide", slugs: fed("guides/formes-juridiques-nouvelles-entreprises", "guides/legal-forms-new-businesses-switzerland", "ratgeber/rechtsformen-neue-unternehmen-schweiz") },
   /* Montants sociaux 2027 (AVS, 3a, LPP) par profil : faits du registre, communiqués du Conseil fédéral. */
   "guide-montants-2027": { type: "guide", slugs: fed("guides/montants-sociaux-2027-independants-pme", "guides/social-insurance-amounts-2027-self-employed-smes", "ratgeber/sozialversicherungen-betraege-2027-selbststaendige-kmu") },
+  /* Tableaux de données citables (src/lib/tableaux.ts) : jeu de données, tableau de la page et fichier à télécharger. */
+  "guide-honoraires-fiduciaire-geneve": { type: "guide", slugs: fed("guides/honoraires-fiduciaire-geneve", "guides/fiduciary-fees-geneva", "ratgeber/treuhand-honorar-genf") },
+  "guide-tdfn-2027": { type: "guide", slugs: fed("guides/taux-dette-fiscale-nette-2027-branches", "guides/net-tax-rates-2027-by-sector", "ratgeber/saldosteuersaetze-2027-branchen") },
+  "guide-charges-patronales-cantons-2027": { type: "guide", slugs: fed("guides/charges-patronales-cantons-2027", "guides/employer-contributions-by-canton-2027", "ratgeber/arbeitgeberbeitraege-kantone-2027") },
+  "guide-glossaire": { type: "guide", slugs: fed("guides/glossaire-comptable-fiscal-suisse", "guides/swiss-accounting-tax-glossary", "ratgeber/glossar-buchhaltung-steuern-schweiz") },
   /* Modèles gratuits (lettres et requêtes à adapter, téléchargement .docx dans public/modeles/<langue>/). */
   modeles: { type: "hub-modeles", slugs: fed("modeles", "templates", "vorlagen") },
   "modele-rappel-mise-en-demeure": { type: "modele", slugs: fed("modeles/rappel-mise-en-demeure", "templates/payment-reminder-formal-notice", "vorlagen/zahlungserinnerung-mahnung") },
@@ -85,6 +90,7 @@ export const SERVICE_IDS = [
 export const GUIDE_IDS = [
   "guide-declaration-impot-geneve", "guide-tva-immatriculation", "guide-creer-sarl-geneve",
   "guide-frontaliers-quasi-residents-geneve", "guide-obligations-comptables-pme", "guide-premier-employe", "guide-secteur-fiduciaire-chiffres", "guide-montants-2027", "guide-formes-juridiques",
+  "guide-charges-patronales-cantons-2027", "guide-tdfn-2027", "guide-honoraires-fiduciaire-geneve", "guide-glossaire",
 ] as const satisfies readonly RouteId[];
 export const MODELE_IDS = [
   "modele-rappel-mise-en-demeure", "modele-requisition-poursuite", "modele-continuer-poursuite", "modele-resiliation-contrat-travail", "modele-procuration-fiscale",

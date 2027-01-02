@@ -2,9 +2,9 @@
 slug: "ratgeber/buchfuehrungspflicht-kmu"
 lang: "de"
 page_type: "guide"
-title: "Buchführungspflicht der Schweizer KMU (OR 957 ff.)"
+title: "Buchführungspflicht Schweiz: Checkliste für KMU"
 description: "GmbH und AG führen eine doppelte Buchhaltung. Für Einzelunternehmen gilt dies bei einem Umsatz von mindestens {{fact:co.compta_seuil}} im letzten Geschäftsjahr."
-h1: "Buchführungspflicht eines KMU"
+h1: "Buchführungspflicht eines Schweizer KMU: Checkliste mit Gesetzesartikeln"
 intent: "informativ: die Buchführungspflichten eines Schweizer Unternehmens nach dem Obligationenrecht kennen"
 primary_query: "buchführungspflicht schweiz"
 secondary_queries:
@@ -32,9 +32,9 @@ faq:
   - q: "Muss eine GmbH ohne Geschäftstätigkeit trotzdem Buch führen?"
     a: "Eine GmbH muss auch ohne Umsatz eine doppelte Buchhaltung führen und eine Jahresrechnung erstellen, weil sich die Pflicht aus ihrer Form als juristische Person ergibt und nicht aus der Höhe ihrer Verkäufe ({{fact:co.compta_obligation|ref}})."
   - q: "Darf der Geschäftsbericht ausschliesslich elektronisch archiviert werden?"
-    a: "Geschäftsbericht und Revisionsbericht sind schriftlich und unterzeichnet aufzubewahren ({{fact:co.conservation|ref}}). Die elektronische Form ist den Geschäftsbüchern und Buchungsbelegen vorbehalten, unter den Voraussetzungen der GeBüV."
+    a: "Geschäftsbericht und Revisionsbericht sind schriftlich und unterzeichnet aufzubewahren (Art. 958f Abs. 2 OR). Die elektronische Form ist den Geschäftsbüchern und Buchungsbelegen vorbehalten, unter den Voraussetzungen der GeBüV."
 date_published: "2026-12-21"
-date_modified: "2026-12-22"
+date_modified: "2027-01-02"
 date_verification: "2026-12-21"
 sources:
   - titre: "Obligationenrecht (SR 220), Art. 957: Pflicht zur Buchführung"
@@ -64,6 +64,14 @@ sources:
 ---
 
 Bewahren Sie Geschäftsbücher und Buchungsbelege {{fact:co.conservation}} auf.
+
+## Checkliste der Buchführungspflichten mit Gesetzesartikel
+
+Jede Zeile nennt die Pflicht, die betroffenen Unternehmen, die Frist und den Artikel des Obligationenrechts oder der Verordnung, auf dem sie beruht. Die folgenden Abschnitte erläutern jeden Punkt.
+
+{{tableau:checklist-comptable}}
+
+Die Datei [Checkliste Buchführungspflichten Schweiz (CSV)](/donnees/obligations-comptables-suisse-checklist.csv) enthält dieselben Zeilen auf Französisch, Englisch und Deutsch. Die Begriffe sind im [Glossar Buchhaltung und Steuern Schweiz](/de/ratgeber/glossar-buchhaltung-steuern-schweiz/) definiert.
 
 ## Doppelte Buchhaltung oder Einnahmen-Ausgaben-Rechnung
 

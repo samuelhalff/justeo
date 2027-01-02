@@ -1,0 +1,1192 @@
+{
+  "id": "charges-cantons-2027",
+  "fichier": "charges-patronales-cantons-2027.csv",
+  "source": {
+    "titre": "Arten und Ansätze der Familienzulagen nach dem FamZG, dem FLG und den kantonalen Gesetzen 2027 / Genres et montants des allocations familiales selon la LAFam, la LFA et les lois cantonales 2027 (BSV/OFAS, Stand 10.12.2026)",
+    "url": "https://www.bsv.admin.ch/dam/de/sd-web/eTEJAvQCrcOa/Ans%C3%A4tze%20FamZ-Montants%20AFam-2027.pdf",
+    "date_checked": "2027-01-02"
+  },
+  "colonnes": [
+    {
+      "cle": "canton",
+      "titre": {
+        "fr": "Canton",
+        "en": "Canton",
+        "de": "Kanton"
+      }
+    },
+    {
+      "cle": "taux",
+      "titre": {
+        "fr": "Caisse cantonale d'allocations familiales, taux employeur",
+        "en": "Cantonal family allowance fund, employer rate",
+        "de": "Kantonale Familienausgleichskasse, Arbeitgeberbeitrag"
+      }
+    },
+    {
+      "cle": "enfant",
+      "titre": {
+        "fr": "Allocation pour enfant, par mois",
+        "en": "Child allowance, per month",
+        "de": "Kinderzulage, pro Monat"
+      }
+    },
+    {
+      "cle": "formation",
+      "titre": {
+        "fr": "Allocation de formation, par mois",
+        "en": "Education allowance, per month",
+        "de": "Ausbildungszulage, pro Monat"
+      }
+    },
+    {
+      "cle": "autres",
+      "titre": {
+        "fr": "Autres contributions cantonales sur les salaires",
+        "en": "Other cantonal contributions on salaries",
+        "de": "Weitere kantonale Beiträge auf den Löhnen"
+      }
+    }
+  ],
+  "lignes": [
+    {
+      "code": "ZH",
+      "canton": {
+        "fr": "Zurich (ZH)",
+        "en": "Zurich (ZH)",
+        "de": "Zürich (ZH)"
+      },
+      "taux": {
+        "fr": "1,025 %",
+        "en": "1.025 %",
+        "de": "1.025 %"
+      },
+      "taux_num": 1.025,
+      "enfant": {
+        "fr": "CHF 215 / 268 (jusqu'à 12 ans / après 12 ans)",
+        "en": "CHF 215 / 268 (up to age 12 / over 12)",
+        "de": "CHF 215 / 268 (bis 12 Jahre / über 12 Jahre)"
+      },
+      "formation": {
+        "fr": "CHF 268",
+        "en": "CHF 268",
+        "de": "CHF 268"
+      },
+      "autres": {
+        "fr": "Fonds de formation professionnelle : 0,1 % (employeur)",
+        "en": "Vocational training fund: 0.1 % (employer)",
+        "de": "Berufsbildungsfonds: 0.1 % (Arbeitgeber)"
+      },
+      "source_url": "https://www.bsv.admin.ch/dam/de/sd-web/eTEJAvQCrcOa/Ans%C3%A4tze%20FamZ-Montants%20AFam-2027.pdf",
+      "quote": "[Tabelle 1 / Tableau 1 – Spalten: Kanton | Kinderzulage/Allocation pour enfant | Ausbildungszulage/Allocation de formation | Geburtszulage | Adoptionszulage | Beitrag an die kantonale FAK in %: Arbeitgeber/Employeurs | Selbstständigerwerbende/Indépendants | Nichterwerbstätige/Non-actifs] ZH6 215/268 268 – – 1,025 1,025",
+      "preuves": [
+        {
+          "item": "caf_cantonal_employer_rate",
+          "source_url": "https://www.bsv.admin.ch/dam/de/sd-web/eTEJAvQCrcOa/Ans%C3%A4tze%20FamZ-Montants%20AFam-2027.pdf",
+          "quote": "[Tabelle 1 / Tableau 1 – Spalten: Kanton | Kinderzulage/Allocation pour enfant | Ausbildungszulage/Allocation de formation | Geburtszulage | Adoptionszulage | Beitrag an die kantonale FAK in %: Arbeitgeber/Employeurs | Selbstständigerwerbende/Indépendants | Nichterwerbstätige/Non-actifs] ZH6 215/268 268 – – 1,025 1,025"
+        },
+        {
+          "item": "vocational_training_fund_employer",
+          "source_url": "https://www.bsv.admin.ch/dam/de/sd-web/eTEJAvQCrcOa/Ans%C3%A4tze%20FamZ-Montants%20AFam-2027.pdf",
+          "quote": "ZH | Berufsbildungsfonds / Fonds en faveur de la formation professionnelle | Arbeitgeber / Employeurs | 0,1 %"
+        }
+      ],
+      "date_checked": "2027-01-02"
+    },
+    {
+      "code": "BE",
+      "canton": {
+        "fr": "Berne (BE)",
+        "en": "Bern (BE)",
+        "de": "Bern (BE)"
+      },
+      "taux": {
+        "fr": "1,45 %",
+        "en": "1.45 %",
+        "de": "1.45 %"
+      },
+      "taux_num": 1.45,
+      "enfant": {
+        "fr": "CHF 250",
+        "en": "CHF 250",
+        "de": "CHF 250"
+      },
+      "formation": {
+        "fr": "CHF 310",
+        "en": "CHF 310",
+        "de": "CHF 310"
+      },
+      "autres": {
+        "fr": "Aucune dans le tableau de l'OFAS",
+        "en": "None in the FSIO table",
+        "de": "Keine in der Tabelle des BSV"
+      },
+      "source_url": "https://www.bsv.admin.ch/dam/de/sd-web/eTEJAvQCrcOa/Ans%C3%A4tze%20FamZ-Montants%20AFam-2027.pdf",
+      "quote": "[Tabelle 1 / Tableau 1 – Spalten: Kanton | Kinderzulage/Allocation pour enfant | Ausbildungszulage/Allocation de formation | Geburtszulage | Adoptionszulage | Beitrag an die kantonale FAK in %: Arbeitgeber/Employeurs | Selbstständigerwerbende/Indépendants | Nichterwerbstätige/Non-actifs] BE 250 310 – – 1,45 1,45",
+      "preuves": [
+        {
+          "item": "caf_cantonal_employer_rate",
+          "source_url": "https://www.bsv.admin.ch/dam/de/sd-web/eTEJAvQCrcOa/Ans%C3%A4tze%20FamZ-Montants%20AFam-2027.pdf",
+          "quote": "[Tabelle 1 / Tableau 1 – Spalten: Kanton | Kinderzulage/Allocation pour enfant | Ausbildungszulage/Allocation de formation | Geburtszulage | Adoptionszulage | Beitrag an die kantonale FAK in %: Arbeitgeber/Employeurs | Selbstständigerwerbende/Indépendants | Nichterwerbstätige/Non-actifs] BE 250 310 – – 1,45 1,45"
+        }
+      ],
+      "date_checked": "2027-01-02"
+    },
+    {
+      "code": "LU",
+      "canton": {
+        "fr": "Lucerne (LU)",
+        "en": "Lucerne (LU)",
+        "de": "Luzern (LU)"
+      },
+      "taux": {
+        "fr": "1,35 %",
+        "en": "1.35 %",
+        "de": "1.35 %"
+      },
+      "taux_num": 1.35,
+      "enfant": {
+        "fr": "CHF 215 / 260 (jusqu'à 12 ans / après 12 ans)",
+        "en": "CHF 215 / 260 (up to age 12 / over 12)",
+        "de": "CHF 215 / 260 (bis 12 Jahre / über 12 Jahre)"
+      },
+      "formation": {
+        "fr": "CHF 268",
+        "en": "CHF 268",
+        "de": "CHF 268"
+      },
+      "autres": {
+        "fr": "Fonds pour l'aide aux chômeurs : 0,005 % (employeur)",
+        "en": "Unemployment aid fund: 0.005 % (employer)",
+        "de": "Arbeitslosenhilfsfonds: 0.005 % (Arbeitgeber)"
+      },
+      "source_url": "https://www.bsv.admin.ch/dam/de/sd-web/eTEJAvQCrcOa/Ans%C3%A4tze%20FamZ-Montants%20AFam-2027.pdf",
+      "quote": "[Tabelle 1 / Tableau 1 – Spalten: Kanton | Kinderzulage/Allocation pour enfant | Ausbildungszulage/Allocation de formation | Geburtszulage | Adoptionszulage | Beitrag an die kantonale FAK in %: Arbeitgeber/Employeurs | Selbstständigerwerbende/Indépendants | Nichterwerbstätige/Non-actifs] LU7 215/260 268 1075 1075 1,35 1,35",
+      "preuves": [
+        {
+          "item": "caf_cantonal_employer_rate",
+          "source_url": "https://www.bsv.admin.ch/dam/de/sd-web/eTEJAvQCrcOa/Ans%C3%A4tze%20FamZ-Montants%20AFam-2027.pdf",
+          "quote": "[Tabelle 1 / Tableau 1 – Spalten: Kanton | Kinderzulage/Allocation pour enfant | Ausbildungszulage/Allocation de formation | Geburtszulage | Adoptionszulage | Beitrag an die kantonale FAK in %: Arbeitgeber/Employeurs | Selbstständigerwerbende/Indépendants | Nichterwerbstätige/Non-actifs] LU7 215/260 268 1075 1075 1,35 1,35"
+        },
+        {
+          "item": "unemployment_aid_fund_employer",
+          "source_url": "https://www.bsv.admin.ch/dam/de/sd-web/eTEJAvQCrcOa/Ans%C3%A4tze%20FamZ-Montants%20AFam-2027.pdf",
+          "quote": "LU | Arbeitslosenhilfsfonds / Fonds pour l’aide aux chômeurs | Arbeitgeber / Employeurs | 0,005 %"
+        }
+      ],
+      "date_checked": "2027-01-02"
+    },
+    {
+      "code": "UR",
+      "canton": {
+        "fr": "Uri (UR)",
+        "en": "Uri (UR)",
+        "de": "Uri (UR)"
+      },
+      "taux": {
+        "fr": "1,7 %",
+        "en": "1.7 %",
+        "de": "1.7 %"
+      },
+      "taux_num": 1.7,
+      "enfant": {
+        "fr": "CHF 240",
+        "en": "CHF 240",
+        "de": "CHF 240"
+      },
+      "formation": {
+        "fr": "CHF 290",
+        "en": "CHF 290",
+        "de": "CHF 290"
+      },
+      "autres": {
+        "fr": "Aucune dans le tableau de l'OFAS",
+        "en": "None in the FSIO table",
+        "de": "Keine in der Tabelle des BSV"
+      },
+      "source_url": "https://www.bsv.admin.ch/dam/de/sd-web/eTEJAvQCrcOa/Ans%C3%A4tze%20FamZ-Montants%20AFam-2027.pdf",
+      "quote": "[Tabelle 1 / Tableau 1 – Spalten: Kanton | Kinderzulage/Allocation pour enfant | Ausbildungszulage/Allocation de formation | Geburtszulage | Adoptionszulage | Beitrag an die kantonale FAK in %: Arbeitgeber/Employeurs | Selbstständigerwerbende/Indépendants | Nichterwerbstätige/Non-actifs] UR 240 290 1200 1200 1,7 0,8",
+      "preuves": [
+        {
+          "item": "caf_cantonal_employer_rate",
+          "source_url": "https://www.bsv.admin.ch/dam/de/sd-web/eTEJAvQCrcOa/Ans%C3%A4tze%20FamZ-Montants%20AFam-2027.pdf",
+          "quote": "[Tabelle 1 / Tableau 1 – Spalten: Kanton | Kinderzulage/Allocation pour enfant | Ausbildungszulage/Allocation de formation | Geburtszulage | Adoptionszulage | Beitrag an die kantonale FAK in %: Arbeitgeber/Employeurs | Selbstständigerwerbende/Indépendants | Nichterwerbstätige/Non-actifs] UR 240 290 1200 1200 1,7 0,8"
+        }
+      ],
+      "date_checked": "2027-01-02"
+    },
+    {
+      "code": "SZ",
+      "canton": {
+        "fr": "Schwytz (SZ)",
+        "en": "Schwyz (SZ)",
+        "de": "Schwyz (SZ)"
+      },
+      "taux": {
+        "fr": "1,3 %",
+        "en": "1.3 %",
+        "de": "1.3 %"
+      },
+      "taux_num": 1.3,
+      "enfant": {
+        "fr": "CHF 230",
+        "en": "CHF 230",
+        "de": "CHF 230"
+      },
+      "formation": {
+        "fr": "CHF 280",
+        "en": "CHF 280",
+        "de": "CHF 280"
+      },
+      "autres": {
+        "fr": "Aucune dans le tableau de l'OFAS",
+        "en": "None in the FSIO table",
+        "de": "Keine in der Tabelle des BSV"
+      },
+      "source_url": "https://www.bsv.admin.ch/dam/de/sd-web/eTEJAvQCrcOa/Ans%C3%A4tze%20FamZ-Montants%20AFam-2027.pdf",
+      "quote": "[Tabelle 1 / Tableau 1 – Spalten: Kanton | Kinderzulage/Allocation pour enfant | Ausbildungszulage/Allocation de formation | Geburtszulage | Adoptionszulage | Beitrag an die kantonale FAK in %: Arbeitgeber/Employeurs | Selbstständigerwerbende/Indépendants | Nichterwerbstätige/Non-actifs] SZ 230 280 1000 - 1,3 1,3",
+      "preuves": [
+        {
+          "item": "caf_cantonal_employer_rate",
+          "source_url": "https://www.bsv.admin.ch/dam/de/sd-web/eTEJAvQCrcOa/Ans%C3%A4tze%20FamZ-Montants%20AFam-2027.pdf",
+          "quote": "[Tabelle 1 / Tableau 1 – Spalten: Kanton | Kinderzulage/Allocation pour enfant | Ausbildungszulage/Allocation de formation | Geburtszulage | Adoptionszulage | Beitrag an die kantonale FAK in %: Arbeitgeber/Employeurs | Selbstständigerwerbende/Indépendants | Nichterwerbstätige/Non-actifs] SZ 230 280 1000 - 1,3 1,3"
+        }
+      ],
+      "date_checked": "2027-01-02"
+    },
+    {
+      "code": "OW",
+      "canton": {
+        "fr": "Obwald (OW)",
+        "en": "Obwalden (OW)",
+        "de": "Obwalden (OW)"
+      },
+      "taux": {
+        "fr": "1,4 %",
+        "en": "1.4 %",
+        "de": "1.4 %"
+      },
+      "taux_num": 1.4,
+      "enfant": {
+        "fr": "CHF 220",
+        "en": "CHF 220",
+        "de": "CHF 220"
+      },
+      "formation": {
+        "fr": "CHF 270",
+        "en": "CHF 270",
+        "de": "CHF 270"
+      },
+      "autres": {
+        "fr": "Aucune dans le tableau de l'OFAS",
+        "en": "None in the FSIO table",
+        "de": "Keine in der Tabelle des BSV"
+      },
+      "source_url": "https://www.bsv.admin.ch/dam/de/sd-web/eTEJAvQCrcOa/Ans%C3%A4tze%20FamZ-Montants%20AFam-2027.pdf",
+      "quote": "[Tabelle 1 / Tableau 1 – Spalten: Kanton | Kinderzulage/Allocation pour enfant | Ausbildungszulage/Allocation de formation | Geburtszulage | Adoptionszulage | Beitrag an die kantonale FAK in %: Arbeitgeber/Employeurs | Selbstständigerwerbende/Indépendants | Nichterwerbstätige/Non-actifs] OW 220 270 – – 1,4 1,4",
+      "preuves": [
+        {
+          "item": "caf_cantonal_employer_rate",
+          "source_url": "https://www.bsv.admin.ch/dam/de/sd-web/eTEJAvQCrcOa/Ans%C3%A4tze%20FamZ-Montants%20AFam-2027.pdf",
+          "quote": "[Tabelle 1 / Tableau 1 – Spalten: Kanton | Kinderzulage/Allocation pour enfant | Ausbildungszulage/Allocation de formation | Geburtszulage | Adoptionszulage | Beitrag an die kantonale FAK in %: Arbeitgeber/Employeurs | Selbstständigerwerbende/Indépendants | Nichterwerbstätige/Non-actifs] OW 220 270 – – 1,4 1,4"
+        }
+      ],
+      "date_checked": "2027-01-02"
+    },
+    {
+      "code": "NW",
+      "canton": {
+        "fr": "Nidwald (NW)",
+        "en": "Nidwalden (NW)",
+        "de": "Nidwalden (NW)"
+      },
+      "taux": {
+        "fr": "1,5 %",
+        "en": "1.5 %",
+        "de": "1.5 %"
+      },
+      "taux_num": 1.5,
+      "enfant": {
+        "fr": "CHF 258",
+        "en": "CHF 258",
+        "de": "CHF 258"
+      },
+      "formation": {
+        "fr": "CHF 311",
+        "en": "CHF 311",
+        "de": "CHF 311"
+      },
+      "autres": {
+        "fr": "Aucune dans le tableau de l'OFAS",
+        "en": "None in the FSIO table",
+        "de": "Keine in der Tabelle des BSV"
+      },
+      "source_url": "https://www.bsv.admin.ch/dam/de/sd-web/eTEJAvQCrcOa/Ans%C3%A4tze%20FamZ-Montants%20AFam-2027.pdf",
+      "quote": "[Tabelle 1 / Tableau 1 – Spalten: Kanton | Kinderzulage/Allocation pour enfant | Ausbildungszulage/Allocation de formation | Geburtszulage | Adoptionszulage | Beitrag an die kantonale FAK in %: Arbeitgeber/Employeurs | Selbstständigerwerbende/Indépendants | Nichterwerbstätige/Non-actifs] NW 258 311 – – 1,5 1,5",
+      "preuves": [
+        {
+          "item": "caf_cantonal_employer_rate",
+          "source_url": "https://www.bsv.admin.ch/dam/de/sd-web/eTEJAvQCrcOa/Ans%C3%A4tze%20FamZ-Montants%20AFam-2027.pdf",
+          "quote": "[Tabelle 1 / Tableau 1 – Spalten: Kanton | Kinderzulage/Allocation pour enfant | Ausbildungszulage/Allocation de formation | Geburtszulage | Adoptionszulage | Beitrag an die kantonale FAK in %: Arbeitgeber/Employeurs | Selbstständigerwerbende/Indépendants | Nichterwerbstätige/Non-actifs] NW 258 311 – – 1,5 1,5"
+        }
+      ],
+      "date_checked": "2027-01-02"
+    },
+    {
+      "code": "GL",
+      "canton": {
+        "fr": "Glaris (GL)",
+        "en": "Glarus (GL)",
+        "de": "Glarus (GL)"
+      },
+      "taux": {
+        "fr": "1,4 %",
+        "en": "1.4 %",
+        "de": "1.4 %"
+      },
+      "taux_num": 1.4,
+      "enfant": {
+        "fr": "CHF 215",
+        "en": "CHF 215",
+        "de": "CHF 215"
+      },
+      "formation": {
+        "fr": "CHF 268",
+        "en": "CHF 268",
+        "de": "CHF 268"
+      },
+      "autres": {
+        "fr": "Aucune dans le tableau de l'OFAS",
+        "en": "None in the FSIO table",
+        "de": "Keine in der Tabelle des BSV"
+      },
+      "source_url": "https://www.bsv.admin.ch/dam/de/sd-web/eTEJAvQCrcOa/Ans%C3%A4tze%20FamZ-Montants%20AFam-2027.pdf",
+      "quote": "[Tabelle 1 / Tableau 1 – Spalten: Kanton | Kinderzulage/Allocation pour enfant | Ausbildungszulage/Allocation de formation | Geburtszulage | Adoptionszulage | Beitrag an die kantonale FAK in %: Arbeitgeber/Employeurs | Selbstständigerwerbende/Indépendants | Nichterwerbstätige/Non-actifs] GL 215 268 – – 1,4 1,4 20",
+      "preuves": [
+        {
+          "item": "caf_cantonal_employer_rate",
+          "source_url": "https://www.bsv.admin.ch/dam/de/sd-web/eTEJAvQCrcOa/Ans%C3%A4tze%20FamZ-Montants%20AFam-2027.pdf",
+          "quote": "[Tabelle 1 / Tableau 1 – Spalten: Kanton | Kinderzulage/Allocation pour enfant | Ausbildungszulage/Allocation de formation | Geburtszulage | Adoptionszulage | Beitrag an die kantonale FAK in %: Arbeitgeber/Employeurs | Selbstständigerwerbende/Indépendants | Nichterwerbstätige/Non-actifs] GL 215 268 – – 1,4 1,4 20"
+        }
+      ],
+      "date_checked": "2027-01-02"
+    },
+    {
+      "code": "ZG",
+      "canton": {
+        "fr": "Zoug (ZG)",
+        "en": "Zug (ZG)",
+        "de": "Zug (ZG)"
+      },
+      "taux": {
+        "fr": "1,35 %",
+        "en": "1.35 %",
+        "de": "1.35 %"
+      },
+      "taux_num": 1.35,
+      "enfant": {
+        "fr": "CHF 330",
+        "en": "CHF 330",
+        "de": "CHF 330"
+      },
+      "formation": {
+        "fr": "CHF 330 / 385 (jusqu'à 18 ans / après 18 ans)",
+        "en": "CHF 330 / 385 (up to age 18 / over 18)",
+        "de": "CHF 330 / 385 (bis 18 Jahre / über 18 Jahre)"
+      },
+      "autres": {
+        "fr": "Aucune dans le tableau de l'OFAS",
+        "en": "None in the FSIO table",
+        "de": "Keine in der Tabelle des BSV"
+      },
+      "source_url": "https://www.bsv.admin.ch/dam/de/sd-web/eTEJAvQCrcOa/Ans%C3%A4tze%20FamZ-Montants%20AFam-2027.pdf",
+      "quote": "[Tabelle 1 / Tableau 1 – Spalten: Kanton | Kinderzulage/Allocation pour enfant | Ausbildungszulage/Allocation de formation | Geburtszulage | Adoptionszulage | Beitrag an die kantonale FAK in %: Arbeitgeber/Employeurs | Selbstständigerwerbende/Indépendants | Nichterwerbstätige/Non-actifs] ZG8 330 330/385 – – 1,35 1,35",
+      "preuves": [
+        {
+          "item": "caf_cantonal_employer_rate",
+          "source_url": "https://www.bsv.admin.ch/dam/de/sd-web/eTEJAvQCrcOa/Ans%C3%A4tze%20FamZ-Montants%20AFam-2027.pdf",
+          "quote": "[Tabelle 1 / Tableau 1 – Spalten: Kanton | Kinderzulage/Allocation pour enfant | Ausbildungszulage/Allocation de formation | Geburtszulage | Adoptionszulage | Beitrag an die kantonale FAK in %: Arbeitgeber/Employeurs | Selbstständigerwerbende/Indépendants | Nichterwerbstätige/Non-actifs] ZG8 330 330/385 – – 1,35 1,35"
+        }
+      ],
+      "date_checked": "2027-01-02"
+    },
+    {
+      "code": "FR",
+      "canton": {
+        "fr": "Fribourg (FR)",
+        "en": "Fribourg (FR)",
+        "de": "Freiburg (FR)"
+      },
+      "taux": {
+        "fr": "2,27 %",
+        "en": "2.27 %",
+        "de": "2.27 %"
+      },
+      "taux_num": 2.27,
+      "enfant": {
+        "fr": "CHF 265 / 285 (1er et 2e enfant / dès le 3e)",
+        "en": "CHF 265 / 285 (1st and 2nd child / from the 3rd)",
+        "de": "CHF 265 / 285 (1. und 2. Kind / ab dem 3. Kind)"
+      },
+      "formation": {
+        "fr": "CHF 325 / 345 (1er et 2e enfant / dès le 3e)",
+        "en": "CHF 325 / 345 (1st and 2nd child / from the 3rd)",
+        "de": "CHF 325 / 345 (1. und 2. Kind / ab dem 3. Kind)"
+      },
+      "autres": {
+        "fr": "Fonds de formation professionnelle : 0,04 % (employeur) ; Structures d'accueil extrafamilial de jour : 0,04 % (employeur)",
+        "en": "Vocational training fund: 0.04 % (employer); Day-care facilities: 0.04 % (employer)",
+        "de": "Berufsbildungsfonds: 0.04 % (Arbeitgeber); Familienergänzende Tagesbetreuungseinrichtungen: 0.04 % (Arbeitgeber)"
+      },
+      "source_url": "https://www.bsv.admin.ch/dam/de/sd-web/eTEJAvQCrcOa/Ans%C3%A4tze%20FamZ-Montants%20AFam-2027.pdf",
+      "quote": "[Tabelle 1 / Tableau 1 – Spalten: Kanton | Kinderzulage/Allocation pour enfant | Ausbildungszulage/Allocation de formation | Geburtszulage | Adoptionszulage | Beitrag an die kantonale FAK in %: Arbeitgeber/Employeurs | Selbstständigerwerbende/Indépendants | Nichterwerbstätige/Non-actifs] FR9 265/285 325/345 1500 1500 2,27 2,27",
+      "preuves": [
+        {
+          "item": "caf_cantonal_employer_rate",
+          "source_url": "https://www.bsv.admin.ch/dam/de/sd-web/eTEJAvQCrcOa/Ans%C3%A4tze%20FamZ-Montants%20AFam-2027.pdf",
+          "quote": "[Tabelle 1 / Tableau 1 – Spalten: Kanton | Kinderzulage/Allocation pour enfant | Ausbildungszulage/Allocation de formation | Geburtszulage | Adoptionszulage | Beitrag an die kantonale FAK in %: Arbeitgeber/Employeurs | Selbstständigerwerbende/Indépendants | Nichterwerbstätige/Non-actifs] FR9 265/285 325/345 1500 1500 2,27 2,27"
+        },
+        {
+          "item": "vocational_training_fund_employer",
+          "source_url": "https://www.bsv.admin.ch/dam/de/sd-web/eTEJAvQCrcOa/Ans%C3%A4tze%20FamZ-Montants%20AFam-2027.pdf",
+          "quote": "FR | Fonds en faveur de la formation professionnelle / Berufsbildungsfonds | Employeurs / Arbeitgeber | 0,04 %"
+        },
+        {
+          "item": "daycare_structures_employer",
+          "source_url": "https://www.bsv.admin.ch/dam/de/sd-web/eTEJAvQCrcOa/Ans%C3%A4tze%20FamZ-Montants%20AFam-2027.pdf",
+          "quote": "FR | Structures d’accueil extrafamilial de jour / Familienergänzende Tagesbetreuungseinrichtungen | Employeurs / Arbeitgeber | 0,04 %"
+        }
+      ],
+      "date_checked": "2027-01-02"
+    },
+    {
+      "code": "SO",
+      "canton": {
+        "fr": "Soleure (SO)",
+        "en": "Solothurn (SO)",
+        "de": "Solothurn (SO)"
+      },
+      "taux": {
+        "fr": "1,25 %",
+        "en": "1.25 %",
+        "de": "1.25 %"
+      },
+      "taux_num": 1.25,
+      "enfant": {
+        "fr": "CHF 230",
+        "en": "CHF 230",
+        "de": "CHF 230"
+      },
+      "formation": {
+        "fr": "CHF 280",
+        "en": "CHF 280",
+        "de": "CHF 280"
+      },
+      "autres": {
+        "fr": "Prestations complémentaires pour les familles : 0,09 %, à la charge des personnes morales soumises à l'impôt",
+        "en": "Supplementary benefits for families: 0.09 %, payable by taxable legal entities",
+        "de": "Ergänzungsleistungen für Familien: 0.09 %, zulasten steuerpflichtiger juristischer Personen"
+      },
+      "source_url": "https://www.bsv.admin.ch/dam/de/sd-web/eTEJAvQCrcOa/Ans%C3%A4tze%20FamZ-Montants%20AFam-2027.pdf",
+      "quote": "[Tabelle 1 / Tableau 1 – Spalten: Kanton | Kinderzulage/Allocation pour enfant | Ausbildungszulage/Allocation de formation | Geburtszulage | Adoptionszulage | Beitrag an die kantonale FAK in %: Arbeitgeber/Employeurs | Selbstständigerwerbende/Indépendants | Nichterwerbstätige/Non-actifs] SO 230 280 – – 1,25 1,25 15",
+      "preuves": [
+        {
+          "item": "caf_cantonal_employer_rate",
+          "source_url": "https://www.bsv.admin.ch/dam/de/sd-web/eTEJAvQCrcOa/Ans%C3%A4tze%20FamZ-Montants%20AFam-2027.pdf",
+          "quote": "[Tabelle 1 / Tableau 1 – Spalten: Kanton | Kinderzulage/Allocation pour enfant | Ausbildungszulage/Allocation de formation | Geburtszulage | Adoptionszulage | Beitrag an die kantonale FAK in %: Arbeitgeber/Employeurs | Selbstständigerwerbende/Indépendants | Nichterwerbstätige/Non-actifs] SO 230 280 – – 1,25 1,25 15"
+        },
+        {
+          "item": "family_supplementary_benefits_legal_entities",
+          "source_url": "https://www.bsv.admin.ch/dam/de/sd-web/eTEJAvQCrcOa/Ans%C3%A4tze%20FamZ-Montants%20AFam-2027.pdf",
+          "quote": "SO | Ergänzungsleistungen für Familien / Prestations complémentaires pour les familles | Steuerpflichtige juristische Personen (Aktiengesellschaft, GmbH u.a.) / Personnes morales soumises à l’impôt (SA, Sàrl, etc.) | 0,09 %"
+        }
+      ],
+      "date_checked": "2027-01-02"
+    },
+    {
+      "code": "BS",
+      "canton": {
+        "fr": "Bâle-Ville (BS)",
+        "en": "Basel-Stadt (BS)",
+        "de": "Basel-Stadt (BS)"
+      },
+      "taux": {
+        "fr": "1,55 %",
+        "en": "1.55 %",
+        "de": "1.55 %"
+      },
+      "taux_num": 1.55,
+      "enfant": {
+        "fr": "CHF 275",
+        "en": "CHF 275",
+        "de": "CHF 275"
+      },
+      "formation": {
+        "fr": "CHF 325",
+        "en": "CHF 325",
+        "de": "CHF 325"
+      },
+      "autres": {
+        "fr": "Aucune dans le tableau de l'OFAS",
+        "en": "None in the FSIO table",
+        "de": "Keine in der Tabelle des BSV"
+      },
+      "source_url": "https://www.bsv.admin.ch/dam/de/sd-web/eTEJAvQCrcOa/Ans%C3%A4tze%20FamZ-Montants%20AFam-2027.pdf",
+      "quote": "[Tabelle 1 / Tableau 1 – Spalten: Kanton | Kinderzulage/Allocation pour enfant | Ausbildungszulage/Allocation de formation | Geburtszulage | Adoptionszulage | Beitrag an die kantonale FAK in %: Arbeitgeber/Employeurs | Selbstständigerwerbende/Indépendants | Nichterwerbstätige/Non-actifs] BS 275 325 – – 1,55 1,55",
+      "preuves": [
+        {
+          "item": "caf_cantonal_employer_rate",
+          "source_url": "https://www.bsv.admin.ch/dam/de/sd-web/eTEJAvQCrcOa/Ans%C3%A4tze%20FamZ-Montants%20AFam-2027.pdf",
+          "quote": "[Tabelle 1 / Tableau 1 – Spalten: Kanton | Kinderzulage/Allocation pour enfant | Ausbildungszulage/Allocation de formation | Geburtszulage | Adoptionszulage | Beitrag an die kantonale FAK in %: Arbeitgeber/Employeurs | Selbstständigerwerbende/Indépendants | Nichterwerbstätige/Non-actifs] BS 275 325 – – 1,55 1,55"
+        }
+      ],
+      "date_checked": "2027-01-02"
+    },
+    {
+      "code": "BL",
+      "canton": {
+        "fr": "Bâle-Campagne (BL)",
+        "en": "Basel-Landschaft (BL)",
+        "de": "Basel-Landschaft (BL)"
+      },
+      "taux": {
+        "fr": "1,3 %",
+        "en": "1.3 %",
+        "de": "1.3 %"
+      },
+      "taux_num": 1.3,
+      "enfant": {
+        "fr": "CHF 215",
+        "en": "CHF 215",
+        "de": "CHF 215"
+      },
+      "formation": {
+        "fr": "CHF 268",
+        "en": "CHF 268",
+        "de": "CHF 268"
+      },
+      "autres": {
+        "fr": "Aucune dans le tableau de l'OFAS",
+        "en": "None in the FSIO table",
+        "de": "Keine in der Tabelle des BSV"
+      },
+      "source_url": "https://www.bsv.admin.ch/dam/de/sd-web/eTEJAvQCrcOa/Ans%C3%A4tze%20FamZ-Montants%20AFam-2027.pdf",
+      "quote": "[Tabelle 1 / Tableau 1 – Spalten: Kanton | Kinderzulage/Allocation pour enfant | Ausbildungszulage/Allocation de formation | Geburtszulage | Adoptionszulage | Beitrag an die kantonale FAK in %: Arbeitgeber/Employeurs | Selbstständigerwerbende/Indépendants | Nichterwerbstätige/Non-actifs] BL 215 268 – – 1,3 1,3",
+      "preuves": [
+        {
+          "item": "caf_cantonal_employer_rate",
+          "source_url": "https://www.bsv.admin.ch/dam/de/sd-web/eTEJAvQCrcOa/Ans%C3%A4tze%20FamZ-Montants%20AFam-2027.pdf",
+          "quote": "[Tabelle 1 / Tableau 1 – Spalten: Kanton | Kinderzulage/Allocation pour enfant | Ausbildungszulage/Allocation de formation | Geburtszulage | Adoptionszulage | Beitrag an die kantonale FAK in %: Arbeitgeber/Employeurs | Selbstständigerwerbende/Indépendants | Nichterwerbstätige/Non-actifs] BL 215 268 – – 1,3 1,3"
+        }
+      ],
+      "date_checked": "2027-01-02"
+    },
+    {
+      "code": "SH",
+      "canton": {
+        "fr": "Schaffhouse (SH)",
+        "en": "Schaffhausen (SH)",
+        "de": "Schaffhausen (SH)"
+      },
+      "taux": {
+        "fr": "1,2 %",
+        "en": "1.2 %",
+        "de": "1.2 %"
+      },
+      "taux_num": 1.2,
+      "enfant": {
+        "fr": "CHF 230",
+        "en": "CHF 230",
+        "de": "CHF 230"
+      },
+      "formation": {
+        "fr": "CHF 290",
+        "en": "CHF 290",
+        "de": "CHF 290"
+      },
+      "autres": {
+        "fr": "Fonds social, jusqu'à CHF 148 200 de salaire annuel : 0,08 % (employeur) ; 0,04 % (salarié)",
+        "en": "Social fund, up to CHF 148,200 of annual salary: 0.08 % (employer); 0.04 % (employee)",
+        "de": "Sozialfonds, bis CHF 148 200 Jahreslohn: 0.08 % (Arbeitgeber); 0.04 % (Arbeitnehmer)"
+      },
+      "source_url": "https://www.bsv.admin.ch/dam/de/sd-web/eTEJAvQCrcOa/Ans%C3%A4tze%20FamZ-Montants%20AFam-2027.pdf",
+      "quote": "[Tabelle 1 / Tableau 1 – Spalten: Kanton | Kinderzulage/Allocation pour enfant | Ausbildungszulage/Allocation de formation | Geburtszulage | Adoptionszulage | Beitrag an die kantonale FAK in %: Arbeitgeber/Employeurs | Selbstständigerwerbende/Indépendants | Nichterwerbstätige/Non-actifs] SH 230 290 – – 1,2 1,6",
+      "preuves": [
+        {
+          "item": "caf_cantonal_employer_rate",
+          "source_url": "https://www.bsv.admin.ch/dam/de/sd-web/eTEJAvQCrcOa/Ans%C3%A4tze%20FamZ-Montants%20AFam-2027.pdf",
+          "quote": "[Tabelle 1 / Tableau 1 – Spalten: Kanton | Kinderzulage/Allocation pour enfant | Ausbildungszulage/Allocation de formation | Geburtszulage | Adoptionszulage | Beitrag an die kantonale FAK in %: Arbeitgeber/Employeurs | Selbstständigerwerbende/Indépendants | Nichterwerbstätige/Non-actifs] SH 230 290 – – 1,2 1,6"
+        },
+        {
+          "item": "social_fund_employer",
+          "source_url": "https://www.bsv.admin.ch/dam/de/sd-web/eTEJAvQCrcOa/Ans%C3%A4tze%20FamZ-Montants%20AFam-2027.pdf",
+          "quote": "SH | Sozialfonds / Fonds social | Arbeitgeber / Employeurs | 0,08 %"
+        },
+        {
+          "item": "social_fund_employee",
+          "source_url": "https://www.bsv.admin.ch/dam/de/sd-web/eTEJAvQCrcOa/Ans%C3%A4tze%20FamZ-Montants%20AFam-2027.pdf",
+          "quote": "SH | Sozialfonds / Fonds social | Arbeitnehmer / Salariés | 0,04 %"
+        }
+      ],
+      "date_checked": "2027-01-02"
+    },
+    {
+      "code": "AR",
+      "canton": {
+        "fr": "Appenzell Rhodes-Extérieures (AR)",
+        "en": "Appenzell Ausserrhoden (AR)",
+        "de": "Appenzell Ausserrhoden (AR)"
+      },
+      "taux": {
+        "fr": "1,6 %",
+        "en": "1.6 %",
+        "de": "1.6 %"
+      },
+      "taux_num": 1.6,
+      "enfant": {
+        "fr": "CHF 230",
+        "en": "CHF 230",
+        "de": "CHF 230"
+      },
+      "formation": {
+        "fr": "CHF 280",
+        "en": "CHF 280",
+        "de": "CHF 280"
+      },
+      "autres": {
+        "fr": "Aucune dans le tableau de l'OFAS",
+        "en": "None in the FSIO table",
+        "de": "Keine in der Tabelle des BSV"
+      },
+      "source_url": "https://www.bsv.admin.ch/dam/de/sd-web/eTEJAvQCrcOa/Ans%C3%A4tze%20FamZ-Montants%20AFam-2027.pdf",
+      "quote": "[Tabelle 1 / Tableau 1 – Spalten: Kanton | Kinderzulage/Allocation pour enfant | Ausbildungszulage/Allocation de formation | Geburtszulage | Adoptionszulage | Beitrag an die kantonale FAK in %: Arbeitgeber/Employeurs | Selbstständigerwerbende/Indépendants | Nichterwerbstätige/Non-actifs] AR 230 280 – – 1,6 1,6 20",
+      "preuves": [
+        {
+          "item": "caf_cantonal_employer_rate",
+          "source_url": "https://www.bsv.admin.ch/dam/de/sd-web/eTEJAvQCrcOa/Ans%C3%A4tze%20FamZ-Montants%20AFam-2027.pdf",
+          "quote": "[Tabelle 1 / Tableau 1 – Spalten: Kanton | Kinderzulage/Allocation pour enfant | Ausbildungszulage/Allocation de formation | Geburtszulage | Adoptionszulage | Beitrag an die kantonale FAK in %: Arbeitgeber/Employeurs | Selbstständigerwerbende/Indépendants | Nichterwerbstätige/Non-actifs] AR 230 280 – – 1,6 1,6 20"
+        }
+      ],
+      "date_checked": "2027-01-02"
+    },
+    {
+      "code": "AI",
+      "canton": {
+        "fr": "Appenzell Rhodes-Intérieures (AI)",
+        "en": "Appenzell Innerrhoden (AI)",
+        "de": "Appenzell Innerrhoden (AI)"
+      },
+      "taux": {
+        "fr": "1,6 %",
+        "en": "1.6 %",
+        "de": "1.6 %"
+      },
+      "taux_num": 1.6,
+      "enfant": {
+        "fr": "CHF 245",
+        "en": "CHF 245",
+        "de": "CHF 245"
+      },
+      "formation": {
+        "fr": "CHF 298",
+        "en": "CHF 298",
+        "de": "CHF 298"
+      },
+      "autres": {
+        "fr": "Aucune dans le tableau de l'OFAS",
+        "en": "None in the FSIO table",
+        "de": "Keine in der Tabelle des BSV"
+      },
+      "source_url": "https://www.bsv.admin.ch/dam/de/sd-web/eTEJAvQCrcOa/Ans%C3%A4tze%20FamZ-Montants%20AFam-2027.pdf",
+      "quote": "[Tabelle 1 / Tableau 1 – Spalten: Kanton | Kinderzulage/Allocation pour enfant | Ausbildungszulage/Allocation de formation | Geburtszulage | Adoptionszulage | Beitrag an die kantonale FAK in %: Arbeitgeber/Employeurs | Selbstständigerwerbende/Indépendants | Nichterwerbstätige/Non-actifs] AI 245 298 – – 1,6 1,6",
+      "preuves": [
+        {
+          "item": "caf_cantonal_employer_rate",
+          "source_url": "https://www.bsv.admin.ch/dam/de/sd-web/eTEJAvQCrcOa/Ans%C3%A4tze%20FamZ-Montants%20AFam-2027.pdf",
+          "quote": "[Tabelle 1 / Tableau 1 – Spalten: Kanton | Kinderzulage/Allocation pour enfant | Ausbildungszulage/Allocation de formation | Geburtszulage | Adoptionszulage | Beitrag an die kantonale FAK in %: Arbeitgeber/Employeurs | Selbstständigerwerbende/Indépendants | Nichterwerbstätige/Non-actifs] AI 245 298 – – 1,6 1,6"
+        }
+      ],
+      "date_checked": "2027-01-02"
+    },
+    {
+      "code": "SG",
+      "canton": {
+        "fr": "Saint-Gall (SG)",
+        "en": "St. Gallen (SG)",
+        "de": "St. Gallen (SG)"
+      },
+      "taux": {
+        "fr": "1,7 %",
+        "en": "1.7 %",
+        "de": "1.7 %"
+      },
+      "taux_num": 1.7,
+      "enfant": {
+        "fr": "CHF 245",
+        "en": "CHF 245",
+        "de": "CHF 245"
+      },
+      "formation": {
+        "fr": "CHF 298",
+        "en": "CHF 298",
+        "de": "CHF 298"
+      },
+      "autres": {
+        "fr": "Aucune dans le tableau de l'OFAS",
+        "en": "None in the FSIO table",
+        "de": "Keine in der Tabelle des BSV"
+      },
+      "source_url": "https://www.bsv.admin.ch/dam/de/sd-web/eTEJAvQCrcOa/Ans%C3%A4tze%20FamZ-Montants%20AFam-2027.pdf",
+      "quote": "[Tabelle 1 / Tableau 1 – Spalten: Kanton | Kinderzulage/Allocation pour enfant | Ausbildungszulage/Allocation de formation | Geburtszulage | Adoptionszulage | Beitrag an die kantonale FAK in %: Arbeitgeber/Employeurs | Selbstständigerwerbende/Indépendants | Nichterwerbstätige/Non-actifs] SG 245 298 – – 1,7 1,6 20",
+      "preuves": [
+        {
+          "item": "caf_cantonal_employer_rate",
+          "source_url": "https://www.bsv.admin.ch/dam/de/sd-web/eTEJAvQCrcOa/Ans%C3%A4tze%20FamZ-Montants%20AFam-2027.pdf",
+          "quote": "[Tabelle 1 / Tableau 1 – Spalten: Kanton | Kinderzulage/Allocation pour enfant | Ausbildungszulage/Allocation de formation | Geburtszulage | Adoptionszulage | Beitrag an die kantonale FAK in %: Arbeitgeber/Employeurs | Selbstständigerwerbende/Indépendants | Nichterwerbstätige/Non-actifs] SG 245 298 – – 1,7 1,6 20"
+        }
+      ],
+      "date_checked": "2027-01-02"
+    },
+    {
+      "code": "GR",
+      "canton": {
+        "fr": "Grisons (GR)",
+        "en": "Graubünden (GR)",
+        "de": "Graubünden (GR)"
+      },
+      "taux": {
+        "fr": "1,5 %",
+        "en": "1.5 %",
+        "de": "1.5 %"
+      },
+      "taux_num": 1.5,
+      "enfant": {
+        "fr": "CHF 240",
+        "en": "CHF 240",
+        "de": "CHF 240"
+      },
+      "formation": {
+        "fr": "CHF 290",
+        "en": "CHF 290",
+        "de": "CHF 290"
+      },
+      "autres": {
+        "fr": "Aucune dans le tableau de l'OFAS",
+        "en": "None in the FSIO table",
+        "de": "Keine in der Tabelle des BSV"
+      },
+      "source_url": "https://www.bsv.admin.ch/dam/de/sd-web/eTEJAvQCrcOa/Ans%C3%A4tze%20FamZ-Montants%20AFam-2027.pdf",
+      "quote": "[Tabelle 1 / Tableau 1 – Spalten: Kanton | Kinderzulage/Allocation pour enfant | Ausbildungszulage/Allocation de formation | Geburtszulage | Adoptionszulage | Beitrag an die kantonale FAK in %: Arbeitgeber/Employeurs | Selbstständigerwerbende/Indépendants | Nichterwerbstätige/Non-actifs] GR 240 290 – – 1,5 1,5",
+      "preuves": [
+        {
+          "item": "caf_cantonal_employer_rate",
+          "source_url": "https://www.bsv.admin.ch/dam/de/sd-web/eTEJAvQCrcOa/Ans%C3%A4tze%20FamZ-Montants%20AFam-2027.pdf",
+          "quote": "[Tabelle 1 / Tableau 1 – Spalten: Kanton | Kinderzulage/Allocation pour enfant | Ausbildungszulage/Allocation de formation | Geburtszulage | Adoptionszulage | Beitrag an die kantonale FAK in %: Arbeitgeber/Employeurs | Selbstständigerwerbende/Indépendants | Nichterwerbstätige/Non-actifs] GR 240 290 – – 1,5 1,5"
+        }
+      ],
+      "date_checked": "2027-01-02"
+    },
+    {
+      "code": "AG",
+      "canton": {
+        "fr": "Argovie (AG)",
+        "en": "Aargau (AG)",
+        "de": "Aargau (AG)"
+      },
+      "taux": {
+        "fr": "1,45 %",
+        "en": "1.45 %",
+        "de": "1.45 %"
+      },
+      "taux_num": 1.45,
+      "enfant": {
+        "fr": "CHF 225",
+        "en": "CHF 225",
+        "de": "CHF 225"
+      },
+      "formation": {
+        "fr": "CHF 278",
+        "en": "CHF 278",
+        "de": "CHF 278"
+      },
+      "autres": {
+        "fr": "Aucune dans le tableau de l'OFAS",
+        "en": "None in the FSIO table",
+        "de": "Keine in der Tabelle des BSV"
+      },
+      "source_url": "https://www.bsv.admin.ch/dam/de/sd-web/eTEJAvQCrcOa/Ans%C3%A4tze%20FamZ-Montants%20AFam-2027.pdf",
+      "quote": "[Tabelle 1 / Tableau 1 – Spalten: Kanton | Kinderzulage/Allocation pour enfant | Ausbildungszulage/Allocation de formation | Geburtszulage | Adoptionszulage | Beitrag an die kantonale FAK in %: Arbeitgeber/Employeurs | Selbstständigerwerbende/Indépendants | Nichterwerbstätige/Non-actifs] AG 225 278 – – 1,45 1,45",
+      "preuves": [
+        {
+          "item": "caf_cantonal_employer_rate",
+          "source_url": "https://www.bsv.admin.ch/dam/de/sd-web/eTEJAvQCrcOa/Ans%C3%A4tze%20FamZ-Montants%20AFam-2027.pdf",
+          "quote": "[Tabelle 1 / Tableau 1 – Spalten: Kanton | Kinderzulage/Allocation pour enfant | Ausbildungszulage/Allocation de formation | Geburtszulage | Adoptionszulage | Beitrag an die kantonale FAK in %: Arbeitgeber/Employeurs | Selbstständigerwerbende/Indépendants | Nichterwerbstätige/Non-actifs] AG 225 278 – – 1,45 1,45"
+        }
+      ],
+      "date_checked": "2027-01-02"
+    },
+    {
+      "code": "TG",
+      "canton": {
+        "fr": "Thurgovie (TG)",
+        "en": "Thurgau (TG)",
+        "de": "Thurgau (TG)"
+      },
+      "taux": {
+        "fr": "1,4 %",
+        "en": "1.4 %",
+        "de": "1.4 %"
+      },
+      "taux_num": 1.4,
+      "enfant": {
+        "fr": "CHF 215",
+        "en": "CHF 215",
+        "de": "CHF 215"
+      },
+      "formation": {
+        "fr": "CHF 280",
+        "en": "CHF 280",
+        "de": "CHF 280"
+      },
+      "autres": {
+        "fr": "Aucune dans le tableau de l'OFAS",
+        "en": "None in the FSIO table",
+        "de": "Keine in der Tabelle des BSV"
+      },
+      "source_url": "https://www.bsv.admin.ch/dam/de/sd-web/eTEJAvQCrcOa/Ans%C3%A4tze%20FamZ-Montants%20AFam-2027.pdf",
+      "quote": "[Tabelle 1 / Tableau 1 – Spalten: Kanton | Kinderzulage/Allocation pour enfant | Ausbildungszulage/Allocation de formation | Geburtszulage | Adoptionszulage | Beitrag an die kantonale FAK in %: Arbeitgeber/Employeurs | Selbstständigerwerbende/Indépendants | Nichterwerbstätige/Non-actifs] TG 215 280 – – 1,4 1,4 21,9",
+      "preuves": [
+        {
+          "item": "caf_cantonal_employer_rate",
+          "source_url": "https://www.bsv.admin.ch/dam/de/sd-web/eTEJAvQCrcOa/Ans%C3%A4tze%20FamZ-Montants%20AFam-2027.pdf",
+          "quote": "[Tabelle 1 / Tableau 1 – Spalten: Kanton | Kinderzulage/Allocation pour enfant | Ausbildungszulage/Allocation de formation | Geburtszulage | Adoptionszulage | Beitrag an die kantonale FAK in %: Arbeitgeber/Employeurs | Selbstständigerwerbende/Indépendants | Nichterwerbstätige/Non-actifs] TG 215 280 – – 1,4 1,4 21,9"
+        }
+      ],
+      "date_checked": "2027-01-02"
+    },
+    {
+      "code": "TI",
+      "canton": {
+        "fr": "Tessin (TI)",
+        "en": "Ticino (TI)",
+        "de": "Tessin (TI)"
+      },
+      "taux": {
+        "fr": "1,6 %",
+        "en": "1.6 %",
+        "de": "1.6 %"
+      },
+      "taux_num": 1.6,
+      "enfant": {
+        "fr": "CHF 215",
+        "en": "CHF 215",
+        "de": "CHF 215"
+      },
+      "formation": {
+        "fr": "CHF 268",
+        "en": "CHF 268",
+        "de": "CHF 268"
+      },
+      "autres": {
+        "fr": "Allocation intégrative : 0,15 % (employeur) ; Allocation parentale : 0,15 % (employeur) ; Fonds cantonal de formation professionnelle : 0,095 % (employeur)",
+        "en": "Supplementary child allowance (assegno integrativo): 0.15 % (employer); Parental allowance (assegno parentale): 0.15 % (employer); Cantonal vocational training fund: 0.095 % (employer)",
+        "de": "Integrationszulage: 0.15 % (Arbeitgeber); Elternzulage: 0.15 % (Arbeitgeber); Kantonaler Berufsbildungsfonds: 0.095 % (Arbeitgeber)"
+      },
+      "source_url": "https://www.bsv.admin.ch/dam/de/sd-web/eTEJAvQCrcOa/Ans%C3%A4tze%20FamZ-Montants%20AFam-2027.pdf",
+      "quote": "[Tabelle 1 / Tableau 1 – Spalten: Kanton | Kinderzulage/Allocation pour enfant | Ausbildungszulage/Allocation de formation | Geburtszulage | Adoptionszulage | Beitrag an die kantonale FAK in %: Arbeitgeber/Employeurs | Selbstständigerwerbende/Indépendants | Nichterwerbstätige/Non-actifs] TI 215 268 – – 1,6 0,9 25",
+      "preuves": [
+        {
+          "item": "caf_cantonal_employer_rate",
+          "source_url": "https://www.bsv.admin.ch/dam/de/sd-web/eTEJAvQCrcOa/Ans%C3%A4tze%20FamZ-Montants%20AFam-2027.pdf",
+          "quote": "[Tabelle 1 / Tableau 1 – Spalten: Kanton | Kinderzulage/Allocation pour enfant | Ausbildungszulage/Allocation de formation | Geburtszulage | Adoptionszulage | Beitrag an die kantonale FAK in %: Arbeitgeber/Employeurs | Selbstständigerwerbende/Indépendants | Nichterwerbstätige/Non-actifs] TI 215 268 – – 1,6 0,9 25"
+        },
+        {
+          "item": "assegno_integrativo_employer",
+          "source_url": "https://www.bsv.admin.ch/dam/de/sd-web/eTEJAvQCrcOa/Ans%C3%A4tze%20FamZ-Montants%20AFam-2027.pdf",
+          "quote": "TI | Assegno integrativo / Integrationszulage / Allocation intégrative | Arbeitgeber / Employeurs | 0,15 %"
+        },
+        {
+          "item": "assegno_parentale_employer",
+          "source_url": "https://www.bsv.admin.ch/dam/de/sd-web/eTEJAvQCrcOa/Ans%C3%A4tze%20FamZ-Montants%20AFam-2027.pdf",
+          "quote": "TI | Assegno parentale / Elternzulage / Allocation parentale | Arbeitgeber / Employeurs | 0,15 %"
+        },
+        {
+          "item": "vocational_training_fund_employer",
+          "source_url": "https://www4.ti.ch/fileadmin/DECS/DFP/FCFP/Media/FU261023_Aliquota2027_FCFP.pdf",
+          "quote": "La Commissione tripartita del Fondo cantonale per la formazione professionale (Fondo) ha confermato allo 0,95 ‰ (per mille) l’aliquota del contributo raccolto, per l’anno 2027, ai sensi degli artt. 36 e segg. della Legge sull’orientamento scolastico e professionale e della formazione professionale e continua, del 4 febbraio 1998 e degli artt. 5 e 6 del Regolamento del Fondo cantonale per la formazione professionale, del 13 ottobre 2009. Il Fondo è alimentato dal prelievo, a carico del datore di lavoro, dello 0,95 per mille sulle retribuzioni corrisposte ai salariati attivi nel Cantone Ticino"
+        }
+      ],
+      "date_checked": "2027-01-02"
+    },
+    {
+      "code": "VD",
+      "canton": {
+        "fr": "Vaud (VD)",
+        "en": "Vaud (VD)",
+        "de": "Waadt (VD)"
+      },
+      "taux": {
+        "fr": "2,37 %",
+        "en": "2.37 %",
+        "de": "2.37 %"
+      },
+      "taux_num": 2.37,
+      "enfant": {
+        "fr": "CHF 322 / 365 (1er et 2e enfant / dès le 3e)",
+        "en": "CHF 322 / 365 (1st and 2nd child / from the 3rd)",
+        "de": "CHF 322 / 365 (1. und 2. Kind / ab dem 3. Kind)"
+      },
+      "formation": {
+        "fr": "CHF 425 / 468 (1er et 2e enfant / dès le 3e)",
+        "en": "CHF 425 / 468 (1st and 2nd child / from the 3rd)",
+        "de": "CHF 425 / 468 (1. und 2. Kind / ab dem 3. Kind)"
+      },
+      "autres": {
+        "fr": "Formation professionnelle : 0,09 % (employeur) ; Accueil de jour des enfants : 0,16 % (employeur) ; Prestations complémentaires pour familles et rente-pont : 0,09 % (employeur) ; Prestations complémentaires pour familles et rente-pont : 0,09 % (salarié)",
+        "en": "Vocational training: 0.09 % (employer); Children's day care: 0.16 % (employer); Supplementary benefits for families and bridging pension: 0.09 % (employer); Supplementary benefits for families and bridging pension: 0.09 % (employee)",
+        "de": "Berufsbildung: 0.09 % (Arbeitgeber); Kindertagesbetreuung: 0.16 % (Arbeitgeber); Ergänzungsleistungen für Familien und Überbrückungsrente: 0.09 % (Arbeitgeber); Ergänzungsleistungen für Familien und Überbrückungsrente: 0.09 % (Arbeitnehmer)"
+      },
+      "source_url": "https://www.bsv.admin.ch/dam/de/sd-web/eTEJAvQCrcOa/Ans%C3%A4tze%20FamZ-Montants%20AFam-2027.pdf",
+      "quote": "[Tabelle 1 / Tableau 1 – Spalten: Kanton | Kinderzulage/Allocation pour enfant | Ausbildungszulage/Allocation de formation | Geburtszulage | Adoptionszulage | Beitrag an die kantonale FAK in %: Arbeitgeber/Employeurs | Selbstständigerwerbende/Indépendants | Nichterwerbstätige/Non-actifs] VD10 322/365 425/468 1617/3234 1617/3234 2,37 2,6",
+      "preuves": [
+        {
+          "item": "caf_cantonal_employer_rate",
+          "source_url": "https://www.bsv.admin.ch/dam/de/sd-web/eTEJAvQCrcOa/Ans%C3%A4tze%20FamZ-Montants%20AFam-2027.pdf",
+          "quote": "[Tabelle 1 / Tableau 1 – Spalten: Kanton | Kinderzulage/Allocation pour enfant | Ausbildungszulage/Allocation de formation | Geburtszulage | Adoptionszulage | Beitrag an die kantonale FAK in %: Arbeitgeber/Employeurs | Selbstständigerwerbende/Indépendants | Nichterwerbstätige/Non-actifs] VD10 322/365 425/468 1617/3234 1617/3234 2,37 2,6"
+        },
+        {
+          "item": "vocational_training_fund_employer",
+          "source_url": "https://www.bsv.admin.ch/dam/de/sd-web/eTEJAvQCrcOa/Ans%C3%A4tze%20FamZ-Montants%20AFam-2027.pdf",
+          "quote": "VD | Fondation en faveur de la formation professionnelle / Berufsbildungsfonds | Employeurs / Arbeitgeber | 0,09 %"
+        },
+        {
+          "item": "daycare_fund_employer",
+          "source_url": "https://www.bsv.admin.ch/dam/de/sd-web/eTEJAvQCrcOa/Ans%C3%A4tze%20FamZ-Montants%20AFam-2027.pdf",
+          "quote": "VD | Fonds pour l’accueil de jour des enfants / Fonds für die Kindertagesbetreuung | Employeurs / Arbeitgeber | 0,16 %"
+        },
+        {
+          "item": "pc_familles_rente_pont_employer",
+          "source_url": "https://www.bsv.admin.ch/dam/de/sd-web/eTEJAvQCrcOa/Ans%C3%A4tze%20FamZ-Montants%20AFam-2027.pdf",
+          "quote": "VD | Prestations complémentaires pour familles et rente-pont, Fonds pour la famille / Ergänzungsleistungen für Familien und Überbrückungsrenten, Fonds für die Familie | Employeurs / Arbeitgeber | 0,09 %"
+        },
+        {
+          "item": "pc_familles_rente_pont_employee",
+          "source_url": "https://www.bsv.admin.ch/dam/de/sd-web/eTEJAvQCrcOa/Ans%C3%A4tze%20FamZ-Montants%20AFam-2027.pdf",
+          "quote": "VD | Prestations complémentaires pour familles et rente-pont, Fonds pour la famille / Ergänzungsleistungen für Familien und Überbrückungsrenten, Fonds für die Familie | Salariés / Arbeitnehmer | 0,09 %"
+        }
+      ],
+      "date_checked": "2027-01-02"
+    },
+    {
+      "code": "VS",
+      "canton": {
+        "fr": "Valais (VS)",
+        "en": "Valais (VS)",
+        "de": "Wallis (VS)"
+      },
+      "taux": {
+        "fr": "2,521 %",
+        "en": "2.521 %",
+        "de": "2.521 %"
+      },
+      "taux_num": 2.521,
+      "enfant": {
+        "fr": "CHF 327 / 435 (1er et 2e enfant / dès le 3e)",
+        "en": "CHF 327 / 435 (1st and 2nd child / from the 3rd)",
+        "de": "CHF 327 / 435 (1. und 2. Kind / ab dem 3. Kind)"
+      },
+      "formation": {
+        "fr": "CHF 477 / 585 (1er et 2e enfant / dès le 3e)",
+        "en": "CHF 477 / 585 (1st and 2nd child / from the 3rd)",
+        "de": "CHF 477 / 585 (1. und 2. Kind / ab dem 3. Kind)"
+      },
+      "autres": {
+        "fr": "Allocations familiales, part du salarié : 0,1 % ; Fonds pour la famille : 0,18 % (employeur) ; Fonds de formation professionnelle : 0,078 % (employeur) ; Fonds de formation professionnelle : 0,001 % (salarié)",
+        "en": "Family allowances, employee share: 0.1 %; Family fund: 0.18 % (employer); Vocational training fund: 0.078 % (employer); Vocational training fund: 0.001 % (employee)",
+        "de": "Familienzulagen, Arbeitnehmeranteil: 0.1 %; Fonds für die Familie: 0.18 % (Arbeitgeber); Berufsbildungsfonds: 0.078 % (Arbeitgeber); Berufsbildungsfonds: 0.001 % (Arbeitnehmer)"
+      },
+      "source_url": "https://www.bsv.admin.ch/dam/de/sd-web/eTEJAvQCrcOa/Ans%C3%A4tze%20FamZ-Montants%20AFam-2027.pdf",
+      "quote": "[Tabelle 1 / Tableau 1 – Spalten: Kanton | Kinderzulage/Allocation pour enfant | Ausbildungszulage/Allocation de formation | Geburtszulage | Adoptionszulage | Beitrag an die kantonale FAK in %: Arbeitgeber/Employeurs | Selbstständigerwerbende/Indépendants | Nichterwerbstätige/Non-actifs] VS11 327/435 477/585 2142/3213 2142/3213 2,521 1,942",
+      "preuves": [
+        {
+          "item": "caf_cantonal_employer_rate",
+          "source_url": "https://www.bsv.admin.ch/dam/de/sd-web/eTEJAvQCrcOa/Ans%C3%A4tze%20FamZ-Montants%20AFam-2027.pdf",
+          "quote": "[Tabelle 1 / Tableau 1 – Spalten: Kanton | Kinderzulage/Allocation pour enfant | Ausbildungszulage/Allocation de formation | Geburtszulage | Adoptionszulage | Beitrag an die kantonale FAK in %: Arbeitgeber/Employeurs | Selbstständigerwerbende/Indépendants | Nichterwerbstätige/Non-actifs] VS11 327/435 477/585 2142/3213 2142/3213 2,521 1,942"
+        },
+        {
+          "item": "caf_cantonal_employee_rate",
+          "source_url": "https://www.bsv.admin.ch/dam/de/sd-web/eTEJAvQCrcOa/Ans%C3%A4tze%20FamZ-Montants%20AFam-2027.pdf",
+          "quote": "Les salariés paient une cotisation de 0,1 % pour les allocations familiales. La cotisation totale pour les allocations familiales s’élève ainsi à 2,621 % (2,521 % à charge des employeurs et 0,1 % à charge des salariés)."
+        },
+        {
+          "item": "family_fund_employer",
+          "source_url": "https://www.bsv.admin.ch/dam/de/sd-web/eTEJAvQCrcOa/Ans%C3%A4tze%20FamZ-Montants%20AFam-2027.pdf",
+          "quote": "VS | Fonds pour la famille / Fonds für die Familie | Employeurs / Arbeitgeber | 0,18 %"
+        },
+        {
+          "item": "vocational_training_fund_employer",
+          "source_url": "https://www.bsv.admin.ch/dam/de/sd-web/eTEJAvQCrcOa/Ans%C3%A4tze%20FamZ-Montants%20AFam-2027.pdf",
+          "quote": "VS | Fonds en faveur de la formation professionnelle / Berufsbildungsfonds | Employeurs / Arbeitgeber | 0,078 %"
+        },
+        {
+          "item": "vocational_training_fund_employee",
+          "source_url": "https://www.bsv.admin.ch/dam/de/sd-web/eTEJAvQCrcOa/Ans%C3%A4tze%20FamZ-Montants%20AFam-2027.pdf",
+          "quote": "VS | Fonds en faveur de la formation professionnelle / Berufsbildungsfonds | Salariés / Arbeitnehmer | 0,001 %"
+        }
+      ],
+      "date_checked": "2027-01-02"
+    },
+    {
+      "code": "NE",
+      "canton": {
+        "fr": "Neuchâtel (NE)",
+        "en": "Neuchâtel (NE)",
+        "de": "Neuenburg (NE)"
+      },
+      "taux": {
+        "fr": "1,8 %",
+        "en": "1.8 %",
+        "de": "1.8 %"
+      },
+      "taux_num": 1.8,
+      "enfant": {
+        "fr": "CHF 240 / 270 (1er et 2e enfant / dès le 3e)",
+        "en": "CHF 240 / 270 (1st and 2nd child / from the 3rd)",
+        "de": "CHF 240 / 270 (1. und 2. Kind / ab dem 3. Kind)"
+      },
+      "formation": {
+        "fr": "CHF 320 / 350 (1er et 2e enfant / dès le 3e)",
+        "en": "CHF 320 / 350 (1st and 2nd child / from the 3rd)",
+        "de": "CHF 320 / 350 (1. und 2. Kind / ab dem 3. Kind)"
+      },
+      "autres": {
+        "fr": "Fonds pour l'apprentissage et le perfectionnement professionnel : 0,507 % (employeur) ; Fonds pour les structures d'accueil extrafamilial : 0,18 % (employeur)",
+        "en": "Apprenticeship and further training fund: 0.507 % (employer); Fund for day-care facilities: 0.18 % (employer)",
+        "de": "Berufsbildungsfonds: 0.507 % (Arbeitgeber); Fonds für Kinderbetreuungsstrukturen: 0.18 % (Arbeitgeber)"
+      },
+      "source_url": "https://www.bsv.admin.ch/dam/de/sd-web/eTEJAvQCrcOa/Ans%C3%A4tze%20FamZ-Montants%20AFam-2027.pdf",
+      "quote": "[Tabelle 1 / Tableau 1 – Spalten: Kanton | Kinderzulage/Allocation pour enfant | Ausbildungszulage/Allocation de formation | Geburtszulage | Adoptionszulage | Beitrag an die kantonale FAK in %: Arbeitgeber/Employeurs | Selbstständigerwerbende/Indépendants | Nichterwerbstätige/Non-actifs] NE12 240/270 320/350 1200 1200 1,8 1,8",
+      "preuves": [
+        {
+          "item": "caf_cantonal_employer_rate",
+          "source_url": "https://www.bsv.admin.ch/dam/de/sd-web/eTEJAvQCrcOa/Ans%C3%A4tze%20FamZ-Montants%20AFam-2027.pdf",
+          "quote": "[Tabelle 1 / Tableau 1 – Spalten: Kanton | Kinderzulage/Allocation pour enfant | Ausbildungszulage/Allocation de formation | Geburtszulage | Adoptionszulage | Beitrag an die kantonale FAK in %: Arbeitgeber/Employeurs | Selbstständigerwerbende/Indépendants | Nichterwerbstätige/Non-actifs] NE12 240/270 320/350 1200 1200 1,8 1,8"
+        },
+        {
+          "item": "vocational_training_fund_employer",
+          "source_url": "https://www.bsv.admin.ch/dam/de/sd-web/eTEJAvQCrcOa/Ans%C3%A4tze%20FamZ-Montants%20AFam-2027.pdf",
+          "quote": "NE | Fonds pour l’apprentissage et le perfectionnement professionnel / Berufsbildungsfonds | Employeurs / Arbeitgeber | 0,507 %"
+        },
+        {
+          "item": "daycare_structures_fund_employer",
+          "source_url": "https://www.bsv.admin.ch/dam/de/sd-web/eTEJAvQCrcOa/Ans%C3%A4tze%20FamZ-Montants%20AFam-2027.pdf",
+          "quote": "NE | Fonds pour les structures d’accueil extrafamilial / Fonds für Kinderbetreuungsstrukturen | Employeurs / Arbeitgeber | 0,18 %"
+        }
+      ],
+      "date_checked": "2027-01-02"
+    },
+    {
+      "code": "GE",
+      "canton": {
+        "fr": "Genève (GE)",
+        "en": "Geneva (GE)",
+        "de": "Genf (GE)"
+      },
+      "taux": {
+        "fr": "2,22 %",
+        "en": "2.22 %",
+        "de": "2.22 %"
+      },
+      "taux_num": 2.22,
+      "enfant": {
+        "fr": "CHF 311 / 411 (1er et 2e enfant / dès le 3e)",
+        "en": "CHF 311 / 411 (1st and 2nd child / from the 3rd)",
+        "de": "CHF 311 / 411 (1. und 2. Kind / ab dem 3. Kind)"
+      },
+      "formation": {
+        "fr": "CHF 415 / 515 (1er et 2e enfant / dès le 3e)",
+        "en": "CHF 415 / 515 (1st and 2nd child / from the 3rd)",
+        "de": "CHF 415 / 515 (1. und 2. Kind / ab dem 3. Kind)"
+      },
+      "autres": {
+        "fr": "Accueil de la petite enfance : 0,07 % (employeur) ; Formation professionnelle : 0,0396 % à 0,082 % selon la masse salariale (employeur) ; Assurance-maternité cantonale : 0,029 % (employeur) ; Assurance-maternité cantonale : 0,029 % (salarié)",
+        "en": "Early-childhood care: 0.07 % (employer); Vocational training: 0.0396 % to 0.082 % depending on payroll (employer); Cantonal maternity insurance: 0.029 % (employer); Cantonal maternity insurance: 0.029 % (employee)",
+        "de": "Kinder- und Tagesfamilienbetreuung: 0.07 % (Arbeitgeber); Berufsbildung: 0.0396 % bis 0.082 % je nach Lohnsumme (Arbeitgeber); Kantonale Mutterschaftsversicherung: 0.029 % (Arbeitgeber); Kantonale Mutterschaftsversicherung: 0.029 % (Arbeitnehmer)"
+      },
+      "source_url": "https://www.bsv.admin.ch/dam/de/sd-web/eTEJAvQCrcOa/Ans%C3%A4tze%20FamZ-Montants%20AFam-2027.pdf",
+      "quote": "[Tabelle 1 / Tableau 1 – Spalten: Kanton | Kinderzulage/Allocation pour enfant | Ausbildungszulage/Allocation de formation | Geburtszulage | Adoptionszulage | Beitrag an die kantonale FAK in %: Arbeitgeber/Employeurs | Selbstständigerwerbende/Indépendants | Nichterwerbstätige/Non-actifs] GE13 311/411 415/515 2073/3073 2073/3073 2,22 2,22",
+      "preuves": [
+        {
+          "item": "caf_cantonal_employer_rate",
+          "source_url": "https://www.bsv.admin.ch/dam/de/sd-web/eTEJAvQCrcOa/Ans%C3%A4tze%20FamZ-Montants%20AFam-2027.pdf",
+          "quote": "[Tabelle 1 / Tableau 1 – Spalten: Kanton | Kinderzulage/Allocation pour enfant | Ausbildungszulage/Allocation de formation | Geburtszulage | Adoptionszulage | Beitrag an die kantonale FAK in %: Arbeitgeber/Employeurs | Selbstständigerwerbende/Indépendants | Nichterwerbstätige/Non-actifs] GE13 311/411 415/515 2073/3073 2073/3073 2,22 2,22"
+        },
+        {
+          "item": "early_childhood_contribution_employer",
+          "source_url": "https://www.bsv.admin.ch/dam/de/sd-web/eTEJAvQCrcOa/Ans%C3%A4tze%20FamZ-Montants%20AFam-2027.pdf",
+          "quote": "GE | Structures d'accueil de la petite enfance et accueil familial de jour / Kinder- und Tagesfamilienbetreuung | Employeurs / Arbeitgeber | 0,07 %"
+        },
+        {
+          "item": "maternity_insurance_cantonal_employer",
+          "source_url": "https://www.ocas.ch/avs/cotisations",
+          "quote": "À Genève, les taux ci-dessous sont appliqués en 2027. [...] Cotisations Salarié % du salaire Employeur % du salaire Salarié d'un employeur non tenu de cotiser % du salaire Indépendant % du revenu Personne sans activité lucrative [...] AMat 0.029 0.029 0.029 0.029 -"
+        },
+        {
+          "item": "maternity_insurance_cantonal_employee",
+          "source_url": "https://www.ocas.ch/avs/cotisations",
+          "quote": "À Genève, les taux ci-dessous sont appliqués en 2027. [...] Cotisations Salarié % du salaire Employeur % du salaire Salarié d'un employeur non tenu de cotiser % du salaire Indépendant % du revenu Personne sans activité lucrative [...] AMat 0.029 0.029 0.029 0.029 -"
+        },
+        {
+          "item": "vocational_training_contribution_employer",
+          "source_url": "https://www.ocas.ch/avs/cotisations",
+          "quote": "Cotisation formation professionnelle (LFP) - entre 0.03 et 0.15 (4) [...] (4) Dégressive en fonction de la masse salariale 2027 : 0.082% pour une masse salariale jusqu'à 2,5 millions de francs 0,065% pour une masse salariale comprise entre 2,5 et 10 millions de francs 0,0497% pour une masse salariale comprise entre 10 et 50 millions de francs 0,0396% pour une masse salariale dès 50 millions de francs"
+        }
+      ],
+      "date_checked": "2027-01-02"
+    },
+    {
+      "code": "JU",
+      "canton": {
+        "fr": "Jura (JU)",
+        "en": "Jura (JU)",
+        "de": "Jura (JU)"
+      },
+      "taux": {
+        "fr": "2,75 %",
+        "en": "2.75 %",
+        "de": "2.75 %"
+      },
+      "taux_num": 2.75,
+      "enfant": {
+        "fr": "CHF 295",
+        "en": "CHF 295",
+        "de": "CHF 295"
+      },
+      "formation": {
+        "fr": "CHF 350",
+        "en": "CHF 350",
+        "de": "CHF 350"
+      },
+      "autres": {
+        "fr": "Fonds pour le soutien aux formations professionnelles : 0,1 % (employeur)",
+        "en": "Vocational training support fund: 0.1 % (employer)",
+        "de": "Berufsbildungsfonds: 0.1 % (Arbeitgeber)"
+      },
+      "source_url": "https://www.bsv.admin.ch/dam/de/sd-web/eTEJAvQCrcOa/Ans%C3%A4tze%20FamZ-Montants%20AFam-2027.pdf",
+      "quote": "[Tabelle 1 / Tableau 1 – Spalten: Kanton | Kinderzulage/Allocation pour enfant | Ausbildungszulage/Allocation de formation | Geburtszulage | Adoptionszulage | Beitrag an die kantonale FAK in %: Arbeitgeber/Employeurs | Selbstständigerwerbende/Indépendants | Nichterwerbstätige/Non-actifs] JU 295 350 1605 1605 2,75 2,75",
+      "preuves": [
+        {
+          "item": "caf_cantonal_employer_rate",
+          "source_url": "https://www.bsv.admin.ch/dam/de/sd-web/eTEJAvQCrcOa/Ans%C3%A4tze%20FamZ-Montants%20AFam-2027.pdf",
+          "quote": "[Tabelle 1 / Tableau 1 – Spalten: Kanton | Kinderzulage/Allocation pour enfant | Ausbildungszulage/Allocation de formation | Geburtszulage | Adoptionszulage | Beitrag an die kantonale FAK in %: Arbeitgeber/Employeurs | Selbstständigerwerbende/Indépendants | Nichterwerbstätige/Non-actifs] JU 295 350 1605 1605 2,75 2,75"
+        },
+        {
+          "item": "vocational_training_fund_employer",
+          "source_url": "https://www.bsv.admin.ch/dam/de/sd-web/eTEJAvQCrcOa/Ans%C3%A4tze%20FamZ-Montants%20AFam-2027.pdf",
+          "quote": "JU | Fonds pour le soutien aux formations professionnelles / Berufsbildungsfonds | Employeurs / Arbeitgeber | 0,1 %"
+        }
+      ],
+      "date_checked": "2027-01-02"
+    }
+  ]
+}

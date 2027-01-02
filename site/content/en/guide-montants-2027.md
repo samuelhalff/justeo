@@ -2,11 +2,11 @@
 slug: "guides/social-insurance-amounts-2027-self-employed-smes"
 lang: "en"
 page_type: "guide"
-title: "Self-employed and SMEs: social insurance amounts 2027"
-description: "Minimum AVS contribution, pillar 3a, BVG threshold and minimum interest rate: the amounts that change on 1 January 2027, profile by profile, with sources."
-h1: "The 2027 amounts for the self-employed and employers"
+title: "Swiss SME key figures 2027: AVS, BVG, VAT, thresholds"
+description: "AVS, unemployment and BVG rates, pillar 3a ceilings, VAT rates and thresholds, Code of Obligations thresholds: 2027 figures for a Swiss SME, with sources."
+h1: "Key figures for Swiss SMEs in 2027"
 intent: "informational: know which AVS, BVG and 3a amounts change on 1 January 2027 for a self-employed person, a salaried company director or an employer"
-primary_query: "swiss social insurance amounts 2027"
+primary_query: "swiss sme key figures 2027"
 secondary_queries:
   - "minimum ahv contribution self-employed 2027"
   - "pillar 3a maximum 2027"
@@ -24,9 +24,9 @@ faq:
   - q: "What is the minimum AVS contribution for a self-employed person in 2027?"
     a: "{{fact:avs.ind_cotisation_min_2027}} a year for AVS, AI and APG, against {{fact:avs.ind_cotisation_min@2026}} in {{fact:annee.reference@2026}} ({{fact:avs.ind_cotisation_min_2027|ref}})."
   - q: "Does the BVG minimum interest rate change contributions on salaries?"
-    a: "No. It sets the minimum interest the pension fund credits on mandatory retirement savings: {{fact:lpp.taux_interet_minimal_2027}} in {{fact:annee.reference@2027}}, against {{fact:lpp.taux_interet_minimal@2026}} in {{fact:annee.reference@2026}}. The retirement credits deducted from salaries depend on age and on the coordinated salary."
+    a: "No. It sets the minimum interest the pension fund credits on mandatory retirement savings: {{fact:lpp.taux_interet_minimal_2027}} in {{fact:annee.reference@2027}}, against {{fact:lpp.taux_interet_minimal@2026}} in {{fact:annee.reference@2026}}. The retirement credits added to these assets depend on age and on the coordinated salary."
 date_published: "2026-12-25"
-date_modified: "2026-12-25"
+date_modified: "2027-01-02"
 date_verification: "2026-12-25"
 sources:
   - { titre: "Federal Council, minimum AVS/AI pension to rise by CHF 20, press release of 2 October 2026 (in French)", url: "https://www.admin.ch/fr/newnsb/BqB41FVYi5FB", consulte_le: "2026-12-25" }
@@ -35,11 +35,22 @@ sources:
   - { titre: "BVG Commission, recommendation of a 1.75% minimum rate, press release of 31 August 2026 (in French)", url: "https://www.admin.ch/fr/newnsb/0OLsO33MmzIC", consulte_le: "2026-12-25" }
   - { titre: "Ordinance on tax deductions for contributions to recognised pension schemes (OPP 3), SR 831.461.3", url: "https://www.fedlex.admin.ch/eli/cc/1985/1778_1778_1778/fr#art_7", consulte_le: "2026-12-25" }
   - { titre: "AVS/AI information centre, leaflet 2.02 Contributions of the self-employed (in French)", url: "https://www.ahv-iv.ch/p/2.02.f", consulte_le: "2026-12-25" }
+  - { titre: "Geneva cantonal social insurance office (OCAS), contributions applied in 2027", url: "https://www.ocas.ch/avs/cotisations", consulte_le: "2027-01-02" }
+  - { titre: "VAT Act (LTVA, RS 641.20)", url: "https://www.fedlex.admin.ch/eli/cc/2009/615/fr", consulte_le: "2027-01-02" }
+  - { titre: "Code of Obligations (RS 220)", url: "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/fr", consulte_le: "2027-01-02" }
 ---
 
 The Federal Council raises AVS and AI pensions by {{fact:avs.adaptation_rentes_2027}} on 1 January 2027 ({{fact:avs.adaptation_rentes_2027|ref}}). That decision of 2 October 2026 moves other amounts with it: the minimum contribution of the self-employed, the pillar 3a ceilings and the limits of occupational pensions. The BVG minimum interest rate, set separately on 4 November 2026, also goes up.
 
 The table of figures comes first, then their effect depending on your situation.
+
+## Key figures for a Swiss SME in 2027
+
+The table brings together the rates, ceilings and thresholds a Swiss SME applies in 2027: social insurance, pensions, VAT, taxes and the Code of Obligations. Each row gives the value, its legal basis or the official notice that sets it, and the source. Cantonal rates are those of Geneva and of the Vaud cantonal fund; the other 24 cantons are in [employer contributions by canton 2027](/en/guides/employer-contributions-by-canton-2027/).
+
+{{tableau:chiffres-cles-2027}}
+
+The file [Swiss SME key figures 2027 (CSV)](/donnees/chiffres-cles-pme-2027.csv) contains these rows in French, English and German, with the address of each source.
 
 ## The 2026 and 2027 figures side by side
 

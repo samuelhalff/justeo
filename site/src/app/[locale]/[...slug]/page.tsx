@@ -17,6 +17,7 @@ import { remplir } from "@/lib/outils/messages";
 import { loadAll, type ContentItem } from "@/lib/content";
 import { getT } from "@/lib/i18n";
 import { articleLd, serviceLd, type Crumb } from "@/lib/jsonld-pages";
+import { datasetLdCitable, GLOSSAIRE_ID, glossaireLd, PAGES_DONNEES } from "@/lib/jsonld-citables";
 import { pageMetadata } from "@/lib/page-meta";
 import { GUIDE_IDS, hrefFor, MODELE_IDS, isRouteId, ROUTES, SERVICE_IDS, slugFor, type PageType, type RouteId } from "@/lib/routes";
 import { isLocale, type Locale } from "@/lib/site";
@@ -272,7 +273,7 @@ export default async function ContentPage({ params }: Props) {
           {head(false)}
           {reading}
           <Cta locale={locale} guide={item.rid} />
-          <JsonLd data={articleLd(item)} />
+          <JsonLd data={articleLd(item)} />{PAGES_DONNEES[item.rid] && <JsonLd data={datasetLdCitable(item)!} />}{item.rid === GLOSSAIRE_ID && <JsonLd data={glossaireLd(item)} />}
           {item.rid === ETUDE_ID && <JsonLd data={datasetLd(item)} />}
           {item.rid === FORMES_ID && <JsonLd data={datasetLdFormes(item)} />}
         </>

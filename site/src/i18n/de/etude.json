@@ -35,5 +35,9 @@
     "integrerAide": "HTML-Code zum Einfügen in Ihre Seite: das Bild der Grafik, mit Quelle und Link zu dieser Seite.",
     "alt": "Anteil von Einzelunternehmen, GmbH und AG an den neuen Schweizer Unternehmen, nach Quartal",
     "credit": "Justeo, nach dem SHAB (amtsblattportal.ch)"
+  },
+  "filtre": {
+    "label": "Tabelle nach Branche oder Tätigkeit filtern",
+    "compte": "{n} Zeilen angezeigt"
   }
 }

@@ -1,0 +1,508 @@
+{
+  "id": "chiffres-cles-2027",
+  "fichier": "chiffres-cles-pme-2027.csv",
+  "colonnes": [
+    {
+      "cle": "indicateur",
+      "titre": {
+        "fr": "Chiffre 2027",
+        "en": "2027 figure",
+        "de": "Kennzahl 2027"
+      }
+    },
+    {
+      "cle": "valeur",
+      "titre": {
+        "fr": "Valeur",
+        "en": "Value",
+        "de": "Wert"
+      }
+    },
+    {
+      "cle": "base",
+      "titre": {
+        "fr": "Base légale",
+        "en": "Legal basis",
+        "de": "Rechtsgrundlage"
+      }
+    },
+    {
+      "cle": "source",
+      "titre": {
+        "fr": "Source officielle",
+        "en": "Official source",
+        "de": "Amtliche Quelle"
+      }
+    }
+  ],
+  "lignes": [
+    {
+      "domaine": "avs",
+      "fait": "avs.taux_total_salaire_2027",
+      "indicateur": {
+        "fr": "AVS/AI/APG, taux total sur le salaire (employeur et salarié)",
+        "en": "AVS/AI/APG (AHV/IV/EO), total rate on salary (employer and employee)",
+        "de": "AHV/IV/EO, Gesamtsatz auf dem Lohn (Arbeitgeber und Arbeitnehmer)"
+      }
+    },
+    {
+      "domaine": "avs",
+      "fait": "avs.taux_part_salarie_2027",
+      "indicateur": {
+        "fr": "AVS/AI/APG, part du salarié, égale à celle de l'employeur",
+        "en": "AVS/AI/APG, employee share, equal to the employer share",
+        "de": "AHV/IV/EO, Anteil des Arbeitnehmers, gleich hoch wie der Arbeitgeberanteil"
+      }
+    },
+    {
+      "domaine": "avs",
+      "fait": "avs.taux_avs_2027",
+      "indicateur": {
+        "fr": "AVS seule, taux total sur le salaire",
+        "en": "AVS alone, total rate on salary",
+        "de": "AHV allein, Gesamtsatz auf dem Lohn"
+      }
+    },
+    {
+      "domaine": "avs",
+      "fait": "ai.taux_2027",
+      "indicateur": {
+        "fr": "AI, taux total sur le salaire",
+        "en": "AI (disability insurance), total rate on salary",
+        "de": "IV, Gesamtsatz auf dem Lohn"
+      }
+    },
+    {
+      "domaine": "avs",
+      "fait": "apg.taux_2027",
+      "indicateur": {
+        "fr": "APG, taux total sur le salaire",
+        "en": "APG (income compensation), total rate on salary",
+        "de": "EO, Gesamtsatz auf dem Lohn"
+      }
+    },
+    {
+      "domaine": "avs",
+      "fait": "avs.franchise_salaire_minime_2027",
+      "indicateur": {
+        "fr": "Salaire de minime importance, par an et par employeur",
+        "en": "Negligible salary, per year and per employer",
+        "de": "Geringfügiger Lohn, pro Jahr und Arbeitgeber"
+      }
+    },
+    {
+      "domaine": "avs",
+      "fait": "avs.franchise_retraite_2027",
+      "indicateur": {
+        "fr": "Franchise des salariés ayant atteint l'âge de référence, par an et par employeur (le salarié peut y renoncer)",
+        "en": "Allowance for employees past the reference age, per year and per employer (the employee may waive it)",
+        "de": "Freibetrag für Erwerbstätige nach dem Referenzalter, pro Jahr und Arbeitgeber (Verzicht möglich)"
+      }
+    },
+    {
+      "domaine": "ac",
+      "fait": "ac.taux_total_2027",
+      "indicateur": {
+        "fr": "Assurance-chômage (AC), taux total sur le salaire",
+        "en": "Unemployment insurance (AC/ALV), total rate on salary",
+        "de": "Arbeitslosenversicherung (ALV), Gesamtsatz auf dem Lohn"
+      }
+    },
+    {
+      "domaine": "ac",
+      "fait": "ac.taux_part_2027",
+      "indicateur": {
+        "fr": "AC, part du salarié, égale à celle de l'employeur",
+        "en": "AC, employee share, equal to the employer share",
+        "de": "ALV, Anteil des Arbeitnehmers, gleich hoch wie der Arbeitgeberanteil"
+      }
+    },
+    {
+      "domaine": "ac",
+      "fait": "ac.plafond_2027",
+      "indicateur": {
+        "fr": "AC, salaire annuel maximal soumis à cotisation",
+        "en": "AC, maximum annual salary subject to contributions",
+        "de": "ALV, höchster beitragspflichtiger Jahreslohn"
+      }
+    },
+    {
+      "domaine": "laa",
+      "fait": "laa.gain_max_2027",
+      "indicateur": {
+        "fr": "Assurance-accidents (LAA), gain assuré maximal par an",
+        "en": "Accident insurance (LAA/UVG), maximum insured earnings per year",
+        "de": "Unfallversicherung (UVG), höchster versicherter Verdienst pro Jahr"
+      }
+    },
+    {
+      "domaine": "independants",
+      "fait": "avs.ind_taux_2027",
+      "indicateur": {
+        "fr": "Indépendants, taux AVS/AI/APG au-dessus du barème dégressif",
+        "en": "Self-employed, AVS/AI/APG rate above the sliding scale",
+        "de": "Selbständigerwerbende, AHV/IV/EO-Satz oberhalb der sinkenden Skala"
+      }
+    },
+    {
+      "domaine": "independants",
+      "fait": "avs.ind_bareme_max_2027",
+      "indicateur": {
+        "fr": "Indépendants, revenu annuel à partir duquel le taux plein s'applique",
+        "en": "Self-employed, annual income from which the full rate applies",
+        "de": "Selbständigerwerbende, Jahreseinkommen, ab dem der volle Satz gilt"
+      }
+    },
+    {
+      "domaine": "independants",
+      "fait": "avs.ind_bareme_min_2027",
+      "indicateur": {
+        "fr": "Indépendants, limite inférieure du barème dégressif",
+        "en": "Self-employed, lower limit of the sliding scale",
+        "de": "Selbständigerwerbende, untere Grenze der sinkenden Skala"
+      }
+    },
+    {
+      "domaine": "independants",
+      "fait": "avs.ind_cotisation_min_2027",
+      "indicateur": {
+        "fr": "Indépendants, cotisation minimale AVS/AI/APG par an",
+        "en": "Self-employed, minimum AVS/AI/APG contribution per year",
+        "de": "Selbständigerwerbende, AHV/IV/EO-Mindestbeitrag pro Jahr"
+      }
+    },
+    {
+      "domaine": "lpp",
+      "fait": "lpp.seuil_entree_2027",
+      "indicateur": {
+        "fr": "LPP, seuil d'entrée (salaire annuel)",
+        "en": "BVG/LPP, entry threshold (annual salary)",
+        "de": "BVG, Eintrittsschwelle (Jahreslohn)"
+      }
+    },
+    {
+      "domaine": "lpp",
+      "fait": "lpp.deduction_coordination_2027",
+      "indicateur": {
+        "fr": "LPP, déduction de coordination",
+        "en": "BVG/LPP, coordination deduction",
+        "de": "BVG, Koordinationsabzug"
+      }
+    },
+    {
+      "domaine": "lpp",
+      "fait": "lpp.salaire_max_2027",
+      "indicateur": {
+        "fr": "LPP, limite supérieure du salaire annuel",
+        "en": "BVG/LPP, upper limit of annual salary",
+        "de": "BVG, oberer Grenzbetrag des Jahreslohns"
+      }
+    },
+    {
+      "domaine": "lpp",
+      "fait": "lpp.salaire_coordonne_min_2027",
+      "indicateur": {
+        "fr": "LPP, salaire coordonné minimal",
+        "en": "BVG/LPP, minimum coordinated salary",
+        "de": "BVG, minimaler koordinierter Lohn"
+      }
+    },
+    {
+      "domaine": "lpp",
+      "fait": "lpp.taux_interet_minimal_2027",
+      "indicateur": {
+        "fr": "LPP, taux d'intérêt minimal",
+        "en": "BVG/LPP, minimum interest rate",
+        "de": "BVG, Mindestzinssatz"
+      }
+    },
+    {
+      "domaine": "lpp",
+      "fait": "lpp.bonif_25_34",
+      "indicateur": {
+        "fr": "LPP, bonification de vieillesse de 25 à 34 ans, en % du salaire coordonné",
+        "en": "BVG/LPP, retirement credit from age 25 to 34, in % of coordinated salary",
+        "de": "BVG, Altersgutschrift von 25 bis 34 Jahren, in % des koordinierten Lohns"
+      }
+    },
+    {
+      "domaine": "lpp",
+      "fait": "lpp.bonif_35_44",
+      "base": "{{fact:lpp.bonif_25_34|ref}}",
+      "indicateur": {
+        "fr": "LPP, bonification de vieillesse de 35 à 44 ans",
+        "en": "BVG/LPP, retirement credit from age 35 to 44",
+        "de": "BVG, Altersgutschrift von 35 bis 44 Jahren"
+      }
+    },
+    {
+      "domaine": "lpp",
+      "fait": "lpp.bonif_45_54",
+      "base": "{{fact:lpp.bonif_25_34|ref}}",
+      "indicateur": {
+        "fr": "LPP, bonification de vieillesse de 45 à 54 ans",
+        "en": "BVG/LPP, retirement credit from age 45 to 54",
+        "de": "BVG, Altersgutschrift von 45 bis 54 Jahren"
+      }
+    },
+    {
+      "domaine": "lpp",
+      "fait": "lpp.bonif_55_65",
+      "base": "{{fact:lpp.bonif_25_34|ref}}",
+      "indicateur": {
+        "fr": "LPP, bonification de vieillesse de 55 à 65 ans",
+        "en": "BVG/LPP, retirement credit from age 55 to 65",
+        "de": "BVG, Altersgutschrift von 55 bis 65 Jahren"
+      }
+    },
+    {
+      "domaine": "p3a",
+      "fait": "p3a.max_avec_lpp_2027",
+      "indicateur": {
+        "fr": "Pilier 3a, déduction annuelle ordinaire maximale avec un 2e pilier",
+        "en": "Pillar 3a, maximum ordinary annual deduction with a second pillar",
+        "de": "Säule 3a, maximaler ordentlicher Jahresabzug mit 2. Säule"
+      }
+    },
+    {
+      "domaine": "p3a",
+      "fait": "p3a.max_sans_lpp_montant_2027",
+      "indicateur": {
+        "fr": "Pilier 3a, plafond sans 2e pilier (20 % du revenu d'activité au plus)",
+        "en": "Pillar 3a, ceiling without a second pillar (at most 20% of earned income)",
+        "de": "Säule 3a, Obergrenze ohne 2. Säule (höchstens 20 % des Erwerbseinkommens)"
+      }
+    },
+    {
+      "domaine": "af",
+      "fait": "ch.af_min_enfant",
+      "indicateur": {
+        "fr": "Allocation pour enfant, minimum fédéral",
+        "en": "Child allowance, federal minimum",
+        "de": "Kinderzulage, bundesrechtliches Minimum"
+      }
+    },
+    {
+      "domaine": "af",
+      "fait": "ch.af_min_formation",
+      "base": "{{fact:ch.af_min_enfant|ref}}",
+      "indicateur": {
+        "fr": "Allocation de formation, minimum fédéral",
+        "en": "Education allowance, federal minimum",
+        "de": "Ausbildungszulage, bundesrechtliches Minimum"
+      }
+    },
+    {
+      "domaine": "ge",
+      "fait": "ge.af_taux_2027",
+      "indicateur": {
+        "fr": "Genève, cotisation d'allocations familiales de l'employeur",
+        "en": "Geneva, employer family allowance contribution",
+        "de": "Genf, Familienzulagenbeitrag des Arbeitgebers"
+      }
+    },
+    {
+      "domaine": "ge",
+      "fait": "ge.amat_taux_part_2027",
+      "indicateur": {
+        "fr": "Genève, assurance-maternité cantonale, part de l'employeur, égale à celle du salarié",
+        "en": "Geneva, cantonal maternity insurance, employer share, equal to the employee share",
+        "de": "Genf, kantonale Mutterschaftsversicherung, Arbeitgeberanteil, gleich hoch wie der Arbeitnehmeranteil"
+      }
+    },
+    {
+      "domaine": "ge",
+      "fait": "ge.salaire_minimum_2027",
+      "indicateur": {
+        "fr": "Genève, salaire minimum cantonal, hors agriculture et floriculture",
+        "en": "Geneva, cantonal minimum wage, excluding agriculture and floriculture",
+        "de": "Genf, kantonaler Mindestlohn, ohne Landwirtschaft und Blumenzucht"
+      }
+    },
+    {
+      "domaine": "vd",
+      "fait": "vd.af_taux_ccvd_2027",
+      "indicateur": {
+        "fr": "Vaud, cotisation d'allocations familiales à la caisse cantonale, régime ordinaire (employeur)",
+        "en": "Vaud, family allowance contribution to the cantonal fund, ordinary scheme (employer)",
+        "de": "Waadt, Familienzulagenbeitrag an die kantonale Kasse, ordentliche Regelung (Arbeitgeber)"
+      },
+      "base": {
+        "fr": "notice 2027 de la Caisse cantonale vaudoise de compensation AVS",
+        "en": "2027 notice of the Vaud cantonal compensation office",
+        "de": "Merkblatt 2027 der kantonalen Ausgleichskasse Waadt"
+      }
+    },
+    {
+      "domaine": "vd",
+      "fait": "vd.pcfam_part_2027",
+      "indicateur": {
+        "fr": "Vaud, prestations complémentaires pour familles, part de l'employeur, égale à celle du salarié",
+        "en": "Vaud, supplementary benefits for families, employer share, equal to the employee share",
+        "de": "Waadt, Ergänzungsleistungen für Familien, Arbeitgeberanteil, gleich hoch wie der Arbeitnehmeranteil"
+      }
+    },
+    {
+      "domaine": "tva",
+      "fait": "tva.taux_normal",
+      "indicateur": {
+        "fr": "TVA, taux normal",
+        "en": "VAT, standard rate",
+        "de": "MWST, Normalsatz"
+      }
+    },
+    {
+      "domaine": "tva",
+      "fait": "tva.taux_reduit",
+      "indicateur": {
+        "fr": "TVA, taux réduit",
+        "en": "VAT, reduced rate",
+        "de": "MWST, reduzierter Satz"
+      }
+    },
+    {
+      "domaine": "tva",
+      "fait": "tva.taux_hebergement",
+      "indicateur": {
+        "fr": "TVA, taux spécial de l'hébergement",
+        "en": "VAT, special rate for accommodation",
+        "de": "MWST, Sondersatz für Beherbergung"
+      }
+    },
+    {
+      "domaine": "tva",
+      "fait": "tva.seuil",
+      "indicateur": {
+        "fr": "TVA, chiffre d'affaires annuel provenant de prestations non exclues du champ de l'impôt à partir duquel l'assujettissement est obligatoire",
+        "en": "VAT, annual turnover from supplies not exempt from the tax from which registration is mandatory",
+        "de": "MWST, Jahresumsatz aus nicht von der Steuer ausgenommenen Leistungen, ab dem die Steuerpflicht obligatorisch ist"
+      }
+    },
+    {
+      "domaine": "tva",
+      "fait": "tva.seuil_associations",
+      "indicateur": {
+        "fr": "TVA, seuil des associations sportives ou culturelles sans but lucratif et gérées de façon bénévole et des institutions d'utilité publique",
+        "en": "VAT, threshold for non-profit, volunteer-run sports or cultural associations and charitable institutions",
+        "de": "MWST, Schwelle für nicht gewinnstrebige, ehrenamtlich geführte Sport- und Kulturvereine und gemeinnützige Institutionen"
+      }
+    },
+    {
+      "domaine": "tva",
+      "fait": "tva.tdfn_plafond_ca",
+      "indicateur": {
+        "fr": "TVA, chiffre d'affaires annuel maximal provenant de prestations imposables pour la méthode des taux de la dette fiscale nette",
+        "en": "VAT, maximum annual turnover from taxable supplies for the net tax rate method",
+        "de": "MWST, höchster Jahresumsatz aus steuerbaren Leistungen für die Saldosteuersatzmethode"
+      }
+    },
+    {
+      "domaine": "tva",
+      "fait": "tva.tdfn_plafond_impot",
+      "indicateur": {
+        "fr": "TVA, impôt annuel maximal, calculé au taux de la dette fiscale nette, pour cette méthode (les deux limites s'appliquent ensemble)",
+        "en": "VAT, maximum annual tax, calculated at the net tax rate, for this method (both limits apply together)",
+        "de": "MWST, höchste Jahressteuer, zum Saldosteuersatz berechnet, für diese Methode (beide Grenzen gelten zusammen)"
+      }
+    },
+    {
+      "domaine": "tva",
+      "fait": "tva.decompte_annuel_plafond",
+      "indicateur": {
+        "fr": "TVA, chiffre d'affaires annuel maximal pour le décompte annuel",
+        "en": "VAT, maximum annual turnover for annual filing",
+        "de": "MWST, höchster Jahresumsatz für die jährliche Abrechnung"
+      }
+    },
+    {
+      "domaine": "tva",
+      "fait": "tva.delai_decompte",
+      "indicateur": {
+        "fr": "TVA, délai de remise du décompte après la fin de la période",
+        "en": "VAT, deadline to file the return after the end of the period",
+        "de": "MWST, Frist für die Abrechnung nach Ende der Periode"
+      }
+    },
+    {
+      "domaine": "co",
+      "fait": "co.compta_seuil",
+      "indicateur": {
+        "fr": "Comptabilité complète obligatoire pour une raison individuelle ou une société de personnes, chiffre d'affaires du dernier exercice",
+        "en": "Full accounts mandatory for a sole proprietorship or partnership, turnover of the last financial year",
+        "de": "Pflicht zur vollständigen Buchführung für Einzelunternehmen und Personengesellschaften, Umsatzerlös des letzten Geschäftsjahres"
+      }
+    },
+    {
+      "domaine": "co",
+      "fait": "co.ri_seuil",
+      "indicateur": {
+        "fr": "Inscription obligatoire d'une raison individuelle au registre du commerce, chiffre d'affaires du dernier exercice",
+        "en": "Mandatory commercial register entry for a sole proprietorship, turnover of the last financial year",
+        "de": "Eintragungspflicht eines Einzelunternehmens im Handelsregister, Umsatzerlös des letzten Geschäftsjahres"
+      }
+    },
+    {
+      "domaine": "co",
+      "fait": "co.conservation",
+      "indicateur": {
+        "fr": "Conservation des livres et des pièces comptables",
+        "en": "Retention of the books and accounting records",
+        "de": "Aufbewahrung der Geschäftsbücher und Buchungsbelege"
+      }
+    },
+    {
+      "domaine": "co",
+      "fait": "co.comptes_delai",
+      "indicateur": {
+        "fr": "Établissement du rapport de gestion et présentation à l'organe qui l'approuve, après la clôture de l'exercice",
+        "en": "Preparation of the annual report and submission to the body that approves it, after the financial year-end",
+        "de": "Erstellung des Geschäftsberichts und Vorlage an das genehmigende Organ, nach Ablauf des Geschäftsjahres"
+      }
+    },
+    {
+      "domaine": "co",
+      "fait": "co.opting_out_emplois",
+      "indicateur": {
+        "fr": "Renonciation au contrôle restreint (opting-out), effectif maximal en moyenne annuelle",
+        "en": "Waiver of the limited audit (opting out), maximum annual average headcount",
+        "de": "Verzicht auf die eingeschränkte Revision (Opting-out), höchster Bestand im Jahresdurchschnitt"
+      }
+    },
+    {
+      "domaine": "co",
+      "fait": "co.sarl_capital_min",
+      "indicateur": {
+        "fr": "Sàrl, capital social minimal",
+        "en": "Sàrl/GmbH, minimum share capital",
+        "de": "GmbH, Mindeststammkapital"
+      }
+    },
+    {
+      "domaine": "co",
+      "fait": "co.sa_capital_min",
+      "indicateur": {
+        "fr": "SA, capital-actions minimal",
+        "en": "SA/AG, minimum share capital",
+        "de": "AG, Mindestaktienkapital"
+      }
+    },
+    {
+      "domaine": "impots",
+      "fait": "lifd.impot_benefice_pm",
+      "indicateur": {
+        "fr": "Impôt fédéral direct sur le bénéfice des sociétés de capitaux",
+        "en": "Direct federal tax on the profit of corporations",
+        "de": "Direkte Bundessteuer auf dem Gewinn von Kapitalgesellschaften"
+      }
+    },
+    {
+      "domaine": "impots",
+      "fait": "lia.impot_anticipe",
+      "indicateur": {
+        "fr": "Impôt anticipé sur les dividendes",
+        "en": "Withholding tax on dividends",
+        "de": "Verrechnungssteuer auf Dividenden"
+      }
+    }
+  ]
+}

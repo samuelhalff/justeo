@@ -1,0 +1,346 @@
+{
+  "id": "checklist-comptable",
+  "fichier": "obligations-comptables-suisse-checklist.csv",
+  "colonnes": [
+    {
+      "cle": "obligation",
+      "titre": {
+        "fr": "Obligation",
+        "en": "Duty",
+        "de": "Pflicht"
+      }
+    },
+    {
+      "cle": "qui",
+      "titre": {
+        "fr": "Entreprises concernées",
+        "en": "Who it applies to",
+        "de": "Betroffene Unternehmen"
+      }
+    },
+    {
+      "cle": "delai",
+      "titre": {
+        "fr": "Délai ou seuil",
+        "en": "Deadline or threshold",
+        "de": "Frist oder Schwelle"
+      }
+    },
+    {
+      "cle": "base",
+      "titre": {
+        "fr": "Base légale",
+        "en": "Legal basis",
+        "de": "Rechtsgrundlage"
+      }
+    }
+  ],
+  "lignes": [
+    {
+      "fait": "co.compta_seuil",
+      "obligation": {
+        "fr": "Tenir une comptabilité complète et présenter des comptes",
+        "en": "Keep full accounts and prepare financial statements",
+        "de": "Vollständige Buchführung und Rechnungslegung"
+      },
+      "qui": {
+        "fr": "Personnes morales ; raisons individuelles et sociétés de personnes à partir du seuil",
+        "en": "Legal entities; sole proprietorships and partnerships from the threshold",
+        "de": "Juristische Personen; Einzelunternehmen und Personengesellschaften ab der Schwelle"
+      },
+      "delai": {
+        "fr": "Chiffre d'affaires d'au moins {{fact:co.compta_seuil}} lors du dernier exercice",
+        "en": "Turnover of at least {{fact:co.compta_seuil}} in the last financial year",
+        "de": "Umsatz von mindestens {{fact:co.compta_seuil}} im letzten Geschäftsjahr"
+      }
+    },
+    {
+      "fait": "co.compta_simplifiee",
+      "obligation": {
+        "fr": "Tenir une comptabilité des recettes, des dépenses et du patrimoine",
+        "en": "Keep accounts of income, expenditure and assets",
+        "de": "Buch führen über Einnahmen, Ausgaben und Vermögenslage"
+      },
+      "qui": {
+        "fr": "Raisons individuelles et sociétés de personnes sous le seuil",
+        "en": "Sole proprietorships and partnerships below the threshold",
+        "de": "Einzelunternehmen und Personengesellschaften unter der Schwelle"
+      },
+      "delai": {
+        "fr": "Chiffre d'affaires inférieur à {{fact:co.compta_seuil}} lors du dernier exercice",
+        "en": "Turnover below {{fact:co.compta_seuil}} in the last financial year",
+        "de": "Umsatz unter {{fact:co.compta_seuil}} im letzten Geschäftsjahr"
+      }
+    },
+    {
+      "fait": "co.ri_seuil",
+      "obligation": {
+        "fr": "Inscrire la raison individuelle au registre du commerce",
+        "en": "Enter the sole proprietorship in the commercial register",
+        "de": "Einzelunternehmen ins Handelsregister eintragen"
+      },
+      "qui": {
+        "fr": "Raisons individuelles ; les professions libérales et les agriculteurs en sont dispensés s'ils n'exploitent pas une entreprise en la forme commerciale",
+        "en": "Sole proprietorships; liberal professions and farmers are exempt if they do not run a commercial business",
+        "de": "Einzelunternehmen; freie Berufe und Landwirte sind befreit, wenn sie kein nach kaufmännischer Art geführtes Gewerbe betreiben"
+      },
+      "delai": {
+        "fr": "Chiffre d'affaires annuel d'au moins {{fact:co.ri_seuil}}",
+        "en": "Annual turnover of at least {{fact:co.ri_seuil}}",
+        "de": "Jahresumsatz von mindestens {{fact:co.ri_seuil}}"
+      }
+    },
+    {
+      "fait": "co.compta_principes",
+      "obligation": {
+        "fr": "Enregistrer chaque transaction intégralement et l'appuyer sur une pièce justificative",
+        "en": "Record every transaction in full and support it with a voucher",
+        "de": "Jeden Geschäftsvorfall vollständig erfassen und mit einem Beleg nachweisen"
+      },
+      "qui": {
+        "fr": "Toute entreprise tenue de tenir une comptabilité",
+        "en": "Every business required to keep accounts",
+        "de": "Jedes buchführungspflichtige Unternehmen"
+      },
+      "delai": {
+        "fr": "À chaque écriture",
+        "en": "At every entry",
+        "de": "Bei jeder Buchung"
+      }
+    },
+    {
+      "fait": "co.comptes_annuels_contenu",
+      "obligation": {
+        "fr": "Établir des comptes annuels : bilan, compte de résultat et annexe",
+        "en": "Prepare annual accounts: balance sheet, income statement and notes",
+        "de": "Jahresrechnung erstellen: Bilanz, Erfolgsrechnung und Anhang"
+      },
+      "qui": {
+        "fr": "Entreprises tenues à la comptabilité complète ; l'annexe n'est pas exigée des raisons individuelles et des sociétés de personnes hors règles des grandes entreprises ({{fact:co.annexe_dispense|ref}})",
+        "en": "Businesses required to keep full accounts; notes are not required of sole proprietorships and partnerships outside the rules for larger undertakings ({{fact:co.annexe_dispense|ref}})",
+        "de": "Unternehmen mit vollständiger Buchführung; Einzelunternehmen und Personengesellschaften ausserhalb der Vorschriften für grössere Unternehmen brauchen keinen Anhang ({{fact:co.annexe_dispense|ref}})"
+      },
+      "delai": {
+        "fr": "Chaque exercice",
+        "en": "Every financial year",
+        "de": "Jedes Geschäftsjahr"
+      }
+    },
+    {
+      "fait": "co.comptes_delai",
+      "obligation": {
+        "fr": "Établir le rapport de gestion et le soumettre à l'organe qui l'approuve",
+        "en": "Prepare the annual report and submit it to the body that approves it",
+        "de": "Geschäftsbericht erstellen und dem zuständigen Organ zur Genehmigung vorlegen"
+      },
+      "qui": {
+        "fr": "Entreprises tenues à la comptabilité complète",
+        "en": "Businesses required to keep full accounts",
+        "de": "Unternehmen mit vollständiger Buchführung"
+      },
+      "delai": {
+        "fr": "Dans les {{fact:co.comptes_delai}} qui suivent la fin de l'exercice",
+        "en": "Within {{fact:co.comptes_delai}} of the end of the financial year",
+        "de": "Innerhalb von {{fact:co.comptes_delai}} nach Ablauf des Geschäftsjahres"
+      }
+    },
+    {
+      "fait": "co.comptes_signature",
+      "obligation": {
+        "fr": "Signer le rapport de gestion",
+        "en": "Sign the annual report",
+        "de": "Geschäftsbericht unterzeichnen"
+      },
+      "qui": {
+        "fr": "Président de l'organe supérieur de direction ou d'administration et personne qui répond de l'établissement des comptes",
+        "en": "Chair of the supreme management or governing body and the person responsible for financial reporting",
+        "de": "Vorsitzender des obersten Leitungs- oder Verwaltungsorgans und die für die Rechnungslegung zuständige Person"
+      },
+      "delai": {
+        "fr": "Avec le rapport de gestion",
+        "en": "With the annual report",
+        "de": "Mit dem Geschäftsbericht"
+      }
+    },
+    {
+      "fait": "co.ag_delai",
+      "obligation": {
+        "fr": "Tenir l'assemblée générale ordinaire qui approuve les comptes",
+        "en": "Hold the ordinary general meeting that approves the accounts",
+        "de": "Ordentliche Versammlung abhalten, welche die Jahresrechnung genehmigt"
+      },
+      "qui": {
+        "fr": "SA et Sàrl",
+        "en": "SA (AG) and Sàrl (GmbH)",
+        "de": "AG und GmbH"
+      },
+      "delai": {
+        "fr": "Dans les {{fact:co.ag_delai}} qui suivent la clôture de l'exercice",
+        "en": "Within {{fact:co.ag_delai}} of the financial year-end",
+        "de": "Innerhalb von {{fact:co.ag_delai}} nach Abschluss des Geschäftsjahres"
+      }
+    },
+    {
+      "fait": "co.conservation",
+      "obligation": {
+        "fr": "Conserver les livres, les pièces comptables, le rapport de gestion et le rapport de révision",
+        "en": "Retain the books, accounting vouchers, annual report and audit report",
+        "de": "Geschäftsbücher, Buchungsbelege, Geschäftsbericht und Revisionsbericht aufbewahren"
+      },
+      "qui": {
+        "fr": "Toute entreprise tenue de tenir une comptabilité",
+        "en": "Every business required to keep accounts",
+        "de": "Jedes buchführungspflichtige Unternehmen"
+      },
+      "delai": {
+        "fr": "{{fact:co.conservation}} à partir de la fin de l'exercice",
+        "en": "{{fact:co.conservation}} from the end of the financial year",
+        "de": "{{fact:co.conservation}} ab Ablauf des Geschäftsjahres"
+      }
+    },
+    {
+      "fait": "olico.supports_modifiables",
+      "obligation": {
+        "fr": "Garantir l'intégrité des archives tenues sur un support modifiable",
+        "en": "Guarantee the integrity of archives kept on a modifiable medium",
+        "de": "Integrität der auf veränderbaren Datenträgern geführten Archive gewährleisten"
+      },
+      "qui": {
+        "fr": "Entreprises qui archivent sur un support modifiable (disque, serveur, nuage)",
+        "en": "Businesses that archive on a modifiable medium (disk, server, cloud)",
+        "de": "Unternehmen, die auf veränderbaren Datenträgern archivieren (Festplatte, Server, Cloud)"
+      },
+      "delai": {
+        "fr": "Pendant toute la durée de conservation",
+        "en": "Throughout the retention period",
+        "de": "Während der ganzen Aufbewahrungsdauer"
+      }
+    },
+    {
+      "fait": "tva.conservation",
+      "obligation": {
+        "fr": "Conserver les livres et les pièces utiles à la TVA",
+        "en": "Retain the books and records relevant for VAT",
+        "de": "Für die MWST massgebende Geschäftsbücher und Belege aufbewahren"
+      },
+      "qui": {
+        "fr": "Assujettis à la TVA",
+        "en": "VAT-registered businesses",
+        "de": "MWST-pflichtige Unternehmen"
+      },
+      "delai": {
+        "fr": "Jusqu'à la prescription absolue de la créance fiscale, soit 10 ans après la fin de la période fiscale ; 20 ans pour les documents nécessaires au calcul des prestations à soi-même ou du dégrèvement ultérieur de l'impôt sur les biens immobiliers",
+        "en": "Until the absolute limitation period of the tax claim expires, that is 10 years after the end of the tax period; 20 years for the documents needed to calculate own use or subsequent input tax deduction on immovable property",
+        "de": "Bis zum Eintritt der absoluten Verjährung der Steuerforderung, das heisst 10 Jahre nach Ablauf der Steuerperiode; 20 Jahre für Unterlagen, die für die Berechnung des Eigenverbrauchs oder der Einlageentsteuerung von unbeweglichen Gegenständen nötig sind"
+      }
+    },
+    {
+      "fait": "co.revision_ordinaire_seuils",
+      "obligation": {
+        "fr": "Soumettre les comptes au contrôle ordinaire d'un organe de révision",
+        "en": "Have the accounts audited in an ordinary audit",
+        "de": "Jahresrechnung ordentlich prüfen lassen"
+      },
+      "qui": {
+        "fr": "Sociétés qui dépassent {{fact:co.revision_condition}}",
+        "en": "Companies that exceed {{fact:co.revision_condition}}",
+        "de": "Gesellschaften, die {{fact:co.revision_condition}} überschreiten"
+      },
+      "delai": {
+        "fr": "Bilan de {{fact:co.revision_bilan}}, chiffre d'affaires de {{fact:co.revision_ca}}, {{fact:co.revision_emplois}} en moyenne annuelle",
+        "en": "Balance sheet total of {{fact:co.revision_bilan}}, turnover of {{fact:co.revision_ca}}, {{fact:co.revision_emplois}} on annual average",
+        "de": "Bilanzsumme von {{fact:co.revision_bilan}}, Umsatz von {{fact:co.revision_ca}}, {{fact:co.revision_emplois}} im Jahresdurchschnitt"
+      }
+    },
+    {
+      "fait": "co.opting_out_requisition",
+      "obligation": {
+        "fr": "Soumettre les comptes au contrôle restreint, ou y renoncer (opting-out)",
+        "en": "Have the accounts reviewed in a limited audit, or waive it (opting out)",
+        "de": "Jahresrechnung eingeschränkt prüfen lassen oder darauf verzichten (Opting-out)"
+      },
+      "qui": {
+        "fr": "SA et Sàrl sans motif de contrôle ordinaire ; renonciation possible jusqu'à {{fact:co.opting_out_emplois}} en moyenne annuelle, avec l'accord de tous les actionnaires ou associés",
+        "en": "SA and Sàrl with no ground for an ordinary audit; waiver possible up to {{fact:co.opting_out_emplois}} on annual average, with the consent of all shareholders or members",
+        "de": "AG und GmbH ohne Grund für eine ordentliche Revision; Verzicht möglich bis {{fact:co.opting_out_emplois}} im Jahresdurchschnitt, mit Zustimmung sämtlicher Aktionäre oder Gesellschafter"
+      },
+      "delai": {
+        "fr": "Renonciation : {{fact:co.opting_out_requisition}}",
+        "en": "Waiver: {{fact:co.opting_out_requisition}}",
+        "de": "Verzicht: {{fact:co.opting_out_requisition}}"
+      }
+    },
+    {
+      "fait": "co.perte_capital",
+      "obligation": {
+        "fr": "Prendre des mesures en cas de perte de capital",
+        "en": "Take measures in the event of a capital loss",
+        "de": "Massnahmen bei Kapitalverlust ergreifen"
+      },
+      "qui": {
+        "fr": "Conseil d'administration de la SA ; gérants de la Sàrl par analogie ({{fact:co.sarl_analogie_insolvabilite|ref}})",
+        "en": "Board of directors of the SA; managing directors of the Sàrl by analogy ({{fact:co.sarl_analogie_insolvabilite|ref}})",
+        "de": "Verwaltungsrat der AG; Geschäftsführer der GmbH sinngemäss ({{fact:co.sarl_analogie_insolvabilite|ref}})"
+      },
+      "delai": {
+        "fr": "Dès que les derniers comptes annuels montrent que les actifs, après déduction des dettes, ne couvrent plus la moitié de la somme du capital et des réserves légales non remboursables",
+        "en": "As soon as the last annual accounts show that assets less liabilities no longer cover half of the sum of the capital and the non-repayable statutory reserves",
+        "de": "Sobald die letzte Jahresrechnung zeigt, dass die Aktiven abzüglich der Verbindlichkeiten die Hälfte der Summe aus Kapital und nicht zurückzahlbaren gesetzlichen Reserven nicht mehr decken"
+      }
+    },
+    {
+      "fait": "co.surendettement",
+      "obligation": {
+        "fr": "Établir des comptes intermédiaires et les faire vérifier en cas de crainte de surendettement",
+        "en": "Prepare interim accounts and have them audited where overindebtedness is feared",
+        "de": "Zwischenabschluss erstellen und prüfen lassen bei begründeter Besorgnis einer Überschuldung"
+      },
+      "qui": {
+        "fr": "Conseil d'administration de la SA ; gérants de la Sàrl par analogie",
+        "en": "Board of directors of the SA; managing directors of the Sàrl by analogy",
+        "de": "Verwaltungsrat der AG; Geschäftsführer der GmbH sinngemäss"
+      },
+      "delai": {
+        "fr": "Avis au tribunal si le surendettement est confirmé ; au plus {{fact:co.surendettement_delai}} après les comptes intermédiaires s'il existe une perspective sérieuse d'assainissement et si les créances ne sont pas davantage mises en péril",
+        "en": "Notify the court if overindebtedness is confirmed; at most {{fact:co.surendettement_delai}} after the interim accounts where there is a serious prospect of restructuring and the creditors' claims are not put at greater risk",
+        "de": "Benachrichtigung des Gerichts bei bestätigter Überschuldung; höchstens {{fact:co.surendettement_delai}} nach dem Zwischenabschluss, wenn begründete Aussicht auf Sanierung besteht und die Forderungen der Gläubiger nicht zusätzlich gefährdet werden"
+      }
+    },
+    {
+      "fait": "co.registre_actions",
+      "obligation": {
+        "fr": "Tenir le registre des actions",
+        "en": "Keep the share register",
+        "de": "Aktienbuch führen"
+      },
+      "qui": {
+        "fr": "SA",
+        "en": "SA (AG)",
+        "de": "AG"
+      },
+      "delai": {
+        "fr": "En continu ; le registre doit être accessible en tout temps en Suisse",
+        "en": "Ongoing; the register must be accessible in Switzerland at all times",
+        "de": "Laufend; das Aktienbuch muss in der Schweiz jederzeit zugänglich sein"
+      }
+    },
+    {
+      "fait": "ge.pp_independant_comptes",
+      "obligation": {
+        "fr": "Joindre les comptes à la déclaration d'impôt",
+        "en": "Enclose the accounts with the tax return",
+        "de": "Jahresrechnung der Steuererklärung beilegen"
+      },
+      "qui": {
+        "fr": "Indépendants et personnes morales, à Genève",
+        "en": "Self-employed persons and legal entities, in Geneva",
+        "de": "Selbständigerwerbende und juristische Personen, in Genf"
+      },
+      "delai": {
+        "fr": "Avec la déclaration : comptes annuels signés ou, en comptabilité simplifiée, relevé des recettes, des dépenses, de la fortune, des prélèvements privés et des apports privés",
+        "en": "With the return: signed annual accounts or, with simplified accounts, a statement of income, expenditure, assets, private withdrawals and private contributions",
+        "de": "Mit der Erklärung: unterzeichnete Jahresrechnung oder, bei vereinfachter Buchführung, Aufstellung über Einnahmen, Ausgaben, Vermögen, Privatentnahmen und Privateinlagen"
+      }
+    }
+  ]
+}

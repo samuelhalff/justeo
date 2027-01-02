@@ -35,5 +35,9 @@
     "integrerAide": "Código HTML para pegar en su página: la imagen del gráfico, con la fuente y un enlace a esta página.",
     "alt": "Parte de la empresa individual, la Sàrl y la SA entre las nuevas empresas suizas, por trimestre",
     "credit": "Justeo, según la FOSC (amtsblattportal.ch)"
+  },
+  "filtre": {
+    "label": "Filtrar la tabla por sector o actividad",
+    "compte": "{n} filas mostradas"
   }
 }

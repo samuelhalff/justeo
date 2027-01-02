@@ -2,11 +2,11 @@
 slug: "ratgeber/sozialversicherungen-betraege-2027-selbststaendige-kmu"
 lang: "de"
 page_type: "guide"
-title: "Selbständige und KMU: Sozialversicherungsbeträge 2027"
-description: "AHV-Mindestbeitrag, Säule 3a, BVG-Schwelle und Mindestzinssatz: die Beträge, die sich am 1. Januar 2027 ändern, nach Situation geordnet und mit Quellen."
-h1: "Die Beträge 2027 für Selbständige und Arbeitgeber"
+title: "KMU-Kennzahlen 2027: AHV, BVG, MWST und Schwellenwerte"
+description: "AHV-, ALV- und BVG-Sätze, Säule 3a, MWST-Sätze und -Schwellen, Schwellenwerte des Obligationenrechts: die Zahlen 2027 für Schweizer KMU, mit Quellen."
+h1: "Kennzahlen 2027 für Schweizer KMU"
 intent: "informativ: wissen, welche AHV-, BVG- und 3a-Beträge sich am 1. Januar 2027 für Selbständige, angestellte Geschäftsführer und Arbeitgeber ändern"
-primary_query: "sozialversicherungen beträge 2027"
+primary_query: "kmu kennzahlen 2027"
 secondary_queries:
   - "ahv mindestbeitrag selbständige 2027"
   - "säule 3a maximalbetrag 2027"
@@ -24,9 +24,9 @@ faq:
   - q: "Wie hoch ist der AHV-Mindestbeitrag für Selbständige 2027?"
     a: "{{fact:avs.ind_cotisation_min_2027}} pro Jahr für AHV, IV und EO, gegenüber {{fact:avs.ind_cotisation_min@2026}} im Jahr {{fact:annee.reference@2026}} ({{fact:avs.ind_cotisation_min_2027|ref}})."
   - q: "Ändert der BVG-Mindestzinssatz die Beiträge auf den Löhnen?"
-    a: "Nein. Er legt fest, welchen Zins die Pensionskasse mindestens auf dem obligatorischen Altersguthaben gutschreibt: {{fact:lpp.taux_interet_minimal_2027}} im Jahr {{fact:annee.reference@2027}}, gegenüber {{fact:lpp.taux_interet_minimal@2026}} im Jahr {{fact:annee.reference@2026}}. Die vom Lohn abgezogenen Altersgutschriften hängen vom Alter und vom koordinierten Lohn ab."
+    a: "Nein. Er legt fest, welchen Zins die Pensionskasse mindestens auf dem obligatorischen Altersguthaben gutschreibt: {{fact:lpp.taux_interet_minimal_2027}} im Jahr {{fact:annee.reference@2027}}, gegenüber {{fact:lpp.taux_interet_minimal@2026}} im Jahr {{fact:annee.reference@2026}}. Die diesem Guthaben gutgeschriebenen Altersgutschriften hängen vom Alter und vom koordinierten Lohn ab."
 date_published: "2026-12-25"
-date_modified: "2026-12-25"
+date_modified: "2027-01-02"
 date_verification: "2026-12-25"
 sources:
   - { titre: "Bundesrat, AHV/IV-Minimalrente steigt um 20 Franken, Medienmitteilung vom 2. Oktober 2026", url: "https://www.admin.ch/de/newnsb/BqB41FVYi5FB", consulte_le: "2026-12-25" }
@@ -35,11 +35,22 @@ sources:
   - { titre: "BVG-Kommission, Empfehlung eines Mindestzinssatzes von 1,75 %, Medienmitteilung vom 31. August 2026", url: "https://www.admin.ch/de/newnsb/0OLsO33MmzIC", consulte_le: "2026-12-25" }
   - { titre: "Verordnung über die steuerliche Abzugsberechtigung für Beiträge an anerkannte Vorsorgeformen (BVV 3), SR 831.461.3", url: "https://www.fedlex.admin.ch/eli/cc/1985/1778_1778_1778/de#art_7", consulte_le: "2026-12-25" }
   - { titre: "Informationsstelle AHV/IV, Merkblatt 2.02 Beiträge der Selbständigerwerbenden", url: "https://www.ahv-iv.ch/p/2.02.d", consulte_le: "2026-12-25" }
+  - { titre: "Kantonales Sozialversicherungsamt Genf (OCAS), 2027 angewandte Beiträge", url: "https://www.ocas.ch/avs/cotisations", consulte_le: "2027-01-02" }
+  - { titre: "Mehrwertsteuergesetz (MWSTG, SR 641.20)", url: "https://www.fedlex.admin.ch/eli/cc/2009/615/de", consulte_le: "2027-01-02" }
+  - { titre: "Obligationenrecht (SR 220)", url: "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de", consulte_le: "2027-01-02" }
 ---
 
 Der Bundesrat erhöht die AHV- und IV-Renten am 1. Januar 2027 um {{fact:avs.adaptation_rentes_2027}} ({{fact:avs.adaptation_rentes_2027|ref}}). Dieser Entscheid vom 2. Oktober 2026 verschiebt weitere Beträge: den Mindestbeitrag der Selbständigen, die Obergrenzen der Säule 3a und die Grenzbeträge der beruflichen Vorsorge. Auch der BVG-Mindestzinssatz, separat am 4. November 2026 festgelegt, steigt.
 
 Zuerst finden Sie die Tabelle der Zahlen, danach ihre Wirkung je nach Situation.
+
+## Kennzahlen 2027 für ein Schweizer KMU
+
+Die Tabelle vereint die Sätze, Höchstbeträge und Schwellenwerte, die ein Schweizer KMU 2027 anwendet: Sozialversicherungen, Vorsorge, MWST, Steuern und Obligationenrecht. Jede Zeile nennt den Wert, seine Rechtsgrundlage oder das amtliche Merkblatt, das ihn festlegt, und die Quelle. Die kantonalen Sätze sind jene von Genf und der kantonalen Kasse der Waadt; die übrigen 24 Kantone stehen in den [Arbeitgeberbeiträgen 2027 nach Kanton](/de/ratgeber/arbeitgeberbeitraege-kantone-2027/).
+
+{{tableau:chiffres-cles-2027}}
+
+Die Datei [KMU-Kennzahlen 2027 (CSV)](/donnees/chiffres-cles-pme-2027.csv) enthält diese Zeilen auf Französisch, Englisch und Deutsch, mit der Adresse jeder Quelle.
 
 ## Die Zahlen 2026 und 2027 im Vergleich
 

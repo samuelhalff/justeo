@@ -4,6 +4,8 @@
    - {{fact:<id>|ref}}     → référence légale (law_ref), localisée de même ;
    - {{fact:<id>|source}}  → URL de la source officielle (identique dans toutes les langues) ;
    - {{page:date_modified}} → date de modification finale de la page (dateModified, dates d'effet des faits comprises) ;
+   - {{tableau:<id>}}      → tableau de données citable (src/lib/tableaux.ts), seul sur sa ligne : remplacé par du Markdown
+                              dans la langue de la page avant la résolution des faits ;
    - {{fact:<id>@AAAA}}    → valeur de l'année AAAA, pour un texte qui traite de cette année précise (modes |ref, |source admis) ;
    Fait daté : le build affiche le fait en vigueur à la date de référence (src/lib/periodes.ts : date du build à Zurich ou
    JUSTEO_BUILD_DATE), en suivant ses successeurs « suivant » ; un fait expiré sans successeur fait échouer le build.
@@ -27,6 +29,7 @@ import type { Locale } from "./site.ts";
 import { ROUTES, slugFor, type RouteId } from "./routes.ts";
 import { pathFor } from "./paths.ts";
 import { A_CONFIRMER, dateDeReference, dateEpinglee, enVigueur } from "./periodes.ts";
+import { lienSources, tableauMarkdown } from "./tableaux.ts";
 
 type Fait = { id: string; date_checked?: string; value?: unknown; unit?: string; display?: string; law_ref?: string; source_url?: string; status?: string; valid_from?: string; valid_until?: string; suivant?: string };
 type Loc = Record<string, { display?: string; ref?: string }>;
@@ -182,7 +185,10 @@ export function resoudre(md: string, locale: Locale, errors: string[], dateVerif
   if (/(mise à jour|last updated|letzte aktualisierung|última actualización|última atualização)\s*:?\s*\{\{fact:page\.date_verification/i.test(md))
     errors.push("« dernière mise à jour » avec {{fact:page.date_verification}} : utiliser {{page:date_modified}}");
   md = md.replace(/\{\{page:date_modified\}\}/g, MARQUE_DATE_MODIFIEE);
+  /* Tableaux de données : Markdown produit depuis le jeu de données, avec ses propres jetons {{fact:…}}. */
+  md = md.replace(/^\{\{tableau:([a-z0-9-]+)\}\}[ \t]*$/gm, (m, id: string) => tableauMarkdown(id, locale, errors) ?? m);
   let out = md.replace(/\{\{fact:([a-z0-9_.-]+)(?:@(\d{4}))?(?:\|([a-z]+))?\}\}/gi, (m, id: string, annee?: string, mode?: string) => fait(id, mode ?? "display", locale, errors, dateVerification, annee, effets) ?? m);
+  out = lienSources(out);
   out = out.replace(/\{\{tarif:([a-z0-9_-]+\.[a-z0-9_-]+)\.([a-z0-9_]+)\}\}/gi, (m, id: string, champ: string) => tarif(id, champ, locale, errors) ?? m);
   out = out.replace(/\[([^\]\n]+)\]\((\/[a-z]{2}\/[^)\s]*)\)/g, (_m, t: string, h: string) => lien(t, h, locale, errors));
   /* Emplacements de graphiques, d'encadrés et d'offres ({{graphique:<id>}}, {{encadre:debut|fin}}, {{offre:<id>}}) :
